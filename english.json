@@ -1,0 +1,1752 @@
+{
+  "meta": {
+    "language": "en",
+    "languageName": "English",
+    "version": "2.0.0",
+    "clinicalReviewStatus": "Phase 5 Final Release – Complete Offline Bilingual DBT Coach (Clinical, Bilingual, Security & Android QA Verified)",
+    "copyright": "©2026 Dr. Yohanis Ewunetu. All rights reserved."
+  },
+  "ui": {
+    "appName": "MindBridge",
+    "appSubtitle": "DBT Skills & Emotional Wellness",
+    "helpNowBtn": "HELP ME RIGHT NOW",
+    "helpNowShort": "Help Now",
+    "helpNowSub": "Immediate grounding, safety plan & emergency support",
+    "offlineReady": "Offline ready · Stored privately on your device",
+    "offlineMode": "Offline mode · All core skills work in airplane mode",
+    "updateBanner": "A new version of MindBridge is ready.",
+    "updateReloadBtn": "Update Now",
+    "navHome": "Home",
+    "navLearn": "Learn",
+    "navPractice": "Practice",
+    "navDiary": "Diary",
+    "navSafety": "Safety",
+    "greetMorning": "Good morning",
+    "greetAfternoon": "Good afternoon",
+    "greetEvening": "Good evening",
+    "homeWelcome": "Take one steady breath and one practical step at a time.",
+    "checkinTitle": "Today's Emotional Check-In",
+    "checkinQ1": "How are you feeling right now? (Select one or more)",
+    "checkinQ2": "How intense is this feeling?",
+    "checkinQ3": "What would help you right now?",
+    "checkinSubmit": "Suggest Helpful Skills",
+    "checkinSaved": "Check-in saved locally.",
+    "recTitle": "Suggested Next Steps",
+    "recDisclaimer": "These skill suggestions support self-guided learning and are not a psychiatric diagnosis.",
+    "emotions": {
+      "calm": "Calm",
+      "happy": "Happy",
+      "sad": "Sad",
+      "anxious": "Anxious",
+      "angry": "Angry",
+      "overwhelmed": "Overwhelmed",
+      "empty": "Empty",
+      "lonely": "Lonely",
+      "frustrated": "Frustrated",
+      "numb": "Numb",
+      "other": "Other"
+    },
+    "goals": {
+      "calm_body": "Calm my body",
+      "manage_emotions": "Manage my emotions",
+      "stop_impulse": "Stop an impulsive reaction",
+      "self_harm_urge": "Manage an urge to self-harm",
+      "understand": "Understand what I am feeling",
+      "relationship": "Deal with a relationship problem",
+      "mindfulness": "Practice mindfulness",
+      "learn": "I just want to learn"
+    },
+    "todaySkill": "Today's Recommended Skill",
+    "continueLearning": "Continue Learning",
+    "quickPractice": "Quick Practice",
+    "quickPracticeSub": "2-tap breathing & grounding",
+    "coachTileTitle": "Guided Skills Coach",
+    "coachTileSub": "Step-by-step offline helper",
+    "myProgress": "My Progress",
+    "myProgressSub": "Diary & practice overview",
+    "openSkill": "Open Skill",
+    "startNow": "Start Now",
+    "viewSafetyPlan": "Open My Safety Plan",
+    "coachTitle": "Guided Skills Coach (Offline)",
+    "coachSubtitle": "A clinically structured 7-step helper — not a chatbot or substitute for a therapist.",
+    "coachStep1": "Step 1: Briefly describe what happened right now",
+    "coachStep2": "Step 2: What is the strongest emotion?",
+    "coachStep3": "Step 3: How intense is it (0–10)?",
+    "coachStep4": "Step 4: What urge or impulse are you noticing?",
+    "coachUrges": {
+      "hurt_self": "Urge to hurt myself or end my life",
+      "lash_out": "Urge to shout, send an angry message, or attack",
+      "run_hide": "Urge to avoid, quit, or hide away",
+      "isolate": "Urge to shut down or withdraw completely",
+      "rumination": "Urge to overthink or replay the event non-stop",
+      "steady": "No strong urge — I just want to understand and cope",
+      "substance_avoid": "Urge to numb out with substances or binge scrolling",
+      "people_please": "Urge to give in, over-apologize, or abandon my boundary",
+      "self_attack": "Urge to harshly criticize or punish myself"
+    },
+    "coachGetStep": "Show My Guided Step",
+    "coachDidItHelp": "Step 6: Did this skill help lower the intensity even slightly?",
+    "coachHelpedYes": "Yes, a bit calmer",
+    "coachHelpedNo": "Still very hard — show another option",
+    "coachNextHuman": "Consider reaching out to a trusted person or your healthcare provider, or try another grounding skill below.",
+    "crisisTitle": "Help Me Right Now",
+    "crisisIntro": "Take a moment. You do not have to solve everything right now. Let's focus on keeping you safe and getting through this moment.",
+    "crisisStep1": "First, check your immediate safety:",
+    "pathDTitle": "I have already injured myself or taken something harmful",
+    "pathDSub": "Seek urgent medical assessment first",
+    "pathCTitle": "I am thinking about ending my life or feel in immediate danger",
+    "pathCSub": "Prioritize immediate human support & emergency care",
+    "pathBTitle": "I have a strong urge to self-harm right now",
+    "pathBSub": "Safety plan, safer space & crisis survival tools",
+    "pathATitle": "I feel overwhelmed or distressed, and I can stay safe right now",
+    "pathASub": "Calm your body and ride out this emotional wave",
+    "crisisBack": "Change my answer",
+    "pathDHeading": "Please Seek Urgent Medical Assessment Immediately",
+    "pathDBody": "If you have injured yourself or swallowed medication/substances that could harm you, do not use app exercises to manage this. Get emergency medical care immediately.",
+    "pathDSteps": [
+      "Contact your local emergency medical service or ask someone nearby to call for you immediately.",
+      "Go to the nearest hospital emergency department right away.",
+      "Do not remain alone while waiting for medical help if someone can stay with you.",
+      "Share honestly with the medical staff what happened so they can treat you safely."
+    ],
+    "pathCHeading": "Your Safety Comes First — Connect With Human Support Now",
+    "pathCBody": "You do not have to carry this alone. Right now, human support is more important than any exercise on a screen.",
+    "pathCSteps": [
+      "Contact local emergency services or go to the nearest hospital emergency department.",
+      "Call or message your designated trusted support person right now.",
+      "Contact your treating psychiatrist, psychologist, or mental health clinic.",
+      "Do not remain alone if immediate safety is at risk — move near someone you trust.",
+      "With support if possible, put physical distance between yourself and anything dangerous."
+    ],
+    "pathBHeading": "Let's Get Through This Urge Safely",
+    "pathBBody": "Strong urges feel exhausting, and like ocean waves they peak and pass. Having an urge does not make you weak or bad. Let's focus on safety right now.",
+    "pathBSteps": [
+      "Open your Personal Safety Plan below to review your warning signs and support contacts.",
+      "Move to a safer room or shared space so you are not isolated.",
+      "Create physical distance from anything that could be used for self-harm.",
+      "Contact a trusted person or your mental health team.",
+      "Try a safe paced-breathing or 5-4-3-2-1 grounding exercise for the next 3 minutes."
+    ],
+    "pathAHeading": "Let's Steady This Moment",
+    "pathABody": "Choose one simple skill below to settle your nervous system before deciding your next step.",
+    "savedContactsTitle": "Your Saved Support & Emergency Contacts",
+    "noContactsYet": "No local emergency or support numbers are saved yet. MindBridge never invents phone numbers. Tap below to enter your verified local emergency numbers, trusted people, and preferred hospital.",
+    "configureContactsBtn": "Add / Edit My Emergency Contacts",
+    "callNow": "Call",
+    "preferredHospitalLabel": "Preferred Emergency Hospital",
+    "learnTitle": "Learn DBT Skills",
+    "learnSub": "Original, practical guides across all four DBT modules — 100% offline.",
+    "searchPlaceholder": "Search lessons (e.g., Wise Mind, STOP, anger, DEAR MAN)...",
+    "searchNoResults": "No lessons matched your search. Try another word or browse a module above.",
+    "modAll": "All",
+    "modMindfulness": "Mindfulness",
+    "modDistress": "Distress Tolerance",
+    "modEmotion": "Emotion Reg",
+    "modInterpersonal": "Relationships",
+    "backToModules": "Back to Skills",
+    "secWhy": "Why It Helps",
+    "secWhen": "When To Use It",
+    "secCautions": "Safety & Cautions",
+    "secSteps": "Step-by-Step Guide",
+    "secExample": "Everyday Example",
+    "secExercise": "Interactive Practice",
+    "secReflection": "Personal Reflection",
+    "secClinicalRef": "Clinical Reference & Evidence Record",
+    "saveExerciseBtn": "Save My Notes",
+    "markCompleteBtn": "Mark Skill Practiced",
+    "completedBadge": "Practiced",
+    "exerciseSaved": "Saved privately on your device.",
+    "practiceTitle": "Practice With Me",
+    "practiceSub": "Calm exercises you can start within two taps — 100% offline.",
+    "voiceToggle": "Device voice guide (offline text-to-speech)",
+    "chimeToggle": "Gentle breathing chime (offline soft tone)",
+    "startBtn": "Start",
+    "pauseBtn": "Pause",
+    "resumeBtn": "Resume",
+    "restartBtn": "Restart",
+    "donePractice": "Well done taking time to care for yourself. Would you like to log this practice?",
+    "logPracticeBtn": "Log Practice",
+    "inhale": "Breathe In (4s)",
+    "hold": "Gentle Pause (1s)",
+    "exhale": "Breathe Out Slowly (6s)",
+    "ready": "Ready",
+    "diaryTitle": "My Emotional Diary & Progress",
+    "diarySub": "Observe patterns with curiosity and compassion — never judgment or guilt.",
+    "newEntryTab": "New Entry",
+    "historyTab": "History & Progress",
+    "diaryTrigger": "Situation / Trigger (What happened?)",
+    "diaryThoughts": "Thoughts (What went through your mind?)",
+    "diaryBody": "Body Sensations (Tight chest, jaw, fatigue...)",
+    "diaryUrges": "Urges (What did you feel pushed to do?)",
+    "diarySkills": "Skills Practiced",
+    "diaryHelped": "Did the skill help?",
+    "helpedYes": "Yes, it helped",
+    "helpedSome": "A little bit",
+    "helpedNo": "Not this time",
+    "diaryOutcome": "Action & Outcome (What happened next?)",
+    "diaryNotes": "Optional personal notes",
+    "saveDiaryBtn": "Save Diary Entry",
+    "diarySaved": "Diary entry saved offline.",
+    "exportCsvBtn": "Export Diary (CSV)",
+    "printViewBtn": "Print / Save PDF",
+    "statPractices": "Skills Practiced",
+    "statLessons": "Lessons Practiced",
+    "statEntries": "Diary Entries",
+    "noDiaryYet": "No diary entries yet. Whenever you feel ready, you can record an entry at your own pace.",
+    "intensityTrendTitle": "Recent Emotion Intensity Trend (0–10)",
+    "weeklySummaryTitle": "7-Day Snapshot",
+    "avgIntensity": "Average Intensity",
+    "safetyTitle": "My Personal Safety Plan",
+    "safetySub": "Inspired by the Stanley–Brown Safety Planning approach & NICE NG225. Stored offline for instant access.",
+    "clinicianNote": "If you experience frequent suicidal thoughts or self-harm urges, consider completing this safety plan together with your psychiatrist, psychologist, or healthcare team.",
+    "crisisViewToggle": "Quick-Read Crisis Mode",
+    "editModeToggle": "Edit Plan",
+    "saveSafetyBtn": "Save Safety Plan Offline",
+    "printSafetyBtn": "Print / Export Private PDF",
+    "safetySaved": "Personal Safety Plan saved offline.",
+    "sp1": "1. My personal warning signs (thoughts, moods, body cues)",
+    "sp2": "2. Situations that trigger emotional distress",
+    "sp3": "3. Internal coping strategies I can do on my own",
+    "sp4": "4. People and safe places that help distract me",
+    "sp5": "5. Trusted person I can ask for support",
+    "sp5Name": "Support person's name",
+    "sp5Phone": "Support person's phone number",
+    "sp6": "6. My treating mental health professional / clinic",
+    "sp6Name": "Clinician's name",
+    "sp6Clinic": "Hospital or clinic name",
+    "sp6Phone": "Clinician / clinic phone",
+    "sp7": "7. Verified local emergency service (enter verified local number)",
+    "sp7Label": "Emergency service label (e.g., Local Ambulance / Emergency)",
+    "sp7Phone": "Verified phone number",
+    "sp8": "8. Ways to make my environment safer",
+    "sp9": "9. Reasons I want to stay safe and continue living",
+    "sp10": "10. My preferred emergency hospital",
+    "settingsTitle": "Settings, Privacy & About",
+    "languageLabel": "Language / ቋንቋ",
+    "themeLabel": "Appearance",
+    "themeLight": "Light",
+    "themeDark": "Dark",
+    "fontLabel": "Text Size",
+    "pinTitle": "Optional Offline PIN Lock",
+    "pinDesc": "Protect your personal diary and safety plan with a 4-digit PIN hashed locally (SHA-256). Emergency Help always remains accessible without a PIN.",
+    "pinSetBtn": "Set / Update PIN",
+    "pinRemoveBtn": "Remove PIN",
+    "pinPlaceholder": "Enter 4-digit PIN",
+    "pinUnlockTitle": "MindBridge Privacy Lock",
+    "pinUnlockBtn": "Unlock",
+    "pinWrong": "Incorrect PIN. Please try again.",
+    "dataTitle": "Local Data, Backup & Deletion",
+    "backupWarning": "IMPORTANT BACKUP NOTICE: All your diary entries, notes, and safety plan live strictly on this device. Uninstalling the app or clearing browser storage will permanently delete local data unless you export a JSON backup first.",
+    "backupBtn": "Export Backup (JSON)",
+    "restoreBtn": "Import Backup (JSON)",
+    "wipeBtn": "Delete All My Local Data",
+    "wipeConfirm": "This will permanently delete all diary entries, check-ins, saved notes, and your safety plan from this device. Continue?",
+    "aboutTitle": "About & Clinical Disclaimer",
+    "disclaimerText": "MindBridge is an offline self-help and DBT skills-learning companion (Version 2.0.0 – Final Release). It is not a substitute for professional psychiatric care, psychotherapy, or emergency medical services. It does not diagnose conditions, predict suicide risk, or transmit your personal data to any server.",
+    "copyrightBlock": "MindBridge – DBT Skills & Emotional Wellness Coach\nDeveloped and owned by: Dr. Yohanis Ewunetu\n©2026 Dr. Yohanis Ewunetu. All rights reserved.",
+    "closeBtn": "Close",
+    "practiceFilterAll": "All",
+    "practiceFilterQuick": "1–3 min",
+    "practiceFilterDeep": "5–10 min",
+    "practiceFilterSleep": "Sleep & Calm",
+    "practiceFilterEmotion": "Emotion & Self",
+    "commSimTitle": "Ethiopian Communication Practice Simulator",
+    "commSimSub": "Choose a realistic everyday scenario and practice balancing DEAR MAN, GIVE, and FAST without manipulation or shutting down.",
+    "commSimBtn": "Open Communication Simulator",
+    "commChoosePrompt": "How would you respond?",
+    "commFeedbackHeading": "Coaching Breakdown (DEAR MAN · GIVE · FAST)",
+    "commTryAnother": "Try another response",
+    "chainSaveDiaryBtn": "Save Chain & Add to My Emotional Diary",
+    "chainSentToDiary": "Saved to both this lesson and your Emotional Diary!",
+    "chainSituation": "1. Situation / Prompting Event",
+    "chainThought": "2. Thought / Interpretation",
+    "chainEmotion": "3. Emotion Name",
+    "chainBody": "4. Body Sensation",
+    "chainUrge": "5. Action Urge",
+    "chainAction": "6. Action Chosen",
+    "chainConsequence": "7. Consequence / What Happened Next",
+    "boundaryCalcHeading": "Wise Mind Boundary Intensity Guide",
+    "boundaryScoreLow": "Low Intensity (Gentle & Flexible): Consider accepting, compromising, or hinting lightly unless core values are at stake.",
+    "boundaryScoreMid": "Moderate Intensity (Clear & Respectful): Ask or say no clearly and warmly using DEAR MAN + GIVE, staying open to negotiation.",
+    "boundaryScoreHigh": "High Intensity (Firm & Steady): Hold your boundary firmly with DEAR MAN + FAST while staying calm and non-aggressive.",
+    "pcProsAct": "Pros of Acting on Urge",
+    "pcConsAct": "Cons of Acting on Urge",
+    "pcProsResist": "Pros of Resisting Urge",
+    "pcConsResist": "Cons of Resisting Urge (short-term)",
+    "psStep1": "1. Describe the real problem factually",
+    "psStep2": "2. State your realistic goal",
+    "psStep3": "3. Brainstorm 2–3 possible solutions",
+    "psStep4": "4. Pick the best first step & when you will try it",
+    "copeEvent": "1. Upcoming stressful situation",
+    "copeEmotions": "2. Emotions & urges likely to show up",
+    "copeSkills": "3. Exact DBT skills I will use",
+    "copeRehearse": "4. Imagine coping through it step by step (notes)",
+    "dailyCardTileTitle": "Daily DBT Card",
+    "dailyCardTileSub": "Quick daily emotions, urges & PLEASE",
+    "coachContextLabel": "Context: What area of life is involved?",
+    "coachContexts": {
+      "general": "General emotional wave",
+      "relationship": "Relationship / Family / Friend conflict",
+      "work_study": "Academic / Work / Financial pressure",
+      "sleep_fatigue": "Poor sleep / Exhaustion / Physical stress",
+      "loss_change": "Disappointment / Rejection / Loss",
+      "body_panic": "Sudden panic / Racing heart / Overwhelm"
+    },
+    "coachExtraUrges": {
+      "substance_avoid": "Urge to numb out with substances or binge scrolling",
+      "people_please": "Urge to give in, over-apologize, or abandon my boundary",
+      "self_attack": "Urge to harshly criticize or punish myself"
+    },
+    "coachPostIntLabel": "Step 5b: After trying the skill, what is the intensity now (0–10)?",
+    "coachShiftResult": "Intensity shift",
+    "coachSaveToDiaryBtn": "Save This Coaching Session to My Diary",
+    "coachSavedToDiary": "Coaching session added to your Emotional Diary.",
+    "coachHistoryTitle": "Recent Offline Coaching Sessions",
+    "coachNoHistory": "No coaching sessions logged yet.",
+    "coachBreakdownAlert": "Skills Breakdown Point (8–10/10): Stabilize your body FIRST before analyzing thoughts or replying to anyone.",
+    "dailyCardTab": "Daily DBT Card",
+    "insightsTab": "Insights & History",
+    "diaryQuickSkills": "Tap skills you practiced (optional)",
+    "diaryPostIntensity": "Intensity AFTER practicing the skill (0–10)",
+    "diaryDeleteBtn": "Delete",
+    "diaryDeleteConfirm": "Delete this diary entry from your device?",
+    "diaryDeleted": "Entry deleted.",
+    "cardTitle": "Daily DBT Check-In Card",
+    "cardSub": "A gentle 1-minute daily log inspired by DBT diary card concepts — no guilt if you miss a day.",
+    "cardDateLabel": "Date",
+    "cardMaxDistress": "Highest emotional distress today (0–10)",
+    "cardUrgeSelfHarm": "Urge to self-harm today (0 = None, 5 = Very strong)",
+    "cardUrgeHighAlert": "You noted a strong self-harm urge today. Consider reviewing your Personal Safety Plan or reaching out to a trusted support person right now.",
+    "cardSleepHours": "Approximate hours slept last night",
+    "cardPleaseChecks": "Daily Body Care (PLEASE)",
+    "cardPleaseMeds": "Took prescribed medications / cared for physical health",
+    "cardPleaseMeals": "Ate regular nourishing meals",
+    "cardPleaseNoSub": "Avoided mood-altering substances",
+    "cardPleaseMove": "Gentle or moderate physical movement",
+    "cardSkillsUseLabel": "DBT Skills Use today (0–7)",
+    "cardSkillsScale": [
+      "0 – Did not think about skills",
+      "1 – Thought about skills, did not use",
+      "2 – Thought about skills, wanted to use",
+      "3 – Tried, did not help much",
+      "4 – Tried, helped a little",
+      "5 – Used skills, helped clearly",
+      "6 – Used skills automatically / effectively",
+      "7 – Mastered & adapted skills well today"
+    ],
+    "cardHighlight": "One honest win or observation today (optional)",
+    "cardSaveBtn": "Save Today's DBT Card",
+    "cardSaved": "Daily DBT Card saved offline.",
+    "cardMatrixTitle": "7-Day DBT Card Snapshot",
+    "cardNoRows": "No daily cards saved yet. Your past 7 days will appear here once you save your first card.",
+    "tf7": "7 Days",
+    "tf30": "30 Days",
+    "tfAll": "All Time",
+    "avgPrePost": "Avg Relief Shift",
+    "avgSleep": "Avg Sleep",
+    "topEmotionsTitle": "Most Frequent Emotions",
+    "topSkillsTitle": "Skills That Helped You Most",
+    "topTriggersTitle": "Common Trigger Themes",
+    "moduleMasteryTitle": "4-Module DBT Learning Progress",
+    "noAnalyticsYet": "Log a few check-ins or diary entries to see gentle pattern summaries here.",
+    "handoverBtn": "Prepare Therapist / Clinician Summary",
+    "handoverTitle": "Explicit-Consent Clinician Handover Summary",
+    "handoverNotice": "PRIVACY FIRST: MindBridge NEVER transmits your data to any doctor or server. Choose below what you personally want to include, then tap Print / Save Private PDF to share only if you choose.",
+    "handoverRange": "Include period",
+    "handoverIncMetrics": "Include overall intensity & sleep summary",
+    "handoverIncEmotions": "Include top emotions & helpful skills",
+    "handoverIncDiary": "Include detailed diary entries",
+    "handoverIncCards": "Include recent Daily DBT Cards",
+    "handoverIncSafety": "Include Personal Safety Plan warning signs & contacts",
+    "handoverClientNote": "Optional note or questions for my clinician / therapist",
+    "handoverGenerateBtn": "Generate Private Printable Summary",
+    "handoverPrintBtn": "Print / Save Private PDF",
+    "handoverBackBtn": "Back to Insights",
+    "handoverDocHeading": "MindBridge Personal Wellness & DBT Skills Summary",
+    "handoverDocDisclaimer": "Self-reported by the user for collaborative clinical discussion. Not an automated psychiatric diagnosis or suicide risk assessment.",
+    "spProgressLabel": "Safety Plan Readiness",
+    "spSectionsFilled": "sections filled",
+    "spReadyTip": "Completing warning signs, trusted contacts, and verified local emergency numbers while calm makes crisis moments easier to navigate.",
+    "practiceListTab": "Guided Exercises",
+    "audioStudioTab": "Calm Audio & Voice",
+    "audioStudioTitle": "Offline Calm Audio Studio",
+    "audioStudioSub": "Gentle chimes, ambient soundscapes, voice speed, and private offline voice notes — 100% on your device.",
+    "ambientLabel": "Offline Ambient Soundscape",
+    "ambientNone": "Silence (Off)",
+    "ambientRain": "Soft Highland Rain",
+    "ambientPad": "Warm Breathing Pad",
+    "ambientWind": "Gentle Night Breeze",
+    "ambientPlayBtn": "Play Soundscape",
+    "ambientStopBtn": "Stop Soundscape",
+    "audioVolumeLabel": "Audio & Chime Volume",
+    "voiceSpeedLabel": "Voice Guide Speed",
+    "speedSlow": "Slow",
+    "speedCalm": "Calm",
+    "speedNormal": "Normal",
+    "testChimeBtn": "Test Calm Chime",
+    "testVoiceBtn": "Test Voice Guide",
+    "presetsTitle": "1-Tap Calm Presets",
+    "presetMorningTitle": "Morning Steady Start",
+    "presetMorningSub": "3-Min 4–6 Breath + Warm Pad",
+    "presetCrisisTitle": "High Distress Reset",
+    "presetCrisisSub": "1-Min STOP + Calm Chime",
+    "presetSleepTitle": "Evening Sleep Wind-Down",
+    "presetSleepSub": "10-Min Wind-Down + Night Breeze",
+    "personalAudioTitle": "My Offline Voice Guidance Clips",
+    "personalAudioSub": "Record a reassuring note in your own voice (or import an offline English/Amharic audio file). Stored strictly on your device.",
+    "recStartBtn": "Record Voice Clip",
+    "recStopBtn": "Stop & Save Clip",
+    "recImportBtn": "Import Audio File (.mp3 / .wav)",
+    "recTitlePlaceholder": "Clip label (e.g., Calm Amharic reminder)",
+    "recNotSupported": "Direct microphone recording is not supported in this browser; you can still import a local audio file below.",
+    "recNoClips": "No personal voice clips saved yet.",
+    "recSavedToast": "Personal offline audio clip saved.",
+    "recDeletedToast": "Audio clip removed.",
+    "recPlayBtn": "Play",
+    "recStopPlayBtn": "Stop",
+    "remindersTitle": "Gentle Daily Reminders (Optional)",
+    "remindersSub": "Compassionate check-in prompts — never guilt-based or pushy. Turn off anytime.",
+    "remMorningLabel": "Morning Grounding Check-In",
+    "remMiddayLabel": "Midday Mindful Breath Pause",
+    "remEveningLabel": "Evening Daily DBT Card & Wind-Down",
+    "remCustomLabel": "Optional Medication / PLEASE Care Reminder",
+    "remCustomTextPlaceholder": "e.g., Evening medication & water",
+    "remSaveBtn": "Save Reminder Preferences",
+    "remSavedToast": "Gentle reminder preferences saved.",
+    "remNotifBtn": "Enable Device Notifications (Optional)",
+    "remNotifGranted": "Device notifications enabled while app is active.",
+    "remNotifDenied": "Notifications blocked by browser — you can still use in-app banners or export to your Android Calendar below.",
+    "remExportIcsBtn": "Export to Android Calendar (.ics)",
+    "remIcsExported": "Calendar reminder file (.ics) downloaded — tap it to add offline Android alerts.",
+    "remBannerMorning": "Gentle Morning Check-In: Take 30 seconds to notice how you feel today.",
+    "remBannerMidday": "Midday Pause: One slow 4–6 breath can steady the rest of your afternoon.",
+    "remBannerEvening": "Evening Wind-Down: Log your 1-minute Daily DBT Card or rest with Sleep Wind-Down.",
+    "remBannerCustom": "Gentle Care Reminder",
+    "remActionNow": "Open",
+    "remDismissToday": "Dismiss for today",
+    "accessibilityTitle": "Accessibility & Comfort",
+    "highContrastLabel": "High-Contrast Mode (Stronger Borders & Text)",
+    "reducedMotionLabel": "Reduced Motion (Calmer Static Transitions)",
+    "offlineHealthTitle": "Offline Readiness & Storage",
+    "offlineCacheCheckBtn": "Verify Offline Airplane-Mode Cache",
+    "offlineCacheVerified": "Offline cache verified",
+    "offlineCacheFiles": "files cached locally for Airplane Mode.",
+    "offlineStorageSummary": "Saved locally",
+    "lockNowBtn": "Lock App Now"
+  },
+  "lessons": [
+    {
+      "id": "m1_wise_mind",
+      "module": "mindfulness",
+      "image": "./wise-mind.svg",
+      "durationMin": 4,
+      "title": "Understanding Mindfulness & Wise Mind",
+      "summary": "Explore Reasonable Mind, Emotional Mind, and how to connect with your steady inner Wise Mind.",
+      "definition": "Mindfulness means intentionally bringing calm attention to the present moment without harsh judgment. DBT describes three states of mind: Reasonable Mind (facts, logic, planning), Emotional Mind (intense feelings driving thoughts and urges), and Wise Mind — the grounded overlap where clear thinking and honest feelings work together.",
+      "whyUseful": "Acting purely from Emotional Mind during high distress can lead to impulsive regrets. Relying only on cold logic can leave us feeling disconnected from our values and needs. Wise Mind integrates both.",
+      "whenToUse": "Before replying to an upsetting message, making an important life choice, or when head and heart pull in opposite directions.",
+      "cautions": "If emotional intensity is 8–10/10, start with a quick body-calming skill (STOP or Paced Breathing) before reflecting.",
+      "steps": [
+        "Pause and notice which state is driving right now: cold logic (Reasonable Mind) or hot emotion (Emotional Mind)?",
+        "Take two slow breaths and let your attention settle near the center of your chest or belly.",
+        "Acknowledge honestly what your emotion cares about or is trying to protect.",
+        "Ask quietly: 'What wise next step honors both my feelings and my long-term well-being?'"
+      ],
+      "example": "A student in Addis receives tough criticism on a project. Emotional Mind urges: 'Quit everything, I am useless.' Reasonable Mind says: 'Ignore your feelings and stay awake all night.' Wise Mind says: 'I feel hurt and discouraged. Let me rest tonight, eat dinner, and ask my advisor for specific guidance tomorrow.'",
+      "exercise": {
+        "type": "text_prompt",
+        "prompt": "Recall a recent tense moment. What did Emotional Mind urge you to do, and what would Wise Mind choose instead?"
+      },
+      "reflection": "Where in your body do you sense calm clarity when you pause to check in with Wise Mind?",
+      "clinicalRecord": {
+        "skillName": "Core Mindfulness: States of Mind & Wise Mind",
+        "clinicalSource": "Linehan DBT Skills Training Framework (1993, 2015)",
+        "originalAuthor": "Marsha M. Linehan, PhD",
+        "evidenceCategory": "Established core DBT mindfulness foundation",
+        "intendedPopulation": "Clinical (BPD, emotion dysregulation) and general users",
+        "contraindications": "Prioritize crisis stabilization before reflective mindfulness when distress is extreme.",
+        "reviewDate": "2026-12-28",
+        "reviewerName": "Dr. Yohanis Ewunetu (Draft Clinical Review)",
+        "contentVersion": "1.0.0"
+      }
+    },
+    {
+      "id": "m1_observe",
+      "module": "mindfulness",
+      "image": "./emotional-waves.svg",
+      "durationMin": 3,
+      "title": "'What' Skill: Observe",
+      "summary": "Notice sensations, thoughts, and feelings like passing waves without clinging or fighting.",
+      "definition": "Observing is quiet, wordless noticing of what is happening right now — inside your body or around you — without rushing to push painful moments away or grab onto pleasant ones.",
+      "whyUseful": "Creating even a two-second gap between feeling an urge and acting on it reduces automatic, impulsive reactions.",
+      "whenToUse": "When anxious thoughts speed up, when tension builds in your jaw or chest, or as a 1-minute daily check-in.",
+      "cautions": "If noticing internal body sensations feels triggering or increases panic, shift attention outward to neutral sights and sounds in the room.",
+      "steps": [
+        "Sit comfortably with your feet resting steadily on the floor.",
+        "Notice three immediate sensations: support beneath your feet, air on your skin, and the rise of your breath.",
+        "When a thought enters, imagine it as a passing cloud or vehicle — watch it arrive and move on without climbing aboard.",
+        "Practice gently for 60 seconds, returning attention kindly whenever it drifts."
+      ],
+      "example": "Stuck in crowded evening transport after a long day, you notice tightness in your shoulders and heat in your cheeks without immediately snapping at anyone.",
+      "exercise": {
+        "type": "checklist",
+        "items": [
+          "I felt the solid support beneath my feet or back",
+          "I listened to two everyday sounds without judging them",
+          "I watched one worry thought pass without arguing with it"
+        ]
+      },
+      "reflection": "Which sense (sight, sound, touch, or breath) is easiest for you to observe calmly?",
+      "clinicalRecord": {
+        "skillName": "Mindfulness 'What' Skill: Observe",
+        "clinicalSource": "Linehan DBT Skills Training Framework (2015); WHO Doing What Matters in Times of Stress (2020)",
+        "originalAuthor": "Marsha M. Linehan, PhD / WHO",
+        "evidenceCategory": "Evidence-informed core mindfulness technique",
+        "intendedPopulation": "Clinical and general populations",
+        "contraindications": "Use external sensory anchors if inward focus triggers trauma memories or dissociation.",
+        "reviewDate": "2026-12-28",
+        "reviewerName": "Dr. Yohanis Ewunetu (Draft Clinical Review)",
+        "contentVersion": "1.0.0"
+      }
+    },
+    {
+      "id": "m1_describe_participate",
+      "module": "mindfulness",
+      "image": "./grounding.svg",
+      "durationMin": 4,
+      "title": "'What' Skills: Describe & Participate",
+      "summary": "Separate observable facts from painful assumptions, then engage fully in the present activity.",
+      "definition": "Describing puts plain, factual words on what you observe ('I notice the thought that I failed' rather than 'I am a failure'). Participating means throwing your whole attention into one present activity rather than running on autopilot.",
+      "whyUseful": "Naming a thought as just a thought lowers its emotional punch. Fully engaging in daily life interrupts rumination and emptiness.",
+      "whenToUse": "When harsh self-judgments feel like absolute truth, or when you feel numb and disconnected from your day.",
+      "cautions": "Describe only what can be observed with the senses — avoid mind-reading others' secret motives.",
+      "steps": [
+        "Start with clear stems: 'I notice the feeling of…' or 'My mind is offering the thought that…'",
+        "Separate fact from story: Fact = 'My friend has not replied since morning.' Story = 'They don't care about me anymore.'",
+        "Pick one small daily activity (making coffee/tea, washing dishes, walking) and give it your undivided presence for 3 minutes.",
+        "When worries pull your mind away, gently return to the motion and warmth of the task."
+      ],
+      "example": "During a family dinner, instead of concluding 'Nobody respects me,' you describe: 'My cousin interrupted my sentence, and I felt hurt.' Then you re-engage calmly in the evening.",
+      "exercise": {
+        "type": "text_prompt",
+        "prompt": "Rewrite one upsetting assumption into a calm factual statement starting with 'I notice the thought that...'"
+      },
+      "reflection": "How did naming a thought as a thought change its emotional weight?",
+      "clinicalRecord": {
+        "skillName": "Mindfulness 'What' Skills: Describe & Participate",
+        "clinicalSource": "Linehan DBT Skills Training Framework (2015)",
+        "originalAuthor": "Marsha M. Linehan, PhD",
+        "evidenceCategory": "Established core DBT mindfulness skill",
+        "intendedPopulation": "Clinical and general populations",
+        "contraindications": "None specific; maintain self-compassion.",
+        "reviewDate": "2026-12-28",
+        "reviewerName": "Dr. Yohanis Ewunetu (Draft Clinical Review)",
+        "contentVersion": "1.0.0"
+      }
+    },
+    {
+      "id": "m1_how_skills",
+      "module": "mindfulness",
+      "image": "./radical-acceptance.svg",
+      "durationMin": 4,
+      "title": "'How' Skills: Nonjudgmentally, One-Mindfully & Effectively",
+      "summary": "Bring fairness, single focus, and practical wisdom to every mindfulness moment.",
+      "definition": "The three 'How' skills guide how you practice: Nonjudgmentally (noticing helpful/harmful consequences without attacking your worth), One-Mindfully (doing one thing at a time), and Effectively (focusing on what actually works toward your goals rather than winning an argument).",
+      "whyUseful": "Self-blame adds shame on top of pain. Multitasking increases overwhelm. Effectiveness keeps your long-term peace and goals intact.",
+      "whenToUse": "When harsh inner criticism starts, when juggling too many worries at once, or during tense disagreements.",
+      "cautions": "Nonjudgmental awareness does NOT mean approving of mistreatment or ignoring real risks — it means describing consequences clearly without self-hatred.",
+      "steps": [
+        "Nonjudgmentally: Catch labels like 'stupid' or 'terrible' and replace them with plain facts and feelings.",
+        "One-Mindfully: Close extra tabs or distractions and do just one simple task for 3 minutes.",
+        "Effectively: Ask yourself, 'What is my real goal right now, and will this reaction move me closer to it or further away?'"
+      ],
+      "example": "A coworker misses a shared deadline. Rather than snapping 'You are irresponsible' (ineffective), you focus on what works: 'I feel stressed about our deadline. How can we divide the remaining pages today?'",
+      "exercise": {
+        "type": "checklist",
+        "items": [
+          "Replaced one harsh label with a factual observation",
+          "Completed one daily task without multitasking",
+          "Chose what works over proving I was right"
+        ]
+      },
+      "reflection": "Which of the three 'How' skills would bring you the most relief this week?",
+      "clinicalRecord": {
+        "skillName": "Mindfulness 'How' Skills",
+        "clinicalSource": "Linehan DBT Skills Training Framework (2015)",
+        "originalAuthor": "Marsha M. Linehan, PhD",
+        "evidenceCategory": "Established core DBT mindfulness skill",
+        "intendedPopulation": "Clinical and general populations",
+        "contraindications": "Clarify that nonjudgmental stance does not tolerate abuse or harm.",
+        "reviewDate": "2026-12-28",
+        "reviewerName": "Dr. Yohanis Ewunetu (Draft Clinical Review)",
+        "contentVersion": "1.0.0"
+      }
+    },
+    {
+      "id": "m1_breathing",
+      "module": "mindfulness",
+      "image": "./breathing.svg",
+      "durationMin": 3,
+      "title": "Mindful Breathing & Body Awareness",
+      "summary": "Use a gentle, slightly longer exhale to settle physical arousal anywhere, offline.",
+      "definition": "Mindful breathing anchors your attention to the physical rhythm of breath. Making the exhale gently longer than the inhale (such as 4 seconds in, 6 seconds out) signals calm to your nervous system.",
+      "whyUseful": "Slowing the breath lowers heart rate and muscle tension within minutes so Wise Mind can return.",
+      "whenToUse": "When your heart races, before sleep, before difficult conversations, or during study/work stress.",
+      "cautions": "Never strain, hyperventilate, or hold your breath forcefully. If you have asthma or breath-focused panic, breathe naturally and focus on relaxing your hands and shoulders instead.",
+      "steps": [
+        "Unclench your jaw and drop your shoulders slightly.",
+        "Inhale softly through your nose for about 4 seconds.",
+        "Pause comfortably for 1 second.",
+        "Exhale slowly and smoothly for about 6 seconds.",
+        "Repeat for 5–8 gentle cycles."
+      ],
+      "example": "Before stepping into an oral exam or medical appointment, you take six quiet 4–6 breaths in the hallway until your voice feels steadier.",
+      "exercise": {
+        "type": "launch_practice",
+        "practiceId": "paced_breathing",
+        "prompt": "Try the 3-Minute Visual Paced Breathing guide right now in Practice With Me."
+      },
+      "reflection": "Which part of your body softened most during slow exhalations?",
+      "clinicalRecord": {
+        "skillName": "Mindful & Paced Breathing",
+        "clinicalSource": "Linehan DBT Skills (2015); WHO Doing What Matters in Times of Stress (2020)",
+        "originalAuthor": "Linehan / WHO",
+        "evidenceCategory": "Evidence-based autonomic calming & mindfulness skill",
+        "intendedPopulation": "General and clinical populations",
+        "contraindications": "Avoid forced breath-holding; adapt for respiratory illness or breath-triggered anxiety.",
+        "reviewDate": "2026-12-28",
+        "reviewerName": "Dr. Yohanis Ewunetu (Draft Clinical Review)",
+        "contentVersion": "1.0.0"
+      }
+    },
+    {
+      "id": "m1_grounding_compassion",
+      "module": "mindfulness",
+      "image": "./grounding.svg",
+      "durationMin": 3,
+      "title": "5-4-3-2-1 Grounding & Loving-Kindness",
+      "summary": "Anchor yourself in your five senses and offer yourself quiet, steady self-compassion.",
+      "definition": "5-4-3-2-1 grounding brings a spiraling or numb mind back to the safe physical environment. Loving-kindness adds simple warm wishes ('May I be safe, may I be steady') to soften harsh self-criticism and anger.",
+      "whyUseful": "Interrupts panic, dissociation, and late-night worry loops while cultivating warmth toward yourself and others.",
+      "whenToUse": "When feeling overwhelmed, unreal, numb, lonely, or harsh toward yourself.",
+      "cautions": "Keep your eyes open while grounding. For loving-kindness, start with a kind wish for yourself or someone easy to care about before trying difficult people.",
+      "steps": [
+        "Name 5 neutral things you can SEE in your space.",
+        "Feel 4 physical sensations you can TOUCH (chair, clothes, floor, air).",
+        "Notice 3 SOUNDS near or far.",
+        "Notice 2 SMELLS (or recall soothing aromas like coffee, rain, or eucalyptus).",
+        "Notice 1 TASTE or sip water, then offer yourself one quiet wish: 'May I be safe and steady in this moment.'"
+      ],
+      "example": "Awake at midnight with heavy worries, you sit up, touch your blanket, listen to quiet night sounds, sip water, and say gently: 'This night is hard, and I only need to get through right now safely.'",
+      "exercise": {
+        "type": "launch_practice",
+        "practiceId": "grounding_54321",
+        "prompt": "Open the interactive 5-4-3-2-1 Grounding Checklist in Practice With Me."
+      },
+      "reflection": "What one kind phrase feels believable and comforting for you on hard days?",
+      "clinicalRecord": {
+        "skillName": "Sensory Grounding & Loving-Kindness",
+        "clinicalSource": "WHO Doing What Matters in Times of Stress (2020); Linehan DBT Loving-Kindness (2015)",
+        "originalAuthor": "WHO / Marsha M. Linehan, PhD",
+        "evidenceCategory": "Evidence-informed grounding & compassion practice",
+        "intendedPopulation": "General and clinical populations",
+        "contraindications": "Keep eyes open if closing eyes increases distress.",
+        "reviewDate": "2026-12-28",
+        "reviewerName": "Dr. Yohanis Ewunetu (Draft Clinical Review)",
+        "contentVersion": "1.0.0"
+      }
+    },
+    {
+      "id": "m2_stop",
+      "module": "distress_tolerance",
+      "image": "./stop-pause.svg",
+      "durationMin": 3,
+      "title": "STOP Skill: Crisis Pause",
+      "summary": "Freeze impulsive reactions for 60 seconds so you do not make a painful moment worse.",
+      "definition": "STOP gives you four rapid crisis steps: Stop (freeze, do not speak or act), Take a step back (breathe and step away mentally or physically), Observe (facts, feelings, urges), and Proceed mindfully (choose an action that protects your safety and goals).",
+      "whyUseful": "Intense urges feel urgent, but even a one-minute pause prevents harmful texts, shouting, quitting, or self-harm.",
+      "whenToUse": "The exact instant you feel a wave of anger, panic, rejection, or an urge to react impulsively.",
+      "cautions": "Never let a skill delay urgent emergency care if you are in immediate physical or suicidal danger.",
+      "steps": [
+        "S — Stop: Freeze. Keep hands still and set down your phone. Do not react yet.",
+        "T — Take a step back: Take one slow breath and step back from the trigger if safe.",
+        "O — Observe: Notice the facts, your body sensations, your emotion, and the urge pulling at you.",
+        "P — Proceed mindfully: Ask which action will keep you safe and not make tomorrow harder."
+      ],
+      "example": "Someone close leaves your message unread all afternoon. Instead of sending angry messages, you put the phone face down, take 3 breaths, notice 'I feel hurt and anxious,' and decide to go wash your face first.",
+      "exercise": {
+        "type": "launch_practice",
+        "practiceId": "stop_reset",
+        "prompt": "Run the guided 1-Minute STOP Crisis Pause now."
+      },
+      "reflection": "What simple physical habit (like putting your phone down) can become your personal STOP cue?",
+      "clinicalRecord": {
+        "skillName": "STOP Crisis Survival Skill",
+        "clinicalSource": "Linehan DBT Skills Training Manual, 2nd Ed. (2015)",
+        "originalAuthor": "Marsha M. Linehan, PhD",
+        "evidenceCategory": "Established DBT distress tolerance skill",
+        "intendedPopulation": "Clinical and general populations",
+        "contraindications": "Must never delay urgent medical or crisis support.",
+        "reviewDate": "2026-12-28",
+        "reviewerName": "Dr. Yohanis Ewunetu (Draft Clinical Review)",
+        "contentVersion": "1.0.0"
+      }
+    },
+    {
+      "id": "m2_pros_cons",
+      "module": "distress_tolerance",
+      "image": "./stop-pause.svg",
+      "durationMin": 5,
+      "title": "Crisis Pros & Cons",
+      "summary": "Weigh both short-term and long-term outcomes of acting on an urge versus tolerating it.",
+      "definition": "In crisis, our mind zooms in on immediate relief and forgets long-term consequences. Crisis Pros & Cons looks clearly at all four boxes: Pros & Cons of acting on the urge, AND Pros & Cons of resisting the urge.",
+      "whyUseful": "Reviewing your own reasons reconnects you with your dignity, safety, and long-term goals before acting impulsively.",
+      "whenToUse": "Practice when calm to prepare ahead, and review during strong urges to lash out, quit, or act harmfully.",
+      "cautions": "Never use Pros & Cons to rationalize self-harm. If self-harm urges feel unsafe, open Help Me Right Now and your Safety Plan immediately.",
+      "steps": [
+        "Name the specific impulsive urge clearly.",
+        "Write the short-term Pros AND the short/long-term Cons of acting on the urge.",
+        "Write the Pros of resisting (self-respect, safety, fewer regrets) AND honestly note the temporary discomfort of waiting it out.",
+        "Choose the path your future self will thank you for."
+      ],
+      "example": "Urge: Walk out of a difficult workplace meeting without explanation. Cons of acting: job risk, shame tomorrow. Pros of resisting: protecting livelihood, requesting a calm private conversation after cooling down.",
+      "exercise": {
+        "type": "pros_cons",
+        "prompt": "Complete your private 4-box Crisis Pros & Cons worksheet below:"
+      },
+      "reflection": "Which personal value (family, health, goals, self-respect) helps you wait out a difficult urge?",
+      "clinicalRecord": {
+        "skillName": "Crisis Pros and Cons",
+        "clinicalSource": "Linehan DBT Skills Training Manual, 2nd Ed. (2015)",
+        "originalAuthor": "Marsha M. Linehan, PhD",
+        "evidenceCategory": "Established DBT distress tolerance skill",
+        "intendedPopulation": "Clinical and general populations",
+        "contraindications": "Prioritize human crisis support during active suicidal danger.",
+        "reviewDate": "2026-12-28",
+        "reviewerName": "Dr. Yohanis Ewunetu (Draft Clinical Review)",
+        "contentVersion": "1.0.0"
+      }
+    },
+    {
+      "id": "m2_tip",
+      "module": "distress_tolerance",
+      "image": "./breathing.svg",
+      "durationMin": 5,
+      "title": "TIP Skills: Settle Extreme Body Arousal",
+      "summary": "Safely lower intense physical alarm using cool water, brief movement, paced breathing, and muscle relaxation.",
+      "definition": "When emotional intensity hits 8–10/10, reasoning alone is difficult because your body is in full alarm. TIP gently shifts body physiology first: Temperature (cool tap water on cheeks/forehead), Intense/brisk brief movement, Paced breathing, and Paired muscle relaxation.",
+      "whyUseful": "Changing body arousal lowers racing heart rate and muscle tension quickly so crisis urges become easier to survive.",
+      "whenToUse": "During acute panic, intense rage, or overwhelming physical tension — ONLY after reviewing the medical safety notice below.",
+      "cautions": "MEDICAL SAFETY SCREENING: Do NOT apply cold water to the face if you have heart disease, slow heart rate (bradycardia), fainting history, uncontrolled high blood pressure, eating disorder medical complications, or cold hypersensitivity. Never use extreme ice immersion. Do NOT perform vigorous exercise if you have cardiac, respiratory, or orthopedic restrictions — use gentle Paced Breathing or Paired Muscle Relaxation instead.",
+      "steps": [
+        "T — Cool Temperature (if medically safe): Splash cool tap water on your face or hold a cool damp cloth over your upper cheeks for 15–30 seconds while seated.",
+        "I — Safe Movement (if medically cleared): Take a brisk 5-minute walk or stretch safely to burn off excess adrenaline.",
+        "P — Paced Breathing (safest for nearly everyone): Inhale 4 seconds, exhale 6 seconds for 2–3 minutes.",
+        "P — Paired Muscle Relaxation: Lightly tense shoulders or fists for 4 seconds on inhale; release fully on slow exhale while saying 'relax.'"
+      ],
+      "example": "After a shocking argument leaves your hands trembling, you step into the washroom, rinse your face gently with cool tap water, sit down, and complete 8 rounds of 4–6 paced breathing.",
+      "exercise": {
+        "type": "checklist",
+        "items": [
+          "I read the medical safety screening cautions carefully",
+          "I practiced Paced Breathing (4s in / 6s out) or Paired Muscle Relaxation",
+          "I noticed whether my physical tension dropped even 1 or 2 points"
+        ]
+      },
+      "reflection": "Which TIP option feels safest and easiest to use in your everyday setting?",
+      "clinicalRecord": {
+        "skillName": "TIP Physiological Distress Skills",
+        "clinicalSource": "Linehan DBT Skills Training Manual, 2nd Ed. (2015)",
+        "originalAuthor": "Marsha M. Linehan, PhD",
+        "evidenceCategory": "Established DBT physiological crisis survival skill",
+        "intendedPopulation": "Clinical and general users after medical contraindication screening",
+        "contraindications": "Avoid facial cold reflex with cardiac arrhythmia, bradycardia, eating disorder instability, uncontrolled hypertension, or cold sensitivity. Avoid vigorous exercise if medically restricted.",
+        "reviewDate": "2026-12-28",
+        "reviewerName": "Dr. Yohanis Ewunetu (Draft Clinical Review)",
+        "contentVersion": "1.0.0"
+      }
+    },
+    {
+      "id": "m2_accepts",
+      "module": "distress_tolerance",
+      "image": "./emotional-waves.svg",
+      "durationMin": 4,
+      "title": "Wise Mind ACCEPTS: Healthy Distraction",
+      "summary": "Give an overwhelmed mind a temporary safe break until emotional intensity falls.",
+      "definition": "ACCEPTS outlines seven healthy ways to pause painful rumination temporarily: Activities, Contributing, Comparisons (perspective on past resilience), Emotions (calming/uplifting music or media), Pushing away temporarily, Thoughts (mental puzzles), and Sensations (safe grounding).",
+      "whyUseful": "When a problem cannot be fixed right this minute, safe distraction stops escalation until Wise Mind returns.",
+      "whenToUse": "When replaying a problem late at night or in high distress only intensifies pain without solving it.",
+      "cautions": "Distraction is a short-term bridge, not permanent avoidance. Never substitute painful physical sensations or harmful substances.",
+      "steps": [
+        "Activities: Cook a simple meal, wash dishes, organize your desk, or take a short walk.",
+        "Contributing: Send a warm message to check on a friend or help a family member.",
+        "Comparisons: Gently recall a previous hard season you survived (without minimizing today's pain).",
+        "Emotions: Listen to calm Ethiopian instrumental melodies or watch something lighthearted.",
+        "Pushing away temporarily: Picture placing the worry in a closed box on a shelf for 2 hours.",
+        "Thoughts: Count backward from 100 by 7s or list Ethiopian towns alphabetically.",
+        "Sensations: Hold a warm cup of tea, wash hands in warm water, or step into cool fresh air."
+      ],
+      "example": "After a stressful evening call, you cannot resolve the disagreement tonight. You tidy the kitchen (Activity), play soft krar music (Emotion), and text a friend to ask how their week is going (Contributing).",
+      "exercise": {
+        "type": "text_prompt",
+        "prompt": "Write 2 realistic ACCEPTS activities you can keep ready for tough evenings:"
+      },
+      "reflection": "Which letter of ACCEPTS usually gives your mind the cleanest temporary reset?",
+      "clinicalRecord": {
+        "skillName": "Wise Mind ACCEPTS",
+        "clinicalSource": "Linehan DBT Skills Training Manual, 2nd Ed. (2015)",
+        "originalAuthor": "Marsha M. Linehan, PhD",
+        "evidenceCategory": "Established DBT distress tolerance skill",
+        "intendedPopulation": "Clinical and general populations",
+        "contraindications": "Avoid harmful/painful sensation substitutes; return to problem-solving when calm.",
+        "reviewDate": "2026-12-28",
+        "reviewerName": "Dr. Yohanis Ewunetu (Draft Clinical Review)",
+        "contentVersion": "1.0.0"
+      }
+    },
+    {
+      "id": "m2_self_soothe",
+      "module": "distress_tolerance",
+      "image": "./self-soothe.svg",
+      "durationMin": 3,
+      "title": "Self-Soothing Through the Five Senses",
+      "summary": "Comfort your nervous system gently through sight, hearing, smell, taste, and touch.",
+      "definition": "Self-soothing means treating yourself with warmth and tenderness using your five senses — much like caring for a tired friend — to send a physical signal of safety.",
+      "whyUseful": "Loneliness, sadness, and exhaustion often trigger harsh self-attacks. Gentle sensory care soothes distress without harm.",
+      "whenToUse": "When feeling depleted, sad, lonely, or recovering after an emotionally heavy day.",
+      "cautions": "Choose nourishing comforts rather than alcohol, substances, or habits that create distress afterward.",
+      "steps": [
+        "Vision: Look at green trees, morning sky, or a clean peaceful corner of your room.",
+        "Hearing: Listen to rain, birds, calm instrumental music, or soothing speech.",
+        "Smell: Notice the aroma of fresh coffee, spiced tea, eucalyptus leaves, or clean soap.",
+        "Taste: Sip warm tea, honey-lemon water, or eat a piece of fruit slowly.",
+        "Touch: Wrap yourself in a clean woven gabi or soft blanket, or rinse your hands with warm water."
+      ],
+      "example": "After a long tiring shift or exam day, you wrap a warm gabi around your shoulders, brew one cup of spiced tea, sit by the window, and focus on the warmth in your hands for five minutes.",
+      "exercise": {
+        "type": "checklist",
+        "items": [
+          "Vision: Looked at something peaceful",
+          "Hearing: Listened to a gentle sound",
+          "Smell / Taste: Sipped or smelled something comforting slowly",
+          "Touch: Offered myself warmth or physical comfort"
+        ]
+      },
+      "reflection": "Which of your five senses brings you the calmest relief?",
+      "clinicalRecord": {
+        "skillName": "Self-Soothing Through the Five Senses",
+        "clinicalSource": "Linehan DBT Skills Training Manual, 2nd Ed. (2015)",
+        "originalAuthor": "Marsha M. Linehan, PhD",
+        "evidenceCategory": "Established DBT distress tolerance skill",
+        "intendedPopulation": "Clinical and general populations",
+        "contraindications": "Avoid sensory cues tied to trauma or substance cravings.",
+        "reviewDate": "2026-12-28",
+        "reviewerName": "Dr. Yohanis Ewunetu (Draft Clinical Review)",
+        "contentVersion": "1.0.0"
+      }
+    },
+    {
+      "id": "m2_radical_acceptance",
+      "module": "distress_tolerance",
+      "image": "./radical-acceptance.svg",
+      "durationMin": 5,
+      "title": "Radical Acceptance, Turning the Mind & Willing Hands",
+      "summary": "Acknowledge painful reality as it is to stop turning unavoidable pain into deeper suffering.",
+      "definition": "Radical Acceptance means acknowledging reality as it is right now, even when it hurts. Turning the Mind means choosing acceptance again and again whenever resentment pulls you back. Half-Smiling and Willing Hands (open relaxed palms) help the body soften clenched resistance.",
+      "whyUseful": "Fighting unchangeable facts ('This cannot be happening!') drains energy and deepens misery. Seeing reality clearly frees you to grieve and plan wise next steps.",
+      "whenToUse": "Facing disappointment, rejection, exam failure, bereavement, family conflict, or uncertainty you cannot immediately alter.",
+      "cautions": "IMPORTANT BOUNDARY: Radical Acceptance NEVER means approval, liking what happened, tolerating abuse, giving up personal boundaries, or staying in an unsafe situation. You can acknowledge 'This happened' AND still protect yourself and seek change.",
+      "steps": [
+        "Notice where you are fighting facts ('It shouldn't have happened!').",
+        "Remind yourself: 'This moment has real causes; fighting the fact that it happened will not undo it.'",
+        "Adopt Willing Hands & Half-Smile: Unclench fists, place palms open upward on your lap, and soften your face gently.",
+        "Say quietly: 'I do not like this, AND it is what happened. What safe, wise step can I take next?'",
+        "Expect to Turn the Mind back toward acceptance repeatedly — that is part of the skill."
+      ],
+      "example": "You did not get a job or exam score you worked hard for. Instead of staying frozen in 'My future is ruined,' you open your palms, allow yourself to feel disappointed, and plan your next step when steadier.",
+      "exercise": {
+        "type": "text_prompt",
+        "prompt": "Write one painful reality you cannot change today, plus one safe, constructive step you CAN choose:"
+      },
+      "reflection": "How did opening your palms into Willing Hands affect the tension in your chest or shoulders?",
+      "clinicalRecord": {
+        "skillName": "Radical Acceptance, Turning the Mind, Half-Smiling & Willing Hands",
+        "clinicalSource": "Linehan DBT Skills Training Manual, 2nd Ed. (2015)",
+        "originalAuthor": "Marsha M. Linehan, PhD",
+        "evidenceCategory": "Established DBT reality acceptance skill",
+        "intendedPopulation": "Clinical and general populations",
+        "contraindications": "Always distinguish acceptance from approval, passivity, or tolerating abuse.",
+        "reviewDate": "2026-12-28",
+        "reviewerName": "Dr. Yohanis Ewunetu (Draft Clinical Review)",
+        "contentVersion": "1.0.0"
+      }
+    },
+    {
+      "id": "m3_understand_emotions",
+      "module": "emotion_regulation",
+      "image": "./emotion-chain.svg",
+      "durationMin": 4,
+      "title": "Understanding & Naming Emotions",
+      "summary": "Learn what emotions do for you and how naming them accurately lowers emotional overwhelm.",
+      "definition": "Emotions are not enemies or signs of weakness — they serve three vital human functions: motivating action, communicating to others, and giving signals to ourselves. Yet emotions are signals, not always literal facts.",
+      "whyUseful": "When we feel 'just bad' or 'overwhelmed,' everything blurs together. Naming specific emotions (hurt, disappointed, anxious, ashamed, angry) calms the alarm system and guides you to the right skill.",
+      "whenToUse": "Whenever feelings feel jumbled, confusing, or too big to explain.",
+      "cautions": "Observe emotions with curiosity rather than judging yourself for having them.",
+      "steps": [
+        "Notice the prompting event (what happened right before the feeling rose?).",
+        "Notice your interpretation (what story did your mind tell about that event?).",
+        "Scan your body sensations (tight chest, hot face, heavy fatigue, hollow stomach).",
+        "Give the feeling a clear name (e.g., 'sadness and hurt' or 'fear of rejection') and notice its action urge."
+      ],
+      "example": "Instead of saying 'I'm losing my mind,' you trace it: 'My friend canceled our coffee plan → thought: they don't value me → body: heavy chest → emotion: sadness & anxiety → urge: block them.'",
+      "exercise": {
+        "type": "emotion_chain",
+        "prompt": "Map one recent emotional experience step-by-step below (you can also save it directly into your Emotional Diary):"
+      },
+      "reflection": "Which emotion is hardest for you to name accurately when it shows up?",
+      "clinicalRecord": {
+        "skillName": "Understanding, Functions & Naming of Emotions",
+        "clinicalSource": "Linehan DBT Skills Training Manual, 2nd Ed. (2015)",
+        "originalAuthor": "Marsha M. Linehan, PhD",
+        "evidenceCategory": "Established DBT emotion regulation foundation",
+        "intendedPopulation": "Clinical and general populations",
+        "contraindications": "None specific; avoid self-blame.",
+        "reviewDate": "2026-12-28",
+        "reviewerName": "Dr. Yohanis Ewunetu (Draft Clinical Review)",
+        "contentVersion": "1.0.0"
+      }
+    },
+    {
+      "id": "m3_check_facts_opposite",
+      "module": "emotion_regulation",
+      "image": "./wise-mind.svg",
+      "durationMin": 5,
+      "title": "Check the Facts & Opposite Action",
+      "summary": "Test assumptions against reality and gently act opposite to unhelpful emotional urges.",
+      "definition": "Check the Facts asks whether your emotion or its intensity fits the actual observable facts rather than assumptions. When an emotion does not fit the facts — or acting on its urge would hurt you — Opposite Action means acting all the way opposite to the urge (e.g., gently approaching safe tasks when anxious, getting gently active when sad, stepping back kindly when angry).",
+      "whyUseful": "Changing thoughts to match facts and changing posture/actions sends a powerful new signal to the emotional brain.",
+      "whenToUse": "When anxiety pushes you to avoid safe goals, sadness urges total isolation, or anger urges attacking someone you care about.",
+      "cautions": "Never use Opposite Action to approach genuinely unsafe situations or tolerate harm — if a threat is real, use Problem Solving and safety planning instead.",
+      "steps": [
+        "Name the emotion you want to shift and check the observable facts (Who, What, When, Where).",
+        "Ask: What other realistic explanations exist? What is the real likelihood of the worst-case scenario?",
+        "Ask Wise Mind: Is acting on this urge effective right now?",
+        "If not, choose one full Opposite Action (posture, facial expression, and behavior) and repeat gently."
+      ],
+      "example": "Feeling sad and exhausted after a lonely week, the urge is to stay in bed in the dark all Sunday. Opposite Action: open the curtains, shower, step outside for a 15-minute walk in sunlight, and call one supportive friend.",
+      "exercise": {
+        "type": "text_prompt",
+        "prompt": "Pick one recent emotion (fear, sadness, or anger). What was the urge, and what would one healthy Opposite Action look like?"
+      },
+      "reflection": "How can you tell the difference between a real threat (needing safety) and an assumption (needing Check the Facts)?",
+      "clinicalRecord": {
+        "skillName": "Check the Facts & Opposite Action",
+        "clinicalSource": "Linehan DBT Skills Training Manual, 2nd Ed. (2015)",
+        "originalAuthor": "Marsha M. Linehan, PhD",
+        "evidenceCategory": "Evidence-based CBT/DBT emotion regulation strategies",
+        "intendedPopulation": "Clinical and general populations",
+        "contraindications": "Do not apply Opposite Action to justified fear in genuinely dangerous or abusive settings.",
+        "reviewDate": "2026-12-28",
+        "reviewerName": "Dr. Yohanis Ewunetu (Draft Clinical Review)",
+        "contentVersion": "1.0.0"
+      }
+    },
+    {
+      "id": "m4_dear_man",
+      "module": "interpersonal_effectiveness",
+      "image": "./communication.svg",
+      "durationMin": 5,
+      "title": "DEAR MAN: Asking Clearly & Saying No",
+      "summary": "Communicate your needs or boundaries clearly without aggression or shutting down.",
+      "definition": "DEAR MAN is a structured guide for getting your objective taken seriously: Describe the facts, Express your feelings, Assert your request or 'no' clearly, Reinforce the positive benefit, stay Mindful of your point, Appear confident, and Negotiate respectfully when appropriate.",
+      "whyUseful": "Helps replace silent resentment, mind-reading expectations, or explosive arguments with clear, respectful communication.",
+      "whenToUse": "Asking a relative, partner, friend, supervisor, or clinician for something important — or saying no to an unreasonable demand.",
+      "cautions": "Interpersonal skills are for honest, respectful communication — never to manipulate others or override someone else's legitimate boundaries.",
+      "steps": [
+        "D — Describe the facts plainly without blame.",
+        "E — Express your feeling using 'I feel…' instead of 'You always…'",
+        "A — Assert specifically what you are asking for (or clearly say no).",
+        "R — Reinforce how it helps both of you or the relationship.",
+        "M — Stay Mindful (calmly repeat your point if sidetracked; don't take bait).",
+        "A — Appear confident (steady tone, calm posture).",
+        "N — Negotiate if a fair middle ground exists."
+      ],
+      "example": "With a close family member who frequently borrows money without returning it: 'Last month I lent 2,000 Birr and it hasn't been returned yet (D). I feel stressed about my own rent (E). I cannot lend money this month (A). Keeping my budget steady helps me stay well and supportive in other ways (R).'",
+      "exercise": {
+        "type": "text_prompt",
+        "prompt": "Draft a short 4-line DEAR script (Describe, Express, Assert, Reinforce) for one real conversation:"
+      },
+      "reflection": "Which step of DEAR MAN feels hardest for you — Describing without blame, or Asserting clearly?",
+      "clinicalRecord": {
+        "skillName": "Objectives Effectiveness: DEAR MAN",
+        "clinicalSource": "Linehan DBT Skills Training Manual, 2nd Ed. (2015)",
+        "originalAuthor": "Marsha M. Linehan, PhD",
+        "evidenceCategory": "Established DBT interpersonal effectiveness skill",
+        "intendedPopulation": "Clinical and general populations",
+        "contraindications": "Prioritize physical safety first in abusive or violent relationships rather than standard assertiveness scripts.",
+        "reviewDate": "2026-12-28",
+        "reviewerName": "Dr. Yohanis Ewunetu (Draft Clinical Review)",
+        "contentVersion": "1.0.0"
+      }
+    },
+    {
+      "id": "m4_give_fast",
+      "module": "interpersonal_effectiveness",
+      "image": "./communication.svg",
+      "durationMin": 4,
+      "title": "GIVE & FAST: Protecting Relationships & Self-Respect",
+      "summary": "Balance warmth toward people you care about with dignity and honesty toward yourself.",
+      "definition": "GIVE protects relationships (be Gentle, act Interested, Validate the other person's perspective, use an Easy manner). FAST protects your self-respect (be Fair to both sides, no over-Apologies, Stick to your values, be Truthful).",
+      "whyUseful": "Winning an argument while hurting someone you love costs too much; giving in while betraying your values builds resentment. GIVE and FAST keep both balanced.",
+      "whenToUse": "During family disagreements, partner misunderstandings, workplace feedback, or setting boundaries with friends.",
+      "cautions": "Validation does not mean agreeing with disrespect. Keep both GIVE (care for relationships) and FAST (respect for yourself) in balance.",
+      "steps": [
+        "GIVE — Gentle: Speak respectfully without insults, threats, or mocking.",
+        "GIVE — Interested & Validate: Listen without interrupting and acknowledge what makes sense in their view.",
+        "GIVE — Easy manner: Keep a calm, approachable tone rather than harsh pressure.",
+        "FAST — Fair & Truthful: Be honest without exaggerating or pretending helplessness.",
+        "FAST — No over-apologizing & Stick to values: Don't apologize merely for having a legitimate need or opinion."
+      ],
+      "example": "A partner has not replied all day. Instead of accusing ('You never care!'), you use GIVE + FAST: 'I know work gets hectic for you (V), and I felt anxious not hearing from you (T). Could we send a quick text if one of us gets busy?'",
+      "exercise": {
+        "type": "checklist",
+        "items": [
+          "Listened to someone without interrupting (Interested)",
+          "Validated one real feeling or effort in someone else (Validate)",
+          "Stated a need truthfully without over-apologizing (FAST)"
+        ]
+      },
+      "reflection": "Do you tend to sacrifice your own self-respect (needing FAST) or push too hard on relationships (needing GIVE)?",
+      "clinicalRecord": {
+        "skillName": "Relationship (GIVE) & Self-Respect (FAST) Effectiveness",
+        "clinicalSource": "Linehan DBT Skills Training Manual, 2nd Ed. (2015)",
+        "originalAuthor": "Marsha M. Linehan, PhD",
+        "evidenceCategory": "Established DBT interpersonal effectiveness skills",
+        "intendedPopulation": "Clinical and general populations",
+        "contraindications": "Do not apply standard relationship-keeping scripts in unsafe/abusive dynamics; prioritize safety.",
+        "reviewDate": "2026-12-28",
+        "reviewerName": "Dr. Yohanis Ewunetu (Draft Clinical Review)",
+        "contentVersion": "1.0.0"
+      }
+    },
+    {
+      "id": "m1_thoughts_emotions",
+      "module": "mindfulness",
+      "image": "./emotional-waves.svg",
+      "durationMin": 4,
+      "title": "Mindfulness of Current Thoughts & Emotions",
+      "summary": "Let painful thoughts pass like clouds and experience emotions like waves without fighting or obeying them.",
+      "definition": "Mindfulness of Current Thoughts means observing thoughts as mental events ('I am having the thought that...') rather than commands or facts. Mindfulness of Current Emotions means letting an emotion rise, peak, and naturally fall like a wave without suppressing it or acting impulsively on it.",
+      "whyUseful": "Trying to force painful thoughts or emotions away often makes them bounce back louder. Watching them with gentle curiosity helps them lose urgency and pass.",
+      "whenToUse": "When stuck in repetitive worry, shame loops, grief, or intense emotions that do not require immediate action.",
+      "cautions": "If distress feels unbearable or triggers unsafe urges, switch immediately to Distress Tolerance (STOP, TIP, or Help Me Right Now).",
+      "steps": [
+        "Notice the thought or emotion arriving: 'A wave of sadness is here' or 'My mind is telling a worry story.'",
+        "Picture thoughts drifting past like leaves on a stream or clouds across the sky — do not jump in or argue with them.",
+        "Locate the emotion in your body (warmth, heaviness, tightness) and breathe gently around it without pushing it away.",
+        "Remind yourself: 'I am not my emotion, and I do not have to act on every thought or urge.'"
+      ],
+      "example": "Before sleep, thoughts about a past mistake keep replaying. Instead of debating each thought until 2 AM, you whisper 'There is the regret thought again,' unclench your jaw, and return attention to the slow rhythm of your exhale.",
+      "exercise": {
+        "type": "launch_practice",
+        "practiceId": "emotion_wave_surf",
+        "prompt": "Practice the 5-Minute Riding the Emotional Wave exercise in Practice With Me."
+      },
+      "reflection": "What happens to a painful thought when you stop fighting it and simply label it as 'a thought'?",
+      "clinicalRecord": {
+        "skillName": "Mindfulness of Current Thoughts & Current Emotions",
+        "clinicalSource": "Linehan DBT Skills Training Manual, 2nd Ed. (2015)",
+        "originalAuthor": "Marsha M. Linehan, PhD",
+        "evidenceCategory": "Established DBT mindfulness & acceptance skill",
+        "intendedPopulation": "Clinical and general populations",
+        "contraindications": "Switch to physiological stabilization or crisis support if arousal exceeds skills breakdown point.",
+        "reviewDate": "2026-12-28",
+        "reviewerName": "Dr. Yohanis Ewunetu (Draft Clinical Review)",
+        "contentVersion": "1.1.0"
+      }
+    },
+    {
+      "id": "m1_middle_path_mindfulness",
+      "module": "mindfulness",
+      "image": "./middle-path.svg",
+      "durationMin": 4,
+      "title": "Walking the Middle Path: Doing Mind & Being Mind",
+      "summary": "Balance striving to achieve goals with resting fully in the present moment.",
+      "definition": "Doing Mind focuses on tasks, fixing problems, and chasing goals. Being Mind focuses on simply experiencing the present moment without trying to fix anything. Walking the Middle Path blends both: working steadily toward meaningful goals while still being awake to life today.",
+      "whyUseful": "Pure Doing Mind leads to burnout and constant stress; pure Being Mind can leave important responsibilities undone. Wise Mind balances effort with rest.",
+      "whenToUse": "When feeling burnt out from nonstop pressure, or when feeling stuck in all-or-nothing perfectionism.",
+      "cautions": "Balance shifts day by day — resting when exhausted is wise effectiveness, not laziness.",
+      "steps": [
+        "Notice which extreme is pulling you right now: nonstop pressure ('I must fix everything today') or total shutdown ('Nothing matters').",
+        "Replace 'either-or' with 'both-and': 'I can work hard on my goals AND take a quiet 15-minute break.'",
+        "Choose one focused task for Doing Mind, followed by one brief unhurried moment of Being Mind (such as drinking tea without checking your phone)."
+      ],
+      "example": "A busy student feels guilty taking a break before exams. Walking the Middle Path: 'I care deeply about preparing well AND my brain retains more when I rest for 20 minutes and eat a proper meal.'",
+      "exercise": {
+        "type": "text_prompt",
+        "prompt": "Write one 'Both–And' Middle Path balance you need this week (e.g., 'I can accept X AND work toward Y'):"
+      },
+      "reflection": "Which side do you usually lean toward too heavily — nonstop Doing Mind or shutting down?",
+      "clinicalRecord": {
+        "skillName": "Skillful Means (Doing/Being Mind) & Walking the Middle Path",
+        "clinicalSource": "Linehan DBT Skills Training Manual, 2nd Ed. (2015)",
+        "originalAuthor": "Marsha M. Linehan, PhD",
+        "evidenceCategory": "Established DBT mindfulness & dialectical integration skill",
+        "intendedPopulation": "Clinical and general populations",
+        "contraindications": "None specific.",
+        "reviewDate": "2026-12-28",
+        "reviewerName": "Dr. Yohanis Ewunetu (Draft Clinical Review)",
+        "contentVersion": "1.1.0"
+      }
+    },
+    {
+      "id": "m2_improve",
+      "module": "distress_tolerance",
+      "image": "./self-soothe.svg",
+      "durationMin": 4,
+      "title": "IMPROVE the Moment",
+      "summary": "Seven practical ways to make a difficult hour more bearable right now.",
+      "definition": "IMPROVE offers seven gentle crisis tools to replace immediate misery with steadiness: Imagery (picturing a peaceful safe place), Meaning (connecting to purpose or values), Prayer / Spiritual grounding (opening to faith, wisdom, or peace), Relaxation (softening tense muscles), One thing in the moment, brief healthy Vacation (a short 15-minute mental break), and Encouragement (speaking to yourself like a caring coach).",
+      "whyUseful": "Even when a painful circumstance cannot change immediately, softening how you experience the next hour prevents despair and impulsive harm.",
+      "whenToUse": "When waiting through stressful news, medical tests, grief, financial pressure, or long exhausting shifts.",
+      "cautions": "A brief 'Vacation' means a safe short pause (like stepping outside for 10 minutes or turning off social media for an evening) — never abandoning safety or using substances.",
+      "steps": [
+        "I — Imagery: Picture a calm highland morning, cool breeze, or safe room where you can breathe freely.",
+        "M — Meaning: Ask 'What value or lesson can I hold onto even in this hard season?'",
+        "P — Prayer / Spiritual grounding: If faith or quiet contemplation comforts you, ask for strength to carry today.",
+        "R — Relaxation: Unclench your jaw, drop your shoulders, or run the 5-minute Paired Muscle Relaxation guide.",
+        "O — One thing in the moment: Focus solely on this next single task; leave tomorrow for tomorrow.",
+        "V — Brief Vacation: Give yourself a guilt-free 15-minute rest away from demands.",
+        "E — Encouragement: Tell yourself steadily: 'I have survived hard days before. I can get through this hour.'"
+      ],
+      "example": "Waiting anxiously for important family news, you step away from your phone for 15 minutes (Vacation), relax your clenched shoulders (Relaxation), and repeat quietly: 'Just this hour. One breath at a time' (One thing + Encouragement).",
+      "exercise": {
+        "type": "checklist",
+        "items": [
+          "Imagery: Pictured a calm, safe scene for 30 seconds",
+          "Meaning or Prayer: Connected to a personal value, purpose, or quiet prayer",
+          "Relaxation or One Thing: Softened muscles and focused on just this moment",
+          "Brief Vacation or Encouragement: Gave myself a short break and one kind coaching phrase"
+        ]
+      },
+      "reflection": "Which two letters of IMPROVE feel most natural and meaningful in your own life?",
+      "clinicalRecord": {
+        "skillName": "IMPROVE the Moment Crisis Survival Skills",
+        "clinicalSource": "Linehan DBT Skills Training Manual, 2nd Ed. (2015)",
+        "originalAuthor": "Marsha M. Linehan, PhD",
+        "evidenceCategory": "Established DBT distress tolerance skill",
+        "intendedPopulation": "Clinical and general populations",
+        "contraindications": "Ensure 'Vacation' remains brief and safe; adapt 'Prayer' respectfully to each user's personal beliefs or secular values.",
+        "reviewDate": "2026-12-28",
+        "reviewerName": "Dr. Yohanis Ewunetu (Draft Clinical Review)",
+        "contentVersion": "1.1.0"
+      }
+    },
+    {
+      "id": "m2_willingness",
+      "module": "distress_tolerance",
+      "image": "./middle-path.svg",
+      "durationMin": 4,
+      "title": "Willingness vs. Willfulness & Accepting Difficult Realities",
+      "summary": "Shift from clenched resistance ('I refuse to accept this!') to effective, grounded willingness.",
+      "definition": "Willfulness is refusing to tolerate reality, trying to force control over what you cannot control, or sitting passively on your hands refusing to do what works. Willingness is listening to Wise Mind and doing what is genuinely effective in the reality in front of you.",
+      "whyUseful": "Willfulness traps us in bitterness during family conflict, rejection, loss, academic failure, or uncertainty. Willingness restores freedom and dignity.",
+      "whenToUse": "When you feel stubbornly stuck saying 'It's unfair, so I won't even try,' or trying to force another person to behave differently.",
+      "cautions": "Willingness NEVER means giving in to abuse, coercion, or violating your safety boundaries. Willingness means choosing what protects your well-being effectively.",
+      "steps": [
+        "Notice signs of willfulness in your body (tight fists, crossed arms, rigid jaw) and thoughts ('Why should I have to deal with this?').",
+        "Label it gently without shaming yourself: 'Willfulness is here right now.'",
+        "Physically shift posture: open your hands (Willing Hands) and take one slow exhale.",
+        "Ask Wise Mind: 'Given the reality actually in front of me, what is one effective step I am willing to take today?'"
+      ],
+      "example": "After a painful breakup or family disagreement, willfulness urges you to replay arguments endlessly or send sarcastic messages. Willingness says: 'This hurts deeply, AND I am willing to step back, care for my sleep tonight, and protect my peace.'",
+      "exercise": {
+        "type": "text_prompt",
+        "prompt": "Describe one situation where you noticed willfulness recently, and write one small willing step you could take instead:"
+      },
+      "reflection": "What helps you spot willfulness early before it drains your energy?",
+      "clinicalRecord": {
+        "skillName": "Willingness vs. Willfulness (Reality Acceptance)",
+        "clinicalSource": "Linehan DBT Skills Training Manual, 2nd Ed. (2015)",
+        "originalAuthor": "Marsha M. Linehan, PhD",
+        "evidenceCategory": "Established DBT reality acceptance skill",
+        "intendedPopulation": "Clinical and general populations",
+        "contraindications": "Clarify that willingness never means submitting to abuse or unsafe demands.",
+        "reviewDate": "2026-12-28",
+        "reviewerName": "Dr. Yohanis Ewunetu (Draft Clinical Review)",
+        "contentVersion": "1.1.0"
+      }
+    },
+    {
+      "id": "m2_extreme_emotions",
+      "module": "distress_tolerance",
+      "image": "./stop-pause.svg",
+      "durationMin": 4,
+      "title": "Managing Extreme Emotions & Skills Breakdown Point",
+      "summary": "Recognize when distress is too high for thinking skills and switch immediately to body-first stabilization.",
+      "definition": "Every human has a 'Skills Breakdown Point' — usually around 8–10/10 distress — where the emotional alarm overwhelms thinking, making complex worksheets or calm debate temporarily impossible. Recognizing this signal tells you to switch immediately to Crisis Survival skills (STOP, TIP, Grounding) or Human Support.",
+      "whyUseful": "Knowing your breakdown point prevents you from thinking 'DBT doesn't work for me' during intense panic or rage; it simply means body stabilization comes first.",
+      "whenToUse": "When your heart pounds, vision narrows, words stop making sense, or urges feel overwhelming.",
+      "cautions": "If extreme emotions include suicidal thoughts or urges to injure yourself, go straight to Help Me Right Now and connect with a human support person or emergency service.",
+      "steps": [
+        "Notice your personal early warning signs of approaching 8–10/10 intensity (racing pulse, shaking, tunnel vision, urge to smash/hide/harm).",
+        "Do NOT force complex problem-solving yet — switch immediately to Crisis Survival (STOP, Paced Breathing, or safe TIP steps).",
+        "Once intensity drops below 6–7/10, return to Emotion Regulation (Check the Facts) or Interpersonal skills.",
+        "Record your personal early signs inside Step 1 of My Personal Safety Plan."
+      ],
+      "example": "During a heated argument, your ears ring and your chest tightens (intensity 9/10). Recognizing your breakdown point, you say 'I need 15 minutes to cool down so we can talk respectfully,' step outside, breathe 4–6, and return when at 5/10.",
+      "exercise": {
+        "type": "text_prompt",
+        "prompt": "What are 2–3 physical or mental warning signs that tell you you are nearing your Skills Breakdown Point?"
+      },
+      "reflection": "How can reminding yourself 'Body calm first, thinking second' help during intense moments?",
+      "clinicalRecord": {
+        "skillName": "Managing Extreme Emotions / Skills Breakdown Point",
+        "clinicalSource": "Linehan DBT Skills Training Manual, 2nd Ed. (2015)",
+        "originalAuthor": "Marsha M. Linehan, PhD",
+        "evidenceCategory": "Established DBT clinical safety & arousal management concept",
+        "intendedPopulation": "Clinical (BPD, high dysregulation) and general populations",
+        "contraindications": "Always prioritize urgent human/emergency support when safety is at risk.",
+        "reviewDate": "2026-12-28",
+        "reviewerName": "Dr. Yohanis Ewunetu (Draft Clinical Review)",
+        "contentVersion": "1.1.0"
+      }
+    },
+    {
+      "id": "m3_emotion_myths",
+      "module": "emotion_regulation",
+      "image": "./emotion-chain.svg",
+      "durationMin": 4,
+      "title": "Challenging Emotion Myths",
+      "summary": "Spot hidden beliefs about feelings that trigger shame or keep intense distress stuck.",
+      "definition": "Emotion myths are common, unhelpful rules we absorb from family or culture — such as 'There is one right way to feel,' 'Showing sadness is weakness,' 'Painful feelings are bad,' or 'If I feel it intensely, it must be true.' Challenging these myths lowers secondary shame and opens space for regulation.",
+      "whyUseful": "Believing that painful feelings make you weak causes you to hide, suppress, or punish yourself — which actually fuels bigger emotional storms later.",
+      "whenToUse": "When you feel ashamed just for having an emotion, or when you tell yourself 'I must obey what I feel right now.'",
+      "cautions": "Challenging a myth does not invalidate your pain — your feelings make sense given their causes, AND you still have choices in how you respond.",
+      "steps": [
+        "Notice an emotion myth running in the background (e.g., 'Strong people never cry' or 'If I feel unloved, nobody loves me').",
+        "Check it against Wise Mind reality: 'Is this belief actually true for all humans, or is it an unhelpful myth?'",
+        "Replace it with a grounded truth: 'All emotions carry information, are temporary, and do not define my worth.'"
+      ],
+      "example": "Myth: 'Letting someone know I feel overwhelmed means I am weak.' Wise Mind challenge: 'Humans are wired for connection. Naming overwhelm calmly actually takes courage and helps me solve problems sooner.'",
+      "exercise": {
+        "type": "checklist",
+        "items": [
+          "Challenged: 'Painful emotions are bad/weak' → Feelings are normal human signals",
+          "Challenged: 'If I feel it strongly, it must be a fact' → Emotions are signals to check, not always literal facts",
+          "Challenged: 'Others know better than me how I should feel' → My private experience is valid even when I check facts"
+        ]
+      },
+      "reflection": "Which emotion myth did you hear most often while growing up?",
+      "clinicalRecord": {
+        "skillName": "Challenging Myths About Emotions",
+        "clinicalSource": "Linehan DBT Skills Training Manual, 2nd Ed. (2015)",
+        "originalAuthor": "Marsha M. Linehan, PhD",
+        "evidenceCategory": "Established DBT cognitive/psychoeducational skill",
+        "intendedPopulation": "Clinical and general populations",
+        "contraindications": "None specific.",
+        "reviewDate": "2026-12-28",
+        "reviewerName": "Dr. Yohanis Ewunetu (Draft Clinical Review)",
+        "contentVersion": "1.1.0"
+      }
+    },
+    {
+      "id": "m3_problem_solving",
+      "module": "emotion_regulation",
+      "image": "./emotion-chain.svg",
+      "durationMin": 5,
+      "title": "Problem Solving Unwanted Situations",
+      "summary": "When a painful emotion DOES fit the facts, solve the real-world problem step by step.",
+      "definition": "Sometimes sadness, anger, or anxiety fits the real facts (such as falling behind in classes, an unfair workload, or an unresolved conflict). When changing the situation is possible and effective, DBT Problem Solving turns overwhelm into one concrete action plan.",
+      "whyUseful": "Instead of feeling helpless or waiting for emotions to disappear on their own, solving even one piece of a real problem reduces emotional suffering at its source.",
+      "whenToUse": "After Check the Facts confirms that your emotion matches a real changeable problem.",
+      "cautions": "If a situation cannot be changed right now, switch to Radical Acceptance and Distress Tolerance instead of burning out trying to force it.",
+      "steps": [
+        "Describe the exact problem situation using plain facts (no harsh labels).",
+        "Identify your realistic, specific goal (what needs to happen for things to improve?).",
+        "Brainstorm several possible solutions — even imperfect ones — without judging yet.",
+        "Pick one realistic solution that fits your values and break it into the first tiny step.",
+        "Try the step, observe the result, and adjust kindly if needed."
+      ],
+      "example": "You feel persistent anxiety because three exams fall in the same week (fits the facts). Instead of panicking or avoiding books, you list the topics, set a 45-minute daily study block, and ask a classmate to review two tough chapters with you.",
+      "exercise": {
+        "type": "problem_solving",
+        "prompt": "Build a realistic offline Problem-Solving plan for one changeable challenge:"
+      },
+      "reflection": "What is the very first 10-minute step you could complete today toward your goal?",
+      "clinicalRecord": {
+        "skillName": "DBT Emotion Regulation Problem Solving",
+        "clinicalSource": "Linehan DBT Skills Training Manual, 2nd Ed. (2015); WHO Problem Management principles",
+        "originalAuthor": "Marsha M. Linehan, PhD",
+        "evidenceCategory": "Evidence-based behavioral problem-solving intervention",
+        "intendedPopulation": "Clinical and general populations",
+        "contraindications": "Use safety planning first if the problem involves domestic violence or acute threat.",
+        "reviewDate": "2026-12-28",
+        "reviewerName": "Dr. Yohanis Ewunetu (Draft Clinical Review)",
+        "contentVersion": "1.1.0"
+      }
+    },
+    {
+      "id": "m3_abc",
+      "module": "emotion_regulation",
+      "image": "./abc-please.svg",
+      "durationMin": 5,
+      "title": "ABC Skills: Accumulate Positives, Build Mastery & Cope Ahead",
+      "summary": "Build emotional resilience proactively through small joys, daily competence, and rehearsing tough moments.",
+      "definition": "ABC reduces long-term vulnerability to painful moods: Accumulate positive emotions (small pleasant daily experiences AND long-term steps toward personal values), Build mastery (doing one manageable challenging thing each day to feel capable), and Cope Ahead (mentally rehearsing how you will use DBT skills in an upcoming stressful event).",
+      "whyUseful": "Waiting until a crisis hits is exhausting. ABC builds an emotional 'savings account' of joy, confidence, and readiness.",
+      "whenToUse": "Every week as preventive self-care, and specifically before exams, family gatherings, clinic visits, or tough talks.",
+      "cautions": "Start very small when depressed or exhausted — making your bed, taking a 10-minute walk, or sharing coffee with a kind friend counts as real progress.",
+      "steps": [
+        "A — Accumulate Positives: Schedule one small pleasant event today and be mindful while enjoying it; also pick one long-term personal value and take one small step toward it.",
+        "B — Build Mastery: Complete one slightly challenging but achievable task daily so your brain experiences competence.",
+        "C — Cope Ahead: Picture an upcoming stressful moment in detail, decide which exact DBT skills you will use, rehearse coping smoothly in your mind, and finish with relaxation."
+      ],
+      "example": "You have a tense family meeting on Sunday. On Friday you use Cope Ahead: picture staying calm, using 4–6 breathing under the table, setting one clear boundary with DEAR MAN, and calling a supportive friend afterward.",
+      "exercise": {
+        "type": "cope_ahead",
+        "prompt": "Create a private offline Cope Ahead plan for one upcoming stressful moment:"
+      },
+      "reflection": "What is one small daily activity that genuinely brings you a sense of quiet accomplishment (Mastery)?",
+      "clinicalRecord": {
+        "skillName": "ABC Skills (Accumulate Positives, Build Mastery, Cope Ahead)",
+        "clinicalSource": "Linehan DBT Skills Training Manual, 2nd Ed. (2015)",
+        "originalAuthor": "Marsha M. Linehan, PhD",
+        "evidenceCategory": "Evidence-based behavioral activation & relapse-prevention skills",
+        "intendedPopulation": "Clinical and general populations",
+        "contraindications": "Keep tasks graded and achievable to avoid perfectionistic burnout.",
+        "reviewDate": "2026-12-28",
+        "reviewerName": "Dr. Yohanis Ewunetu (Draft Clinical Review)",
+        "contentVersion": "1.1.0"
+      }
+    },
+    {
+      "id": "m3_please_sleep",
+      "module": "emotion_regulation",
+      "image": "./sleep-calm.svg",
+      "durationMin": 5,
+      "title": "PLEASE Skills: Body Care & Balanced Sleep",
+      "summary": "Protect your emotional stability by caring for physical health, meals, substances, sleep, and movement.",
+      "definition": "Your brain lives inside your body — exhaustion, skipped meals, untreated illness, or substances drastically lower your threshold for Emotion Mind. PLEASE covers: treat PhysicaL illness (take prescribed care), balance Eating, avoid mood-Altering substances, balance Sleep, and get regular Exercise.",
+      "whyUseful": "Even strong coping skills feel twice as hard on 4 hours of sleep or an empty stomach. Steady physical basics give your emotions a calmer floor.",
+      "whenToUse": "Daily preventive maintenance, and whenever you notice sudden irritability, tearfulness, or low frustration tolerance.",
+      "cautions": "Never change or stop prescribed psychiatric or medical medications without consulting your prescribing clinician. Adapt exercise to your physical health and medical advice.",
+      "steps": [
+        "PL — Physical Illness: Attend medical follow-ups, take prescribed medications as directed, and rest when physically unwell.",
+        "E — Balanced Eating: Eat regular, nourishing meals and drink enough water; avoid long stretches of skipping meals.",
+        "A — Avoid Mood-Altering Substances: Avoid alcohol, khat, or unprescribed substances that destabilize sleep and mood.",
+        "S — Balanced Sleep: Keep a steady wake time, dim screens 30–60 minutes before bed, limit late caffeine, and use a calm wind-down routine.",
+        "E — Exercise: Aim for 20 minutes of gentle or moderate movement (walking, stretching) most days if medically safe."
+      ],
+      "example": "You notice intense irritability every Thursday afternoon. Checking PLEASE reveals you stayed scrolling on your phone past midnight and skipped lunch. Fixing sleep and eating a proper meal cuts the irritability in half.",
+      "exercise": {
+        "type": "checklist",
+        "items": [
+          "PL: Took care of physical health / prescribed medications today",
+          "E: Ate regular balanced meals and hydrated",
+          "A: Stayed clear of mood-altering substances",
+          "S: Protected a calmer bedtime & reduced late-night screen scrolling",
+          "E: Included gentle safe movement (e.g., walking or stretching)"
+        ]
+      },
+      "reflection": "Which single letter of PLEASE makes the biggest difference in your mood when it slips?",
+      "clinicalRecord": {
+        "skillName": "PLEASE Skills & Sleep Hygiene Principles",
+        "clinicalSource": "Linehan DBT Skills Training Manual, 2nd Ed. (2015)",
+        "originalAuthor": "Marsha M. Linehan, PhD",
+        "evidenceCategory": "Evidence-based lifestyle & sleep-regulation foundation",
+        "intendedPopulation": "Clinical and general populations",
+        "contraindications": "Medical consultation required before medication changes or strenuous exercise.",
+        "reviewDate": "2026-12-28",
+        "reviewerName": "Dr. Yohanis Ewunetu (Draft Clinical Review)",
+        "contentVersion": "1.1.0"
+      }
+    },
+    {
+      "id": "m4_boundaries_intensity",
+      "module": "interpersonal_effectiveness",
+      "image": "./communication.svg",
+      "durationMin": 4,
+      "title": "Setting Boundaries & Choosing Intensity",
+      "summary": "Decide how firmly to ask for something or say no based on priorities, rights, timing, and self-respect.",
+      "definition": "Not every situation calls for the same firmness. Sometimes letting a small inconvenience go protects peace; other times holding a firm 'no' protects your dignity, studies, health, or values. DBT teaches weighing key factors — capability, priorities, self-respect, rights, timing, and long-term goals — before deciding how strongly to ask or refuse.",
+      "whyUseful": "Prevents two painful extremes: saying 'yes' to everything until you burn out, or reacting with maximum intensity to minor misunderstandings.",
+      "whenToUse": "When unsure whether to say no to a request, how firmly to hold a boundary, or whether now is the right time to ask.",
+      "cautions": "Never use flexibility to accept abuse, exploitation, or serious harm — safety and core dignity always warrant a firm boundary and support.",
+      "steps": [
+        "Clarify your top priority in this moment: Objectives (getting the outcome), Relationship (keeping warmth), or Self-Respect (honoring your values).",
+        "Check Capability & Rights: Can they reasonably give it? Does saying no respect both your rights and theirs?",
+        "Check Timing & Long-Term Impact: Will giving in today build resentment next month?",
+        "Use the interactive Boundary Intensity Helper below to guide your Wise Mind tone."
+      ],
+      "example": "A friend asks you to cover a favor during your final exam week. Checking priorities, capability, and long-term goals shows High Intensity for saying no: 'I value our friendship, AND I cannot help this week because of my exams. Let's catch up next Friday.'",
+      "exercise": {
+        "type": "boundary_helper",
+        "prompt": "Check each statement that is TRUE for your current boundary or request to get a Wise Mind intensity guide:",
+        "factors": [
+          "This goal or boundary is important for my well-being or long-term values",
+          "Giving in would hurt my self-respect or build strong resentment",
+          "My request or refusal respects both my rights and the other person's rights",
+          "The situation is appropriate for our relationship",
+          "I have thought clearly about what I want (checked the facts)",
+          "This is a reasonable time to speak calmly"
+        ]
+      },
+      "reflection": "In which relationship (family, friends, work, partner) is it hardest for you to say a calm, clear 'no'?",
+      "clinicalRecord": {
+        "skillName": "Evaluating Options & Intensity for Asking / Saying No",
+        "clinicalSource": "Linehan DBT Skills Training Manual, 2nd Ed. (2015)",
+        "originalAuthor": "Marsha M. Linehan, PhD",
+        "evidenceCategory": "Established DBT interpersonal decision skill",
+        "intendedPopulation": "Clinical and general populations",
+        "contraindications": "Prioritize safety planning over standard negotiation in abusive relationships.",
+        "reviewDate": "2026-12-28",
+        "reviewerName": "Dr. Yohanis Ewunetu (Draft Clinical Review)",
+        "contentVersion": "1.1.0"
+      }
+    },
+    {
+      "id": "m4_validation_listening",
+      "module": "interpersonal_effectiveness",
+      "image": "./communication.svg",
+      "durationMin": 5,
+      "title": "Active Listening, Validation & Handling Criticism",
+      "summary": "Show genuine understanding without losing yourself, and recover steadily from criticism or rejection.",
+      "definition": "Validation means communicating that another person's feelings or perspective make sense given their context — without necessarily agreeing with everything they do. Self-validation means treating your own hurt with fairness when you face criticism, misunderstanding, or rejection.",
+      "whyUseful": "Validation lowers defensiveness and anger rapidly in close relationships. Self-validation prevents criticism or rejection from spiraling into shame or lashing out.",
+      "whenToUse": "When someone you care about is upset, or when you receive harsh feedback, invalidation, or rejection.",
+      "cautions": "Only validate what is genuinely valid (such as someone's feeling of stress), never validate abusive or harmful behavior.",
+      "steps": [
+        "Pay full attention: Put your phone away, make respectful eye contact, and listen without preparing a defense.",
+        "Reflect back accurately: 'It sounds like you felt left out when plans changed — did I understand right?'",
+        "Acknowledge what makes sense: 'Given how tired you've been this week, I can see why that felt overwhelming.'",
+        "When YOU receive criticism: Breathe first, check whether any small piece is factually helpful, discard harsh insults, and self-validate: 'It hurts to be criticized, AND I am still worthy of respect.'"
+      ],
+      "example": "A supervisor gives sharp feedback in front of colleagues. Instead of shutting down or snapping back, you breathe, note the one factual improvement point, and speak calmly afterward: 'Thank you for pointing out the format change. Next time I would appreciate feedback privately so I can take clear notes.'",
+      "exercise": {
+        "type": "comm_simulator",
+        "prompt": "Practice responding to real Ethiopian everyday scenarios using DEAR MAN, GIVE, and FAST:"
+      },
+      "reflection": "How does it feel differently when someone truly listens and reflects back before giving advice?",
+      "clinicalRecord": {
+        "skillName": "Validation, Active Listening & Recovering from Invalidation",
+        "clinicalSource": "Linehan DBT Skills Training Manual, 2nd Ed. (2015)",
+        "originalAuthor": "Marsha M. Linehan, PhD",
+        "evidenceCategory": "Established DBT interpersonal validation skill",
+        "intendedPopulation": "Clinical and general populations",
+        "contraindications": "Never validate abusive or unsafe actions.",
+        "reviewDate": "2026-12-28",
+        "reviewerName": "Dr. Yohanis Ewunetu (Draft Clinical Review)",
+        "contentVersion": "1.1.0"
+      }
+    },
+    {
+      "id": "m4_healthy_ending",
+      "module": "interpersonal_effectiveness",
+      "image": "./safety-anchor.svg",
+      "durationMin": 4,
+      "title": "Maintaining Healthy Relationships & Ending Unhealthy Ones",
+      "summary": "Repair small hurts early in caring relationships, and recognize when to step away safely from destructive ones.",
+      "definition": "Healthy relationships still experience misunderstandings — they thrive when people attend to small hurts early rather than letting resentment explode. A destructive relationship repeatedly harms your physical safety, dignity, integrity, or well-being. Deciding to end a relationship should happen from Wise Mind, never mid-argument in Emotion Mind.",
+      "whyUseful": "Helps you avoid two painful mistakes: ending good relationships impulsively during anger, or staying trapped in harmful relationships out of fear of being alone.",
+      "whenToUse": "When repairing a rift with someone important, or evaluating whether an ongoing dynamic is chronically harmful.",
+      "cautions": "SAFETY FIRST: If a relationship involves physical violence, threats, or severe coercion, do NOT confront the person alone. Seek confidential help from trusted family, healthcare providers, or verified local support services to plan your safety first.",
+      "steps": [
+        "Repair early in caring relationships: Address small misunderstandings calmly before bitterness piles up.",
+        "Evaluate destructive patterns in Wise Mind: Does this relationship repeatedly endanger my safety, self-respect, or basic well-being despite honest efforts to repair?",
+        "If safe and non-abusive, use Cope Ahead + DEAR MAN + GIVE + FAST to communicate your decision clearly and respectfully.",
+        "If abuse or danger is present, prioritize physical safety and human support first."
+      ],
+      "example": "After noticing a friendship repeatedly involves mocking your struggles and pressuring you into risky habits, you check Wise Mind Pros & Cons, gradually step back, and invest time in supportive peers.",
+      "exercise": {
+        "type": "text_prompt",
+        "prompt": "Write 2 signs of a healthy supportive relationship in your life, and 1 boundary that protects your safety and self-respect:"
+      },
+      "reflection": "Who is one supportive person you can intentionally nurture a connection with this week?",
+      "clinicalRecord": {
+        "skillName": "Building/Maintaining Relationships & Ending Destructive Ones",
+        "clinicalSource": "Linehan DBT Skills Training Manual, 2nd Ed. (2015)",
+        "originalAuthor": "Marsha M. Linehan, PhD",
+        "evidenceCategory": "Established DBT interpersonal & safety skill",
+        "intendedPopulation": "Clinical and general populations",
+        "contraindications": "Mandatory safety-first priority in domestic abuse or violent dynamics.",
+        "reviewDate": "2026-12-28",
+        "reviewerName": "Dr. Yohanis Ewunetu (Draft Clinical Review)",
+        "contentVersion": "1.1.0"
+      }
+    },
+    {
+      "id": "m4_dialectical_thinking",
+      "module": "interpersonal_effectiveness",
+      "image": "./middle-path.svg",
+      "durationMin": 4,
+      "title": "Dialectical Thinking in Relationships ('Both–And')",
+      "summary": "Move beyond rigid 'always/never' blame by holding two truths side by side.",
+      "definition": "Dialectical thinking recognizes that two seemingly opposite truths can both be true at the same time: 'I love my family AND I need personal boundaries,' or 'I am doing my best today AND I want to keep learning.' Replacing 'but' with 'AND' lowers conflict and black-and-white thinking.",
+      "whyUseful": "Extreme thinking ('They always hurt me,' 'Either I give in completely or we are finished') fuels painful conflicts and loneliness. Dialectical thinking opens creative middle paths.",
+      "whenToUse": "During stubborn disagreements with parents, partners, friends, or colleagues — or when judging yourself harshly.",
+      "cautions": "Holding two perspectives does not mean excusing real harm; you can understand why someone feels stressed AND still require respectful behavior.",
+      "steps": [
+        "Catch extreme words: 'always', 'never', 'everyone', 'impossible', 'all my fault', 'all their fault.'",
+        "Swap 'BUT' for 'AND' to honor both realities at once.",
+        "Ask Wise Mind: 'What kernel of truth might exist on the other side that I haven't noticed yet?'",
+        "Look for a respectful synthesis that balances both people's legitimate needs."
+      ],
+      "example": "Instead of 'My parents never understand my career goals,' try: 'My parents worry about my financial security out of love, AND I also have the right to choose a path that fits my strengths.'",
+      "exercise": {
+        "type": "text_prompt",
+        "prompt": "Rewrite one rigid 'either-or' conflict statement into a balanced 'Both–And' dialectical sentence:"
+      },
+      "reflection": "How did changing 'but' to 'AND' soften the tension in your sentence?",
+      "clinicalRecord": {
+        "skillName": "Dialectical Thinking (Walking the Middle Path in Relationships)",
+        "clinicalSource": "Linehan DBT Skills Training Manual, 2nd Ed. (2015)",
+        "originalAuthor": "Marsha M. Linehan, PhD",
+        "evidenceCategory": "Established core DBT dialectical skill",
+        "intendedPopulation": "Clinical and general populations",
+        "contraindications": "Do not use 'both sides' to minimize abuse or violence.",
+        "reviewDate": "2026-12-28",
+        "reviewerName": "Dr. Yohanis Ewunetu (Draft Clinical Review)",
+        "contentVersion": "1.1.0"
+      }
+    }
+  ],
+  "practices": [
+    {
+      "id": "paced_breathing",
+      "type": "breathing",
+      "durationSec": 180,
+      "category": "3-min",
+      "title": "3-Minute Paced Breathing (4s In / 6s Out)",
+      "desc": "Calm visual breathing pacer to lower physical arousal and steady your nervous system.",
+      "caution": "Breathe comfortably without straining. Stop if you feel lightheaded.",
+      "filterGroup": "quick"
+    },
+    {
+      "id": "stop_reset",
+      "type": "guided_steps",
+      "durationSec": 60,
+      "category": "1-min",
+      "title": "1-Minute STOP Crisis Pause",
+      "desc": "Four slow guided prompts to pause before an impulsive reaction.",
+      "steps": [
+        "STOP: Freeze right where you are. Set down your phone or relax your hands for 15 seconds.",
+        "TAKE A STEP BACK: Take one slow breath in through your nose and let your exhale fall softly.",
+        "OBSERVE: Notice one fact about the situation, one body sensation, and one emotion without judging.",
+        "PROCEED MINDFULLY: Choose the safest, kindest next step that will not make this moment harder."
+      ],
+      "filterGroup": "quick"
+    },
+    {
+      "id": "grounding_54321",
+      "type": "grounding_checklist",
+      "durationSec": 180,
+      "category": "3-min",
+      "title": "3-Minute 5-4-3-2-1 Sensory Grounding",
+      "desc": "Tap each sense as you notice it to anchor yourself calmly in the present moment.",
+      "items": [
+        "5 things I can SEE around me right now",
+        "4 things I can TOUCH or feel physically (floor, chair, clothes)",
+        "3 sounds I can HEAR nearby or in the distance",
+        "2 scents I can SMELL (or two comforting scents I remember)",
+        "1 calming TASTE or one slow sip of water"
+      ],
+      "filterGroup": "quick"
+    },
+    {
+      "id": "wise_mind_scan",
+      "type": "guided_steps",
+      "durationSec": 300,
+      "category": "5-min",
+      "title": "5-Minute Wise Mind & Willing Hands",
+      "desc": "Unclench muscle tension, open your palms, and reconnect with calm inner wisdom.",
+      "steps": [
+        "Sit steadily with both feet on the floor. Feel the solid support underneath you.",
+        "Relax your jaw, lower your shoulders, and open your palms upward on your lap (Willing Hands).",
+        "Allow a gentle half-smile to soften the corners of your lips — not forcing joy, just releasing tension.",
+        "Inhale quietly thinking 'Wise', exhale quietly thinking 'Mind' for several slow breaths.",
+        "Ask gently: 'What is one kind, safe step I need in the next hour?'"
+      ],
+      "filterGroup": "deep"
+    },
+    {
+      "id": "paired_muscle_relax",
+      "type": "guided_steps",
+      "durationSec": 300,
+      "category": "5-min · Sleep & Calm",
+      "filterGroup": "sleep",
+      "title": "5-Minute Paired Muscle Relaxation",
+      "desc": "Gently tense and release key muscle groups on the exhale to drop physical stress.",
+      "steps": [
+        "Sit or lie comfortably. Take one slow breath and notice where your body holds tightness right now.",
+        "Hands & Forearms: Breathe in and gently curl your fists for 4 seconds (no pain). Exhale slowly, open your palms wide, and think 'relax.'",
+        "Shoulders & Neck: Breathe in and raise your shoulders softly toward your ears for 4 seconds. Exhale slowly and let them drop heavily.",
+        "Face & Jaw: Gently press your lips and eyebrows for 3 seconds on inhale. Exhale and unclench your jaw, letting a soft half-smile rest on your face.",
+        "Legs & Feet: Press your feet gently into the floor for 4 seconds on inhale. Exhale and release completely, resting quietly for the final minute."
+      ]
+    },
+    {
+      "id": "loving_kindness_5",
+      "type": "guided_steps",
+      "durationSec": 300,
+      "category": "5-min · Self-Compassion",
+      "filterGroup": "emotion",
+      "title": "5-Minute Loving-Kindness & Self-Compassion",
+      "desc": "Offer steady, warm wishes to yourself and others to soften harsh self-criticism and anger.",
+      "steps": [
+        "Rest your hands gently open on your lap or over your heart. Take two calm breaths.",
+        "Begin with yourself: Silently repeat — 'May I be safe. May I be steady. May I treat myself with kindness today.'",
+        "Bring to mind someone you care about or who has shown you kindness. Send them the wish: 'May you be safe. May you be healthy and at peace.'",
+        "Bring to mind a neutral person you passed today (a neighbor, driver, or colleague): 'Just like me, you wish to be free from pain. May you be well.'",
+        "Return gently to yourself for the final minute, feeling the warmth of your breath without forcing any emotion."
+      ]
+    },
+    {
+      "id": "emotion_wave_surf",
+      "type": "guided_steps",
+      "durationSec": 300,
+      "category": "5-min · Emotion Reg",
+      "filterGroup": "emotion",
+      "title": "5-Minute Riding the Emotional Wave",
+      "desc": "Experience a difficult feeling or urge safely without fighting it or acting impulsively.",
+      "steps": [
+        "Name the feeling quietly: 'I notice anger / sadness / anxiety is visiting right now.'",
+        "Find where it sits in your body (chest, throat, stomach, shoulders) and observe its shape and temperature with curiosity.",
+        "Imagine the feeling is an ocean wave — rising, cresting, and eventually softening back into the sea. You are on a steady board riding it.",
+        "Relax your hands (Willing Hands) and keep breathing slowly. Remind yourself: 'I do not have to obey this urge.'",
+        "Notice if the wave shifted even slightly. Thank yourself for staying steady through this moment."
+      ]
+    },
+    {
+      "id": "sleep_wind_down_10",
+      "type": "guided_steps",
+      "durationSec": 600,
+      "category": "10-min · Sleep & Calm",
+      "filterGroup": "sleep",
+      "title": "10-Minute Evening Sleep Wind-Down",
+      "desc": "A slow, soothing 10-minute body and breath release to settle racing evening thoughts before sleep.",
+      "steps": [
+        "Set your phone down with brightness dimmed. Lie comfortably and let the mattress support your full weight.",
+        "Take five slow 4–6 breaths, letting each exhale feel a little heavier and quieter than the last.",
+        "If tomorrow's tasks pop into your mind, picture placing them neatly inside a closed notebook on a desk until morning.",
+        "Scan slowly from forehead, jaw, and shoulders down to your hands — softening each area by 10% on every exhale.",
+        "Scan slowly through your chest, stomach, legs, and toes, letting every muscle rest completely.",
+        "For the final minutes, follow only the gentle rise and fall of your breath. There is nothing else you need to solve tonight."
+      ]
+    }
+  ],
+  "communicationScenarios": [
+    {
+      "id": "sc_partner_reply",
+      "context": "Romantic Relationship",
+      "situation": "Someone you care deeply about read your message at lunchtime and has not responded all afternoon. Your chest feels tight and you worry they are pulling away.",
+      "options": [
+        {
+          "id": "a",
+          "style": "Emotion Mind / Attacking",
+          "text": "Send 6 rapid texts: 'Clearly you don't care about me at all. Forget I even texted you.'",
+          "score": "ineffective",
+          "feedback": "Breaks GIVE (Gentle) and Check the Facts. Reacting from fear/anger often escalates conflict and pushes away the closeness you actually want."
+        },
+        {
+          "id": "b",
+          "style": "Passive / Shutting Down",
+          "text": "Say nothing, act cold when they finally call, and reply 'I'm fine' while holding resentment inside.",
+          "score": "partial",
+          "feedback": "Avoids an explosion, yet misses DEAR MAN (Express & Assert) and FAST (Truthful). The other person cannot read your mind, and silent resentment builds."
+        },
+        {
+          "id": "c",
+          "style": "Balanced DEAR MAN + GIVE + FAST",
+          "text": "'I know your afternoons get busy (V). When I didn't hear back after lunch (D), I started feeling anxious (E). Could we send a quick \"busy, talk tonight\" text when work gets hectic? (A/N) It really helps me stay calm (R).'",
+          "score": "effective",
+          "feedback": "Strong Wise Mind balance! You stayed factual (D), owned your feeling without blame (E), asked clearly (A), validated their busy day (GIVE), and stayed honest without over-apologizing (FAST)."
+        }
+      ]
+    },
+    {
+      "id": "sc_family_career",
+      "context": "Family Boundary",
+      "situation": "An older relative strongly insists you abandon your chosen field of study or job and follow their plan instead, calling your choice 'foolish.'",
+      "options": [
+        {
+          "id": "a",
+          "style": "Giving In / Abandoning Values",
+          "text": "'Sorry, you are right, I never make good choices. I will just do whatever you say.'",
+          "score": "ineffective",
+          "feedback": "Sacrifices FAST (No over-apologies, Stick to values) and Objectives Effectiveness. Long-term resentment and loss of self-respect are likely."
+        },
+        {
+          "id": "b",
+          "style": "Balanced DEAR MAN + GIVE + FAST",
+          "text": "'I appreciate that you want security and success for me (V). I feel discouraged when my plan is called foolish (E). I have thought carefully and I am continuing with my field (A/F). I would still love your advice on how to work wisely within it (N).'",
+          "score": "effective",
+          "feedback": "Culturally respectful AND firm! Honors family care (GIVE – Gentle & Validate) while clearly holding your adult decision and dignity (DEAR MAN + FAST)."
+        },
+        {
+          "id": "c",
+          "style": "Hostile Escalation",
+          "text": "'Stay out of my life! You never listen to anyone and I don't care what you think!'",
+          "score": "ineffective",
+          "feedback": "Breaks GIVE (Gentle) and dialectical 'Both–And' thinking. It damages an important family bond even though your boundary itself is legitimate."
+        }
+      ]
+    },
+    {
+      "id": "sc_work_criticism",
+      "context": "Workplace / Academic Setting",
+      "situation": "A colleague or classmate criticizes your work sharply in front of the group during a meeting.",
+      "options": [
+        {
+          "id": "a",
+          "style": "Balanced STOP + DEAR MAN + FAST",
+          "text": "Take one breath in the meeting, note any useful fact, then speak calmly afterward: 'In today's meeting, the feedback on my report was shared sharply in front of everyone (D). I felt embarrassed (E). I welcome corrections, and I would appreciate sharing critical feedback privately next time (A). That helps me focus and improve faster (R).'",
+          "score": "effective",
+          "feedback": "Excellent integration of STOP, Effectiveness, DEAR MAN, and FAST! Protects professionalism while setting a dignified boundary."
+        },
+        {
+          "id": "b",
+          "style": "Counter-Attacking Publicly",
+          "text": "Interrupt immediately and point out three mistakes they made last week in front of everyone.",
+          "score": "ineffective",
+          "feedback": "Feels satisfying for 5 seconds, yet hurts your reputation and escalates workplace hostility (ineffective toward long-term goals)."
+        },
+        {
+          "id": "c",
+          "style": "Shame Spiral & Avoidance",
+          "text": "Decide 'I am completely incompetent,' avoid the colleague for weeks, and stop contributing in meetings.",
+          "score": "partial",
+          "feedback": "Self-invalidation turns one harsh moment into ongoing suffering. Using Check the Facts and Self-Validation protects your confidence."
+        }
+      ]
+    },
+    {
+      "id": "sc_clinic_care",
+      "context": "Healthcare Professional Communication",
+      "situation": "During a busy outpatient clinic appointment, you feel rushed and still have an important question about medication side effects or symptoms.",
+      "options": [
+        {
+          "id": "a",
+          "style": "Staying Silent & Stopping Meds Alone",
+          "text": "Say nothing because the doctor looks busy, then quietly stop taking your medication at home.",
+          "score": "ineffective",
+          "feedback": "Sacrifices your health objective and safety (PLEASE & FAST). Stopping prescribed medication without discussion can worsen symptoms."
+        },
+        {
+          "id": "b",
+          "style": "Balanced DEAR MAN + GIVE + FAST",
+          "text": "'I see the clinic is very busy today (V). I have been feeling dizzy since starting this dose and feel worried about it (D/E). Could we take two minutes to discuss whether to adjust it or what to watch for? (A) Understanding this will help me follow the plan safely (R).'",
+          "score": "effective",
+          "feedback": "Clear, respectful self-advocacy! Validates the clinician's time (GIVE), states facts truthfully (FAST), and secures safe medical guidance (DEAR MAN)."
+        },
+        {
+          "id": "c",
+          "style": "Angry Accusation",
+          "text": "'Doctors here never care about patients — you just write prescriptions and push us out!'",
+          "score": "ineffective",
+          "feedback": "Understandable frustration, yet attacking puts the provider on the defensive and makes it harder to get the clear medical answer you need."
+        }
+      ]
+    }
+  ]
+}

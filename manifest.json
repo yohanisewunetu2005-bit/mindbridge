@@ -1,0 +1,32 @@
+{
+  "id": "./index.html",
+  "name": "MindBridge – DBT Skills & Emotional Wellness Coach",
+  "short_name": "MindBridge",
+  "description": "Completely offline, bilingual (English & Amharic) DBT skills and emotional wellness coach. Developed by Dr. Yohanis Ewunetu.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#FAF8F4",
+  "theme_color": "#2F7D7A",
+  "lang": "en",
+  "categories": [
+    "health",
+    "lifestyle",
+    "education"
+  ],
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

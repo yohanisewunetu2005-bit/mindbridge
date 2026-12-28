@@ -1,0 +1,1752 @@
+{
+  "meta": {
+    "language": "am",
+    "languageName": "አማርኛ",
+    "version": "2.0.0",
+    "clinicalReviewStatus": "ስሪት 2.0.0 (የመጨረሻ እትም) — ሙሉ ያለ ኢንተርኔት የእንግሊዝኛና አማርኛ የDBT ክህሎት አጋዥ",
+    "copyright": "©2026 Dr. Yohanis Ewunetu. All rights reserved."
+  },
+  "ui": {
+    "appName": "MindBridge",
+    "appSubtitle": "የDBT ክህሎትና የስሜት ጤና አጋዥ",
+    "helpNowBtn": "አሁን እርዳታ እፈልጋለሁ",
+    "helpNowShort": "አሁን እርዳታ",
+    "helpNowSub": "ፈጣን መረጋጋት፣ የደህንነት እቅድ እና የአስቸኳይ ጊዜ እርዳታ",
+    "offlineReady": "ያለ ኢንተርኔት ዝግጁ · መረጃዎ በስልክዎ ብቻ ይቀመጣል",
+    "offlineMode": "ያለ ኢንተርኔት ሁነታ · ሁሉም ዋና ክህሎቶች ይሰራሉ",
+    "updateBanner": "አዲስ የMindBridge ማሻሻያ ዝግጁ ነው።",
+    "updateReloadBtn": "አሁን አድስ",
+    "navHome": "መነሻ",
+    "navLearn": "ትምህርት",
+    "navPractice": "ልምምድ",
+    "navDiary": "ማስታወሻ",
+    "navSafety": "ደህንነት",
+    "greetMorning": "እንደምን አደሩ",
+    "greetAfternoon": "እንደምን ዋሉ",
+    "greetEvening": "እንደምን አመሹ",
+    "homeWelcome": "አንድ ረጋ ያለ ትንፋሽ እና አንድ ተግባራዊ እርምጃ በአንድ ጊዜ እንውሰድ።",
+    "checkinTitle": "የዛሬው የስሜት ምልከታ",
+    "checkinQ1": "አሁን ምን እየተሰማዎት ነው? (አንድ ወይም ከዚያ በላይ ይምረጡ)",
+    "checkinQ2": "ይህ ስሜት ምን ያህል ኃይለኛ ነው?",
+    "checkinQ3": "አሁን ምን ቢያደርጉ ይረዳዎታል?",
+    "checkinSubmit": "ተስማሚ ክህሎቶችን አሳየኝ",
+    "checkinSaved": "ምልከታዎ በስልክዎ ላይ ተቀምጧል።",
+    "recTitle": "ለአሁኑ የሚመከሩ ቀጣይ እርምጃዎች",
+    "recDisclaimer": "እነዚህ ምክሮች ለራስ-አገዝ ክህሎት ልምምድ ብቻ ናቸው፤ የሕክምና ምርመራ አይደሉም።",
+    "emotions": {
+      "calm": "የተረጋጋ",
+      "happy": "ደስተኛ",
+      "sad": "ያዘነ",
+      "anxious": "የተጨነቀ",
+      "angry": "የተናደደ",
+      "overwhelmed": "የተጨናነቀ",
+      "empty": "ባዶነት",
+      "lonely": "ብቸኝነት",
+      "frustrated": "ተስፋ የቆረጠ",
+      "numb": "ስሜት አልባ",
+      "other": "ሌላ"
+    },
+    "goals": {
+      "calm_body": "ሰውነቴን ማረጋጋት",
+      "manage_emotions": "ስሜቴን መቆጣጠር",
+      "stop_impulse": "ችኩል እርምጃን ማቆም",
+      "self_harm_urge": "ራስን የመጉዳት ፍላጎትን መቋቋም",
+      "understand": "የሚሰማኝን መረዳት",
+      "relationship": "የግንኙነት ችግርን መፍታት",
+      "mindfulness": "የአሁኑን ቅጽበት ልምምድ",
+      "learn": "ዝም ብዬ መማር እፈልጋለሁ"
+    },
+    "todaySkill": "የዛሬው የሚመከር ክህሎት",
+    "continueLearning": "ትምህርት ቀጥል",
+    "quickPractice": "ፈጣን ልምምድ",
+    "quickPracticeSub": "በሁለት ንካት መተንፈስና መረጋጋት",
+    "coachTileTitle": "የክህሎት መሪ አጋዥ",
+    "coachTileSub": "ደረጃ በደረጃ ያለ ኢንተርኔት",
+    "myProgress": "የእኔ ሂደት",
+    "myProgressSub": "ማስታወሻና የልምምድ እይታ",
+    "openSkill": "ክህሎቱን ክፈት",
+    "startNow": "አሁን ጀምር",
+    "viewSafetyPlan": "የደህንነት እቅዴን ክፈት",
+    "coachTitle": "የክህሎት መሪ አጋዥ (ያለ ኢንተርኔት)",
+    "coachSubtitle": "በሕክምና ዕውቀት የተደራጀ ባለ 7 ደረጃ አጋዥ — የሐኪም ወይም የቴራፒስት ምትክ አይደለም።",
+    "coachStep1": "ደረጃ 1፡ አሁን የሆነውን ሁኔታ በአጭሩ ይግለጹ",
+    "coachStep2": "ደረጃ 2፡ በጣም ኃይለኛው ስሜት የቱ ነው?",
+    "coachStep3": "ደረጃ 3፡ ጥንካሬው ምን ያህል ነው (0–10)?",
+    "coachStep4": "ደረጃ 4፡ ምን ዓይነት ግፊት ወይም ፍላጎት እየተሰማዎት ነው?",
+    "coachUrges": {
+      "hurt_self": "ራሴን የመጉዳት ወይም ሕይወቴን የማጥፋት ፍላጎት",
+      "lash_out": "የመጮህ፣ የንዴት መልዕክት የመላክ ወይም የማጥቃት ግፊት",
+      "run_hide": "የመሸሽ፣ የማቋረጥ ወይም የመደበቅ ግፊት",
+      "isolate": "ራሴን የመዝጋት ወይም ከሰው የመራቅ ግፊት",
+      "rumination": "ያለማቋረጥ የማሰብና የመጨነቅ ግፊት",
+      "steady": "ኃይለኛ ግፊት የለም — ለመረዳትና ለመቋቋም እፈልጋለሁ",
+      "substance_avoid": "በጎጂ ነገር ወይም ያለማቋረጥ ስልክ በማየት ስሜትን የመደበቅ ግፊት",
+      "people_please": "ድንበሬን ትቼ ሁሉንም እሺ የማለት ወይም ይቅርታ የማብዛት ግፊት",
+      "self_attack": "ራሴን በጭካኔ የመውቀስ ወይም የመቅጣት ግፊት"
+    },
+    "coachGetStep": "የሚመከረውን ደረጃ አሳየኝ",
+    "coachDidItHelp": "ደረጃ 6፡ ይህ ክህሎት ጥንካሬውን በትንሹም ቢሆን ቀነሰልዎት?",
+    "coachHelpedYes": "አዎ፣ በመጠኑ ተረጋግቻለሁ",
+    "coachHelpedNo": "አሁንም ከባድ ነው — ሌላ አማራጭ አሳየኝ",
+    "coachNextHuman": "ከሚያምኑት ሰው ወይም ከአእምሮ ጤና ባለሙያዎ ጋር መነጋገርን ያስቡ፣ ወይም ከታች ሌላ የመረጋጊያ ልምምድ ይሞክሩ።",
+    "crisisTitle": "አሁን እርዳታ እፈልጋለሁ",
+    "crisisIntro": "ለአፍታ ቆም ይበሉ። አሁን ሁሉንም ነገር መፍታት የለብዎትም። በዚህ ቅጽበት ደህንነትዎን በመጠበቅና ይህን ጊዜ በማለፍ ላይ እናተኩር።",
+    "crisisStep1": "መጀመሪያ አስቸኳይ ደህንነትዎን እንፈትሽ፦",
+    "pathDTitle": "ራሴን አስቀድሜ ጎድቻለሁ ወይም ጎጂ ነገር ወስጃለሁ",
+    "pathDSub": "አስቸኳይ የሕክምና ምርመራ ቅድሚያ አለው",
+    "pathCTitle": "ሕይወቴን የማጥፋት ሐሳብ አለኝ ወይም አስቸኳይ አደጋ ላይ ነኝ",
+    "pathCSub": "ፈጣን የሰው እርዳታ እና የድንገተኛ ጊዜ እርምጃ",
+    "pathBTitle": "አሁን ራሴን የመጉዳት ጠንካራ ፍላጎት እየተሰማኝ ነው",
+    "pathBSub": "የደህንነት እቅድ፣ ደህንነቱ የተጠበቀ ቦታ እና መቋቋሚያ ክህሎቶች",
+    "pathATitle": "በጣም ተጨንቄያለሁ፤ ነገር ግን አሁን ደህንነቴን መጠበቅ እችላለሁ",
+    "pathASub": "ሰውነትዎን ያረጋጉ እና ይህን የስሜት ማዕበል ይለፉ",
+    "crisisBack": "ምርጫዬን ቀይር",
+    "pathDHeading": "እባክዎ አሁንኑ አስቸኳይ የሕክምና እርዳታ ያግኙ",
+    "pathDBody": "ራስዎን ጎድተው ከሆነ ወይም ጎጂ መድኃኒት/ንጥረ ነገር ወስደው ከሆነ በመተግበሪያ ልምምዶች አይቆዩ። አሁንኑ የድንገተኛ ሕክምና እርዳታ ይፈልጉ።",
+    "pathDSteps": [
+      "አሁንኑ ወደ አካባቢዎ አስቸኳይ የሕክምና አገልግሎት ይደውሉ ወይም በአቅራቢያዎ ያለ ሰው እንዲደውል ይጠይቁ።",
+      "በፍጥነት ወደ ቅርብ ሆስፒታል ድንገተኛ ክፍል ይሂዱ።",
+      "እርዳታ እስኪደርስ ድረስ በተቻለ መጠን ብቻዎን አይሁኑ።",
+      "የሕክምና ባለሙያዎች በደህና እንዲረዱዎት የሆነውን በግልጽ ይንገሯቸው።"
+    ],
+    "pathCHeading": "ደህንነትዎ ቅድሚያ አለው — አሁን ከሰው ጋር ይገናኙ",
+    "pathCBody": "ይህን ብቻዎን መሸከም የለብዎትም። አሁን ከማንኛውም የስልክ ልምምድ በላይ የሰው እርዳታ አስፈላጊ ነው።",
+    "pathCSteps": [
+      "ወደ ተረጋገጠ የአካባቢ አስቸኳይ አገልግሎት ይደውሉ ወይም ወደ ቅርብ ሆስፒታል ድንገተኛ ክፍል ይሂዱ።",
+      "ለሚያምኑት ጓደኛ፣ የቤተሰብ አባል ወይም ደጋፊ ሰው አሁንኑ ይደውሉ ወይም መልዕክት ይላኩ።",
+      "የሚከታተልዎትን የአእምሮ ጤና ሐኪም ወይም ክሊኒክ ያግኙ።",
+      "አስቸኳይ ስጋት ካለ ብቻዎን አይቆዩ — ወደሚያምኑት ሰው አጠገብ ይሂዱ።",
+      "በተቻለ መጠን በእርዳታ ጉዳት ሊያደርሱ ከሚችሉ ነገሮች ራቅ ይበሉ።"
+    ],
+    "pathBHeading": "ይህን ጠንካራ ፍላጎት በደህና እናልፈው",
+    "pathBBody": "ጠንካራ ፍላጎቶች አድካሚ ቢሆኑም እንደ ባሕር ማዕበል ከፍ ብለው ያልፋሉ። ይህ ፍላጎት መኖሩ ደካማ አያደርግዎትም። አሁን ደህንነትዎ ላይ እናተኩር።",
+    "pathBSteps": [
+      "የማስጠንቀቂያ ምልክቶችዎንና የታመኑ ሰዎችዎን ለማየት ከታች የግል ደህንነት እቅድዎን ይክፈቱ።",
+      "ብቻዎን ካሉበት ወጥተው ወደ ደህንነቱ የተጠበቀ ክፍል ወይም ሰው ወዳለበት ቦታ ይሂዱ።",
+      "ራስዎን ለመጉዳት ሊጠቀሙባቸው ከሚችሉ ነገሮች ራቅ ይበሉ።",
+      "ለሚያምኑት ሰው ወይም ለሕክምና ባለሙያዎ ይደውሉ።",
+      "ለሚቀጥሉት 3 ደቂቃዎች ደህንነቱ የተጠበቀ የመተንፈስ ወይም የ5-4-3-2-1 መረጋጊያ ልምምድ ይሞክሩ።"
+    ],
+    "pathAHeading": "ይህን ቅጽበት አብረን እናረጋጋ",
+    "pathABody": "ቀጣይ እርምጃዎን ከመወሰንዎ በፊት ሰውነትዎን ለማረጋጋት ከታች አንድ ቀላል ክህሎት ይምረጡ።",
+    "savedContactsTitle": "የእርስዎ የተቀመጡ የድጋፍና የአስቸኳይ ጊዜ ስልኮች",
+    "noContactsYet": "እስካሁን የተረጋገጡ የአካባቢ የአስቸኳይ ጊዜ ወይም የድጋፍ ስልኮችን አላስገቡም። MindBridge ያልተረጋገጡ ቁጥሮችን አይፈጥርም። የታመኑ ሰዎችዎንና ሆስፒታልዎን ለማስገባት ከታች ይጫኑ።",
+    "configureContactsBtn": "የአስቸኳይ ጊዜ ስልኮቼን አስገባ / አስተካክል",
+    "callNow": "ደውል",
+    "preferredHospitalLabel": "የሚመርጡት የድንገተኛ ሆስፒታል",
+    "learnTitle": "የDBT ክህሎቶችን ይማሩ",
+    "learnSub": "በአራቱም የDBT ክፍሎች የተዘጋጁ ተግባራዊ ትምህርቶች — 100% ያለ ኢንተርኔት።",
+    "searchPlaceholder": "ትምህርት ይፈልጉ (ለምሳሌ፡ ጥበበኛ አእምሮ፣ STOP፣ ንዴት፣ DEAR MAN)...",
+    "searchNoResults": "ከፍለጋዎ ጋር የሚዛመድ ትምህርት አልተገኘም። ሌላ ቃል ይሞክሩ ወይም ከላይ ክፍል ይምረጡ።",
+    "modAll": "ሁሉም",
+    "modMindfulness": "ንቁ ትኩረት",
+    "modDistress": "ጭንቀትን መቋቋም",
+    "modEmotion": "ስሜት መቆጣጠር",
+    "modInterpersonal": "ግንኙነት",
+    "backToModules": "ወደ ክህሎቶች ተመለስ",
+    "secWhy": "ለምን ይጠቅማል?",
+    "secWhen": "መቼ መጠቀም ይገባል?",
+    "secCautions": "ጥንቃቄዎች",
+    "secSteps": "ደረጃ በደረጃ መመሪያ",
+    "secExample": "የዕለት ተዕለት ምሳሌ",
+    "secExercise": "ተግባራዊ ልምምድ",
+    "secReflection": "የግል ማሰላሰያ",
+    "secClinicalRef": "የሕክምና ምንጭና የማስረጃ መዝገብ",
+    "saveExerciseBtn": "ማስታወሻዬን አስቀምጥ",
+    "markCompleteBtn": "ክህሎቱን እንደተለማመድኩ መዝግብ",
+    "completedBadge": "ተለማምደዋል",
+    "exerciseSaved": "በስልክዎ ላይ በሚስጥር ተቀምጧል።",
+    "practiceTitle": "ከእኔ ጋር ይለማመዱ",
+    "practiceSub": "በሁለት ንካት የሚጀምሩ ረጋ ያሉ ልምምዶች — 100% ያለ ኢንተርኔት።",
+    "voiceToggle": "የስልኩ ድምፅ መመሪያ (ያለ ኢንተርኔት)",
+    "chimeToggle": "ለስላሳ የትንፋሽ ቃጭል ድምፅ (ያለ ኢንተርኔት)",
+    "startBtn": "ጀምር",
+    "pauseBtn": "አቁም",
+    "resumeBtn": "ቀጥል",
+    "restartBtn": "እንደገና ጀምር",
+    "donePractice": "ለራስዎ ጊዜ በመስጠትዎ ጥሩ አድርገዋል። ይህን ልምምድ እንመዝግበው?",
+    "logPracticeBtn": "ልምምዱን መዝግብ",
+    "inhale": "ቀስ ብለው ይተንፍሱ (4 ሰከንድ)",
+    "hold": "ለአፍታ ይቆዩ (1 ሰከንድ)",
+    "exhale": "ቀስ ብለው ያውጡ (6 ሰከንድ)",
+    "ready": "ዝግጁ",
+    "diaryTitle": "የስሜት ማስታወሻዬ እና ሂደቴ",
+    "diarySub": "ያለ ፍርድ እና በርኅራኄ የስሜትዎን ሂደት ይከታተሉ።",
+    "newEntryTab": "አዲስ ማስታወሻ",
+    "historyTab": "ታሪክ እና ሂደት",
+    "diaryTrigger": "ሁኔታ / ቀስቃሽ (ምን ተፈጠረ?)",
+    "diaryThoughts": "ሐሳቦች (በአእምሮዎ ምን መጣ?)",
+    "diaryBody": "የሰውነት ስሜቶች (የደረት መጨናነቅ፣ ድካም...)",
+    "diaryUrges": "ግፊቶች (ምን ለማድረግ ተገፋፉ?)",
+    "diarySkills": "የተለማመዱዋቸው ክህሎቶች",
+    "diaryHelped": "ክህሎቱ ረዳዎት?",
+    "helpedYes": "አዎ፣ ረድቶኛል",
+    "helpedSome": "በመጠኑ ረድቶኛል",
+    "helpedNo": "በዚህ ጊዜ አልረዳኝም",
+    "diaryOutcome": "እርምጃ እና ውጤት (ቀጥሎ ምን ሆነ?)",
+    "diaryNotes": "ተጨማሪ የግል ማስታወሻ (አማራጭ)",
+    "saveDiaryBtn": "ማስታወሻውን አስቀምጥ",
+    "diarySaved": "ማስታወሻው ያለ ኢንተርኔት ተቀምጧል።",
+    "exportCsvBtn": "ማስታወሻን አውጣ (CSV)",
+    "printViewBtn": "አትም / PDF አስቀምጥ",
+    "statPractices": "የተለማመዱ ክህሎቶች",
+    "statLessons": "የተለማመዱ ትምህርቶች",
+    "statEntries": "የማስታወሻ ገጾች",
+    "noDiaryYet": "እስካሁን የተመዘገበ ማስታወሻ የለም። ዝግጁ ሲሆኑ ያለ ጫና መመዝገብ ይችላሉ።",
+    "intensityTrendTitle": "የቅርብ ጊዜ የስሜት ጥንካሬ እይታ (0–10)",
+    "weeklySummaryTitle": "የ7 ቀናት አጭር እይታ",
+    "avgIntensity": "አማካይ ጥንካሬ",
+    "safetyTitle": "የግል የደህንነት እቅዴ",
+    "safetySub": "በStanley–Brown የደህንነት እቅድ መርሆዎች እና NICE NG225 ላይ የተመሠረተ። ያለ ኢንተርኔት በቅጽበት ይከፈታል።",
+    "clinicianNote": "ተደጋጋሚ ራስን የማጥፋት ሐሳብ ወይም ራስን የመጉዳት ፍላጎት ካለዎት ይህን እቅድ ከአእምሮ ጤና ባለሙያዎ ጋር አብረው እንዲሞሉት ይመከራል።",
+    "crisisViewToggle": "ፈጣን የንባብ ሁነታ",
+    "editModeToggle": "እቅዱን አስተካክል",
+    "saveSafetyBtn": "የደህንነት እቅዱን አስቀምጥ",
+    "printSafetyBtn": "አትም / የግል PDF አውጣ",
+    "safetySaved": "የግል ደህንነት እቅድዎ በስልክዎ ተቀምጧል።",
+    "sp1": "1. የግል የማስጠንቀቂያ ምልክቶቼ (ሐሳቦች፣ ስሜቶች፣ የሰውነት ምልክቶች)",
+    "sp2": "2. ስሜታዊ ጭንቀትን የሚቀሰቅሱ ሁኔታዎች",
+    "sp3": "3. በራሴ ልተገብራቸው የምችል የመረጋጊያ መንገዶች",
+    "sp4": "4. ሐሳቤን በጤናማ መንገድ የሚያስቀይሩ ሰዎችና ደህንነታቸው የተጠበቀ ቦታዎች",
+    "sp5": "5. እርዳታ ልጠይቀው የምችል የታመነ ሰው",
+    "sp5Name": "የታመነው ሰው ስም",
+    "sp5Phone": "የታመነው ሰው ስልክ ቁጥር",
+    "sp6": "6. የሚከታተለኝ የአእምሮ ጤና ባለሙያ / ክሊኒክ",
+    "sp6Name": "የባለሙያው ስም",
+    "sp6Clinic": "የሆስፒታሉ ወይም የክሊኒኩ ስም",
+    "sp6Phone": "የባለሙያው / ክሊኒኩ ስልክ",
+    "sp7": "7. የተረጋገጠ የአካባቢ የአስቸኳይ ጊዜ አገልግሎት (የተረጋገጠ ቁጥር ያስገቡ)",
+    "sp7Label": "የአገልግሎቱ ስም (ለምሳሌ፡ አምቡላንስ / ድንገተኛ)",
+    "sp7Phone": "የተረጋገጠ ስልክ ቁጥር",
+    "sp8": "8. አካባቢዬን የበለጠ ደህንነቱ የተጠበቀ የማደርግባቸው መንገዶች",
+    "sp9": "9. ደህንነቴን ጠብቄ ለመኖር የሚያነሳሱኝ ምክንያቶች",
+    "sp10": "10. የምመርጠው የድንገተኛ ሆስፒታል",
+    "settingsTitle": "ቅንብሮች፣ ግላዊነት እና ስለ መተግበሪያው",
+    "languageLabel": "ቋንቋ / Language",
+    "themeLabel": "ገጽታ",
+    "themeLight": "ብሩህ",
+    "themeDark": "ጨለማ",
+    "fontLabel": "የጽሑፍ መጠን",
+    "pinTitle": "የግላዊነት ፒን ቁልፍ (አማራጭ)",
+    "pinDesc": "ማስታወሻዎንና የደህንነት እቅድዎን በስልክዎ ላይ ብቻ በተመሰጠረ (SHA-256) ባለ 4 አሃዝ ፒን ይጠብቁ። የአስቸኳይ ጊዜ እርዳታ ሁልጊዜ ያለ ፒን ክፍት ነው።",
+    "pinSetBtn": "ፒን አስቀምጥ / ቀይር",
+    "pinRemoveBtn": "ፒን አጥፋ",
+    "pinPlaceholder": "ባለ 4 አሃዝ ፒን ያስገቡ",
+    "pinUnlockTitle": "የMindBridge የግላዊነት ቁልፍ",
+    "pinUnlockBtn": "ክፈት",
+    "pinWrong": "ፒኑ ትክክል አይደለም። እባክዎ እንደገና ይሞክሩ።",
+    "dataTitle": "የስልክ መረጃ፣ ምትኬ እና ማጥፋት",
+    "backupWarning": "አስፈላጊ የምትኬ ማሳሰቢያ፦ ሁሉም ማስታወሻዎችዎና የደህንነት እቅድዎ በዚህ ስልክ ላይ ብቻ ይቀመጣሉ። መተግበሪያውን ካጠፉ ወይም የብራውዘር መረጃ ካጸዱ ምትኬ (JSON) ካላወጡ መረጃዎ ሊጠፋ ይችላል።",
+    "backupBtn": "ምትኬ አውጣ (JSON)",
+    "restoreBtn": "ምትኬ መልስ (JSON)",
+    "wipeBtn": "ሁሉንም መረጃዬን አጥፋ",
+    "wipeConfirm": "ይህ ሁሉንም የተቀመጡ ማስታወሻዎችዎን፣ ምልከታዎችዎን እና የደህንነት እቅድዎን ከዚህ ስልክ ላይ እስከመጨረሻው ያጠፋል። ይቀጥሉ?",
+    "aboutTitle": "ስለ መተግበሪያው እና የሕክምና ማሳሰቢያ",
+    "disclaimerText": "MindBridge ያለ ኢንተርኔት የሚሠራ የራስ-አገዝ እና የDBT ክህሎት መማሪያ አጋዥ ነው (ስሪት 2.0.0 – የመጨረሻ እትም)። የባለሙያ የአእምሮ ሕክምናን፣ የሥነ-ልቦና ምክርን ወይም የድንገተኛ ሕክምና አገልግሎትን አይተካም። ምርመራ አያደርግም፣ የግል መረጃዎንም ወደ ማንኛውም ሰርቨር አይልክም።",
+    "copyrightBlock": "MindBridge – DBT Skills & Emotional Wellness Coach\nDeveloped and owned by: Dr. Yohanis Ewunetu\n©2026 Dr. Yohanis Ewunetu. All rights reserved.",
+    "closeBtn": "ዝጋ",
+    "practiceFilterAll": "ሁሉም",
+    "practiceFilterQuick": "1–3 ደቂቃ",
+    "practiceFilterDeep": "5–10 ደቂቃ",
+    "practiceFilterSleep": "እንቅልፍና እረፍት",
+    "practiceFilterEmotion": "ስሜትና ርኅራኄ",
+    "commSimTitle": "የኢትዮጵያ የግንኙነት ልምምድ መድረክ",
+    "commSimSub": "እውነተኛ የዕለት ተዕለት ሁኔታ ይምረጡና ያለ ማታለልና ያለ ዝምታ DEAR MAN፣ GIVE እና FASTን አመዛዝነው ይለማመዱ።",
+    "commSimBtn": "የግንኙነት ልምምድ ክፈት",
+    "commChoosePrompt": "ምን ብለው ይመልሳሉ?",
+    "commFeedbackHeading": "የክህሎት ትንታኔ (DEAR MAN · GIVE · FAST)",
+    "commTryAnother": "ሌላ ምላሽ ይሞክሩ",
+    "chainSaveDiaryBtn": "ሰንሰለቱን አስቀምጥና ወደ ስሜት ማስታወሻዬ ጨምር",
+    "chainSentToDiary": "በዚህ ትምህርትም በስሜት ማስታወሻዎም ውስጥ ተቀምጧል!",
+    "chainSituation": "1. ሁኔታ / ቀስቃሽ ክስተት",
+    "chainThought": "2. ሐሳብ / ትርጉም",
+    "chainEmotion": "3. የስሜት ስም",
+    "chainBody": "4. የሰውነት ስሜት",
+    "chainUrge": "5. የእርምጃ ግፊት",
+    "chainAction": "6. የተመረጠ እርምጃ",
+    "chainConsequence": "7. ውጤት / ቀጥሎ ምን ሆነ",
+    "boundaryCalcHeading": "የጥበበኛ አእምሮ የድንበር ጥንካሬ መመሪያ",
+    "boundaryScoreLow": "ዝቅተኛ ጥንካሬ (ለስላሳና ተለዋዋጭ)፦ ዋና እሴትዎ ካልተነካ በቀር መደራደርን ወይም በቀላሉ ማለፍን ያስቡ።",
+    "boundaryScoreMid": "መካከለኛ ጥንካሬ (ግልጽና አክባሪ)፦ DEAR MAN እና GIVEን በመጠቀም በግልጽና በአክብሮት ይጠይቁ ወይም እምቢ ይበሉ፤ ለድርድርም ክፍት ይሁኑ።",
+    "boundaryScoreHigh": "ከፍተኛ ጥንካሬ (ጽኑና የተረጋጋ)፦ ያለ ንዴት በረጋ ሁኔታ DEAR MAN እና FASTን በመጠቀም ድንበርዎን አጥብቀው ይያዙ።",
+    "pcProsAct": "በግፊቱ የመሄድ ጥቅም",
+    "pcConsAct": "በግፊቱ የመሄድ ጉዳት",
+    "pcProsResist": "ግፊቱን የመቋቋም ጥቅም",
+    "pcConsResist": "ግፊቱን የመቋቋም ጊዜያዊ ፈተና",
+    "psStep1": "1. እውነተኛውን ችግር ያለ ፍርድ ይግለጹ",
+    "psStep2": "2. ሊደረስበት የሚችል ግብዎን ይጻፉ",
+    "psStep3": "3. ከ2–3 አማራጭ መፍትሔዎችን ይዘርዝሩ",
+    "psStep4": "4. የተሻለውን ቀዳሚ እርምጃና መቼ እንደሚሞክሩት ይጻፉ",
+    "copeEvent": "1. የሚመጣው አስጨናቂ ሁኔታ",
+    "copeEmotions": "2. ሊመጡ የሚችሉ ስሜቶችና ግፊቶች",
+    "copeSkills": "3. የምጠቀማቸው ትክክለኛ የDBT ክህሎቶች",
+    "copeRehearse": "4. በተረጋጋ ሁኔታ ስሻገረው በሐሳቤ መለማመድ (ማስታወሻ)",
+    "dailyCardTileTitle": "ዕለታዊ የDBT ካርድ",
+    "dailyCardTileSub": "ፈጣን የቀኑ ስሜት፣ ግፊት እና PLEASE",
+    "coachContextLabel": "ሁኔታው ከየትኛው የሕይወት ዘርፍ ጋር ይያያዛል?",
+    "coachContexts": {
+      "general": "አጠቃላይ የስሜት ማዕበል",
+      "relationship": "የግንኙነት / የቤተሰብ / የጓደኛ ግጭት",
+      "work_study": "የትምህርት / የሥራ / የገንዘብ ጫና",
+      "sleep_fatigue": "የእንቅልፍ እጥረት / ድካም / አካላዊ ጫና",
+      "loss_change": "ብስጭት / መገፋት / ሀዘን",
+      "body_panic": "ድንገተኛ ድንጋጤ / የልብ መፍጠን"
+    },
+    "coachExtraUrges": {
+      "substance_avoid": "በጎጂ ነገር ወይም ያለማቋረጥ ስልክ በማየት ስሜትን የመደበቅ ግፊት",
+      "people_please": "ድንበሬን ትቼ ሁሉንም እሺ የማለት ወይም ይቅርታ የማብዛት ግፊት",
+      "self_attack": "ራሴን በጭካኔ የመውቀስ ወይም የመቅጣት ግፊት"
+    },
+    "coachPostIntLabel": "ደረጃ 5ለ፡ ክህሎቱን ከሞከሩ በኋላ አሁን ጥንካሬው ስንት ነው (0–10)?",
+    "coachShiftResult": "የጥንካሬ ለውጥ",
+    "coachSaveToDiaryBtn": "ይህን የአጋዥ ሂደት ወደ ስሜት ማስታወሻዬ አስቀምጥ",
+    "coachSavedToDiary": "የአጋዥ ሂደቱ ወደ ስሜት ማስታወሻዎ ተጨምሯል።",
+    "coachHistoryTitle": "የቅርብ ጊዜ የአጋዥ ልምምዶች",
+    "coachNoHistory": "እስካሁን የተመዘገበ የአጋዥ ልምምድ የለም።",
+    "coachBreakdownAlert": "የክህሎት መቋረጫ ነጥብ (8–10/10)፦ ሐሳብ ከመተንተን ወይም ለማንም መልስ ከመስጠት በፊት መጀመሪያ ሰውነትዎን ያረጋጉ።",
+    "dailyCardTab": "ዕለታዊ DBT ካርድ",
+    "insightsTab": "ትንታኔ እና ታሪክ",
+    "diaryQuickSkills": "የተጠቀሙባቸውን ክህሎቶች ይንኩ (አማራጭ)",
+    "diaryPostIntensity": "ክህሎቱን ከተለማመዱ በኋላ ያለው ጥንካሬ (0–10)",
+    "diaryDeleteBtn": "አጥፋ",
+    "diaryDeleteConfirm": "ይህን የማስታወሻ ገጽ ከስልክዎ ላይ ያጥፉ?",
+    "diaryDeleted": "ማስታወሻው ጠፍቷል።",
+    "cardTitle": "ዕለታዊ የDBT ምልከታ ካርድ",
+    "cardSub": "በDBT ዕለታዊ ካርድ መርሆዎች ላይ የተመሠረተ የ1 ደቂቃ ምልከታ — አንድ ቀን ቢያልፍ ምንም ወቀሳ የለም።",
+    "cardDateLabel": "ቀን",
+    "cardMaxDistress": "የዛሬው ከፍተኛ የስሜት ጭንቀት (0–10)",
+    "cardUrgeSelfHarm": "ዛሬ ራስን የመጉዳት ፍላጎት (0 = የለም፣ 5 = በጣም ጠንካራ)",
+    "cardUrgeHighAlert": "ዛሬ ጠንካራ ራስን የመጉዳት ፍላጎት መዝግበዋል። አሁን የግል ደህንነት እቅድዎን ማየት ወይም ከሚያምኑት ሰው ጋር መነጋገርን ያስቡ።",
+    "cardSleepHours": "ባለፈው ሌሊት የነበረ ግምታዊ የእንቅልፍ ሰዓት",
+    "cardPleaseChecks": "ዕለታዊ የአካል እንክብካቤ (PLEASE)",
+    "cardPleaseMeds": "የታዘዘ መድኃኒት ወስጃለሁ / አካላዊ ጤናዬን ተንከባክቤያለሁ",
+    "cardPleaseMeals": "መደበኛ የተመጣጠነ ምግብ በልቻለሁ",
+    "cardPleaseNoSub": "ስሜት ከሚቀይሩ ጎጂ ንጥረ ነገሮች ርቄያለሁ",
+    "cardPleaseMove": "ቀላል ወይም መካከለኛ የአካል እንቅስቃሴ አድርጌያለሁ",
+    "cardSkillsUseLabel": "የዛሬው የDBT ክህሎት አጠቃቀም (0–7)",
+    "cardSkillsScale": [
+      "0 – ስለ ክህሎት አላሰብኩም",
+      "1 – ስለ ክህሎት አሰብኩ፣ አልተጠቀምኩም",
+      "2 – ለመጠቀም ፈለግኩ",
+      "3 – ሞከርኩ፣ ብዙ አልረዳም",
+      "4 – ሞከርኩ፣ በትንሹ ረዳ",
+      "5 – ክህሎት ተጠቅሜ በግልጽ ረዳኝ",
+      "6 – ክህሎትን በብቃትና በቀላሉ ተጠቀምኩ",
+      "7 – ዛሬ ክህሎቶችን በጥበብ አስማምቼ ተጠቀምኩ"
+    ],
+    "cardHighlight": "የዛሬው አንድ ሐቀኛ ስኬት ወይም ምልከታ (አማራጭ)",
+    "cardSaveBtn": "የዛሬውን የDBT ካርድ አስቀምጥ",
+    "cardSaved": "ዕለታዊው የDBT ካርድ ያለ ኢንተርኔት ተቀምጧል።",
+    "cardMatrixTitle": "የ7 ቀናት የDBT ካርድ እይታ",
+    "cardNoRows": "እስካሁን የተቀመጠ ዕለታዊ ካርድ የለም። የመጀመሪያውን ካርድ ሲያስቀምጡ የ7 ቀናት እይታዎ እዚህ ይታያል።",
+    "tf7": "7 ቀናት",
+    "tf30": "30 ቀናት",
+    "tfAll": "ሁሉም ጊዜ",
+    "avgPrePost": "አማካይ የእፎይታ ለውጥ",
+    "avgSleep": "አማካይ እንቅልፍ",
+    "topEmotionsTitle": "በተደጋጋሚ የተሰሙ ስሜቶች",
+    "topSkillsTitle": "በጣም የረዱዎት ክህሎቶች",
+    "topTriggersTitle": "ተደጋጋሚ ቀስቃሽ ርዕሶች",
+    "moduleMasteryTitle": "የ4ቱ የDBT ክፍሎች የትምህርት ሂደት",
+    "noAnalyticsYet": "ረጋ ያለ የሂደት ትንታኔ ለማየት ጥቂት ምልከታዎችን ወይም ማስታወሻዎችን ይመዝግቡ።",
+    "handoverBtn": "ለሐኪም / ቴራፒስት ማጠቃለያ አዘጋጅ",
+    "handoverTitle": "በእርስዎ ፈቃድ ብቻ የሚዘጋጅ የሕክምና ማጠቃለያ",
+    "handoverNotice": "ግላዊነት ቅድሚያ አለው፦ MindBridge መረጃዎን በራሱ ወደ ማንኛውም ሐኪም ወይም ሰርቨር በፍጹም አይልክም። ማካተት የሚፈልጉትን ከታች ይምረጡና ሲፈልጉ ብቻ አትመው ወይም በPDF አስቀምጠው ያጋሩ።",
+    "handoverRange": "የጊዜ ገደብ ይምረጡ",
+    "handoverIncMetrics": "አጠቃላይ የስሜት ጥንካሬና የእንቅልፍ ማጠቃለያ አካትት",
+    "handoverIncEmotions": "ዋና ስሜቶችንና የረዱ ክህሎቶችን አካትት",
+    "handoverIncDiary": "ዝርዝር የስሜት ማስታወሻዎችን አካትት",
+    "handoverIncCards": "የቅርብ ጊዜ ዕለታዊ የDBT ካርዶችን አካትት",
+    "handoverIncSafety": "የግል ደህንነት እቅድ የማስጠንቀቂያ ምልክቶችንና ስልኮችን አካትት",
+    "handoverClientNote": "ለሐኪሜ / ቴራፒስቴ የምጽፈው ተጨማሪ ማስታወሻ ወይም ጥያቄ (አማራጭ)",
+    "handoverGenerateBtn": "የግል የሚታተም ማጠቃለያ አዘጋጅ",
+    "handoverPrintBtn": "አትም / የግል PDF አስቀምጥ",
+    "handoverBackBtn": "ወደ ትንታኔ ተመለስ",
+    "handoverDocHeading": "የMindBridge የግል የስሜት ጤናና የDBT ክህሎት ማጠቃለያ",
+    "handoverDocDisclaimer": "በተጠቃሚው ለሕክምና ውይይት የተዘጋጀ የራስ-ሪፖርት። የሕክምና ምርመራ ወይም ራስን የማጥፋት ስጋት ግምገማ አይደለም።",
+    "spProgressLabel": "የደህንነት እቅድ ዝግጁነት",
+    "spSectionsFilled": "ክፍሎች ተሞልተዋል",
+    "spReadyTip": "በተረጋጋ ጊዜ የማስጠንቀቂያ ምልክቶችዎን፣ የታመኑ ሰዎችዎንና የተረጋገጡ የአስቸኳይ ጊዜ ስልኮችን መሙላት በቀውስ ጊዜ በጣም ይረዳል።",
+    "practiceListTab": "የልምምድ መመሪያዎች",
+    "audioStudioTab": "ረጋ ያለ ድምፅና ንባብ",
+    "audioStudioTitle": "ያለ ኢንተርኔት የመረጋጋት ድምፅ ክፍል",
+    "audioStudioSub": "ለስላሳ ቃጭሎች፣ የተፈጥሮ ረጋ ያሉ ድምፆች፣ የንባብ ፍጥነት እና የግል የድምፅ ማስታወሻዎች — 100% በስልክዎ ላይ።",
+    "ambientLabel": "ያለ ኢንተርኔት የዳራ ድምፅ (Soundscape)",
+    "ambientNone": "ዝምታ (ዝግ)",
+    "ambientRain": "ለስላሳ የዝናብ ድምፅ",
+    "ambientPad": "ረጋ ያለ የትንፋሽ ዜማ",
+    "ambientWind": "ለስላሳ የሌሊት ነፋስ",
+    "ambientPlayBtn": "ድምፁን ክፈት",
+    "ambientStopBtn": "ድምፁን አቁም",
+    "audioVolumeLabel": "የድምፅና የቃጭል መጠን",
+    "voiceSpeedLabel": "የድምፅ መመሪያ ፍጥነት",
+    "speedSlow": "ዝግታ",
+    "speedCalm": "ረጋ ያለ",
+    "speedNormal": "መደበኛ",
+    "testChimeBtn": "ቃጭሉን ሞክር",
+    "testVoiceBtn": "የድምፅ መመሪያን ሞክር",
+    "presetsTitle": "በአንድ ንካት የሚጀምሩ ረጋ ያሉ ቅንጅቶች",
+    "presetMorningTitle": "የጠዋት ረጋ ያለ ጅማሬ",
+    "presetMorningSub": "3 ደቂቃ 4–6 ትንፋሽ + ረጋ ዜማ",
+    "presetCrisisTitle": "የከፍተኛ ጭንቀት ማረጋጊያ",
+    "presetCrisisSub": "1 ደቂቃ STOP + ለስላሳ ቃጭል",
+    "presetSleepTitle": "የማታ እንቅልፍ ዝግጅት",
+    "presetSleepSub": "10 ደቂቃ ማረጋጊያ + የሌሊት ነፋስ",
+    "personalAudioTitle": "የእኔ ያለ ኢንተርኔት የድምፅ መመሪያዎች",
+    "personalAudioSub": "በራስዎ ድምፅ አጽናኝ ማስታወሻ ይቅረጹ (ወይም የአማርኛ/እንግሊዝኛ የድምፅ ፋይል ያስገቡ)። በስልክዎ ላይ ብቻ ይቀመጣል።",
+    "recStartBtn": "ድምፅ ቅረጽ",
+    "recStopBtn": "አቁምና አስቀምጥ",
+    "recImportBtn": "የድምፅ ፋይል አስገባ (.mp3 / .wav)",
+    "recTitlePlaceholder": "የድምፁ ርዕስ (ለምሳሌ፡ የአማርኛ ማረጋጊያ)",
+    "recNotSupported": "በዚህ ብራውዘር ቀጥታ መቅረጽ አልተደገፈም፤ ነገር ግን ከስልክዎ የድምፅ ፋይል ማስገባት ይችላሉ።",
+    "recNoClips": "እስካሁን የተቀመጠ የግል የድምፅ ቅጂ የለም።",
+    "recSavedToast": "የግል የድምፅ ቅጂዎ ያለ ኢንተርኔት ተቀምጧል።",
+    "recDeletedToast": "የድምፅ ቅጂው ጠፍቷል።",
+    "recPlayBtn": "አጫውት",
+    "recStopPlayBtn": "አቁም",
+    "remindersTitle": "ረጋ ያሉ ዕለታዊ ማስታወሻዎች (አማራጭ)",
+    "remindersSub": "ያለ ጫና እና ያለ ወቀሳ የሚያስታውሱ ረጋ ያሉ ምልክቶች — በማንኛውም ጊዜ ማጥፋት ይችላሉ።",
+    "remMorningLabel": "የጠዋት መረጋጊያ ምልከታ",
+    "remMiddayLabel": "የቀትር ረጋ ያለ ትንፋሽ ቆምታ",
+    "remEveningLabel": "የማታ ዕለታዊ DBT ካርድ እና እረፍት",
+    "remCustomLabel": "አማራጭ የመድኃኒት / PLEASE እንክብካቤ ማስታወሻ",
+    "remCustomTextPlaceholder": "ለምሳሌ፡ የማታ መድኃኒትና ውኃ",
+    "remSaveBtn": "የማስታወሻ ቅንብሮችን አስቀምጥ",
+    "remSavedToast": "ረጋ ያሉ የማስታወሻ ቅንብሮች ተቀምጠዋል።",
+    "remNotifBtn": "የስልክ ማሳወቂያ ፍቀድ (አማራጭ)",
+    "remNotifGranted": "መተግበሪያው ክፍት ሲሆን የስልክ ማሳወቂያዎች ዝግጁ ናቸው።",
+    "remNotifDenied": "ማሳወቂያ በብራውዘሩ ተከልክሏል — ከታች በመተግበሪያው ውስጥ ማስታወሻ ወይም የAndroid ካላንደር (.ics) መጠቀም ይችላሉ።",
+    "remExportIcsBtn": "ወደ Android ካላንደር አውጣ (.ics)",
+    "remIcsExported": "የካላንደር ማስታወሻ ፋይል (.ics) ወርዷል — ያለ ኢንተርኔት ማንቂያ ለመጨመር ይክፈቱት።",
+    "remBannerMorning": "የጠዋት ረጋ ያለ ምልከታ፦ ዛሬ ምን እንደሚሰማዎት ለ30 ሰከንድ ያስተውሉ።",
+    "remBannerMidday": "የቀትር ቆምታ፦ አንድ ረጋ ያለ የ4–6 ትንፋሽ ከሰዓትዎን ሊያረጋጋ ይችላል።",
+    "remBannerEvening": "የማታ እረፍት፦ የ1 ደቂቃ ዕለታዊ DBT ካርድዎን ይሙሉ ወይም በእንቅልፍ ማረጋጊያ ይረፉ።",
+    "remBannerCustom": "ረጋ ያለ የእንክብካቤ ማስታወሻ",
+    "remActionNow": "ክፈት",
+    "remDismissToday": "ለዛሬ ዝጋ",
+    "accessibilityTitle": "ተደራሽነት እና ምቾት",
+    "highContrastLabel": "ከፍተኛ የንጽጽር ሁነታ (High Contrast)",
+    "reducedMotionLabel": "እንቅስቃሴ ቀንስ (Reduced Motion)",
+    "offlineHealthTitle": "ያለ ኢንተርኔት ዝግጁነት እና ማከማቻ",
+    "offlineCacheCheckBtn": "ያለ ኢንተርኔት (Airplane Mode) ዝግጁነትን ፈትሽ",
+    "offlineCacheVerified": "ያለ ኢንተርኔት ዝግጁነት ተረጋግጧል",
+    "offlineCacheFiles": "ፋይሎች ለAirplane Mode በስልክዎ ላይ ተቀምጠዋል።",
+    "offlineStorageSummary": "በስልክዎ ላይ የተቀመጠ",
+    "lockNowBtn": "መተግበሪያውን አሁን ቆልፍ"
+  },
+  "lessons": [
+    {
+      "id": "m1_wise_mind",
+      "module": "mindfulness",
+      "image": "./wise-mind.svg",
+      "durationMin": 4,
+      "title": "ንቁ ትኩረት እና ጥበበኛ አእምሮ (Wise Mind)",
+      "summary": "ምክንያታዊ አእምሮን፣ ስሜታዊ አእምሮን እና ሚዛናዊውን ጥበበኛ አእምሮ እንዴት ማግኘት እንደሚቻል ይረዱ።",
+      "definition": "ንቁ ትኩረት ማለት ያለ ከባድ ፍርድ አእምሮዎን በአሁኑ ቅጽበት ላይ ማሳረፍ ነው። DBT ሶስት የአእምሮ ሁኔታዎችን ያብራራል፦ ምክንያታዊ አእምሮ (እውነታና ስሌት)፣ ስሜታዊ አእምሮ (ኃይለኛ ስሜት ሐሳብና እርምጃን ሲመራ) እና ጥበበኛ አእምሮ — ግልጽ አስተሳሰብና እውነተኛ ስሜት የሚዋሃዱበት ሚዛናዊ ቦታ።",
+      "whyUseful": "በኃይለኛ ስሜት ብቻ መወሰን ወደ ጸጸት ይመራል። በደረቅ ስሌት ብቻ መመራት ደግሞ እውነተኛ ስሜታዊ ፍላጎታችንን እንድንረሳ ያደርጋል። ጥበበኛ አእምሮ ሁለቱንም ያስታርቃል።",
+      "whenToUse": "በንዴት መልዕክት ከመላክዎ በፊት፣ ወሳኝ ውሳኔ ሲወስኑ ወይም በልብዎና በአእምሮዎ መካከል ግጭት ሲሰማዎት።",
+      "cautions": "ጭንቀትዎ ከ8–10 ከሆነ መጀመሪያ እንደ STOP ወይም ረጋ ያለ ትንፋሽ ያለ የሰውነት ማረጋጊያ ክህሎት ይጠቀሙ።",
+      "steps": [
+        "ቆም ይበሉና አሁን የቱ እየመራዎት እንደሆነ ያስተውሉ፦ ምክንያታዊ አእምሮ ወይስ ስሜታዊ አእምሮ?",
+        "ሁለት ጊዜ ረጋ ብለው ይተንፍሱና ትኩረትዎን ወደ ደረትዎ ወይም ሆድዎ መሃል ያውርዱ።",
+        "ስሜትዎ ምን ሊጠብቅልዎት ወይም ምን ሊነግርዎት እንደፈለገ በሐቀኝነት ይገንዘቡ።",
+        "በለሆሳስ 'ስሜቴንም የረጅም ጊዜ ደህንነቴንም የሚያከብር ጥበበኛ ቀጣይ እርምጃ የቱ ነው?' ብለው ይጠይቁ።"
+      ],
+      "example": "አንድ የዩኒቨርሲቲ ተማሪ በሥራው ላይ ከባድ ትችት ይደርስበታል። ስሜታዊ አእምሮ 'ትምህርቱን ተው፣ አትችልም' ይላል። ምክንያታዊ አእምሮ 'ምንም አይሰማህ፣ ሌሊቱን ሙሉ አጥና' ይላል። ጥበበኛ አእምሮ ግን 'መከፋት ተሰምቶኛል። ዛሬ እራቴን በልቼ ልረፍ፣ ነገ ደግሞ መምህሬን ግልጽ ነጥቦች እጠይቃለሁ' ይላል።",
+      "exercise": {
+        "type": "text_prompt",
+        "prompt": "በቅርቡ ያጋጠመዎትን አንድ አስጨናቂ ሁኔታ ያስቡ። ስሜታዊ አእምሮ ምን እንዲያደርጉ ገፋፋዎት? ጥበበኛ አእምሮስ ምን ይመርጣል?"
+      },
+      "reflection": "ቆም ብለው ጥበበኛ አእምሮዎን ሲጠይቁ በሰውነትዎ ውስጥ የመረጋጋት ምልክት የት ይሰማዎታል?",
+      "clinicalRecord": {
+        "skillName": "Core Mindfulness: States of Mind & Wise Mind",
+        "clinicalSource": "Linehan DBT Skills Training Framework (1993, 2015)",
+        "originalAuthor": "Marsha M. Linehan, PhD",
+        "evidenceCategory": "Established core DBT mindfulness foundation",
+        "intendedPopulation": "Clinical (BPD, emotion dysregulation) and general users",
+        "contraindications": "Prioritize crisis stabilization before reflective mindfulness when distress is extreme.",
+        "reviewDate": "2026-12-28",
+        "reviewerName": "Dr. Yohanis Ewunetu (Draft Clinical Review)",
+        "contentVersion": "1.0.0"
+      }
+    },
+    {
+      "id": "m1_observe",
+      "module": "mindfulness",
+      "image": "./emotional-waves.svg",
+      "durationMin": 3,
+      "title": "የ'ምን' ክህሎት፡ መታዘብ (Observe)",
+      "summary": "ስሜቶችንና ሐሳቦችን ሳይገፉና ሳይጣበቁ እንደሚያልፉ ማዕበሎች በዝምታ ይታዘቡ።",
+      "definition": "መታዘብ ማለት አሁን በውስጥዎ ወይም በአካባቢዎ እየሆነ ያለውን ነገር ያለ ቃላትና ያለ ፍርድ ማስተዋል ነው — አሳዛኙን ሳይገፉ፣ አስደሳቹንም ሳይጨብጡ።",
+      "whyUseful": "በስሜትና በእርምጃ መካከል የሁለት ሰከንድ ክፍተት እንኳ መፍጠር ችኩል ምላሽን በእጅጉ ይቀንሳል።",
+      "whenToUse": "የጭንቀት ሐሳቦች ሲፋጠኑ፣ በመንጋጋ ወይም በደረት ውጥረት ሲሰማዎት ወይም ለ1 ደቂቃ ዕለታዊ ምልከታ።",
+      "cautions": "ወደ ውስጥ የሰውነት ስሜት ማተኮር ድንጋጤ የሚቀሰቅስብዎት ከሆነ ትኩረትዎን በክፍሉ ውስጥ ወደሚያዩዋቸው ገለልተኛ ነገሮች ያዙሩ።",
+      "steps": [
+        "ሁለቱንም እግሮችዎን መሬት ላይ አሳርፈው በምቾት ይቀመጡ።",
+        "ሶስት የአሁኑን ቅጽበት ስሜቶች ያስተውሉ፦ ከእግርዎ በታች ያለው መሬት፣ ቆዳዎ ላይ ያለው አየር እና ትንፋሽዎ።",
+        "አንድ ሐሳብ ሲመጣ እንደሚያልፍ ደመና ወይም አውቶቡስ ይመልከቱት — አብረውት ሳይሳፈሩ ሲያልፍ ይታዘቡ።",
+        "ለ60 ሰከንድ ይለማመዱ፤ ትኩረትዎ ሲበተን በርኅራኄ ይመልሱት።"
+      ],
+      "example": "ማታ ከረጅም ሥራ በኋላ በተጨናነቀ ትራንስፖርት ውስጥ ሳሉ የትከሻዎን መወጠርና የፊትዎን መሞቅ በዝምታ ያስተውላሉ፤ ይህም በሌሎች ላይ እንዳይቆጡ ይረዳዎታል።",
+      "exercise": {
+        "type": "checklist",
+        "items": [
+          "ከእግሬ ወይም ከጀርባዬ በታች ያለውን ጠንካራ ድጋፍ አስተዋልኩ",
+          "በዙሪያዬ ያሉ ሁለት የዕለት ድምፆችን ሳልፈርድ አዳመጥኩ",
+          "አንድ የጭንቀት ሐሳብ ሳልከራከረው ሲያልፍ ተመለከትኩ"
+        ]
+      },
+      "reflection": "በረጋ ሁኔታ ለመታዘብ በጣም የሚቀልዎት የትኛው ህዋስ ነው (እይታ፣ ድምፅ፣ መዳሰስ ወይስ ትንፋሽ)?",
+      "clinicalRecord": {
+        "skillName": "Mindfulness 'What' Skill: Observe",
+        "clinicalSource": "Linehan DBT Skills Training Framework (2015); WHO Doing What Matters in Times of Stress (2020)",
+        "originalAuthor": "Marsha M. Linehan, PhD / WHO",
+        "evidenceCategory": "Evidence-informed core mindfulness technique",
+        "intendedPopulation": "Clinical and general populations",
+        "contraindications": "Use external sensory anchors if inward focus triggers trauma memories or dissociation.",
+        "reviewDate": "2026-12-28",
+        "reviewerName": "Dr. Yohanis Ewunetu (Draft Clinical Review)",
+        "contentVersion": "1.0.0"
+      }
+    },
+    {
+      "id": "m1_describe_participate",
+      "module": "mindfulness",
+      "image": "./grounding.svg",
+      "durationMin": 4,
+      "title": "የ'ምን' ክህሎቶች፡ መግለጽ እና መሳተፍ (Describe & Participate)",
+      "summary": "የሚታየውን እውነታ ከግምት ይለዩና በአሁኑ ተግባር ውስጥ በሙሉ ትኩረት ይሳተፉ።",
+      "definition": "መግለጽ ያስተዋሉትን በቀላል እውነታዊ ቃላት መናገር ነው ('ወድቄያለሁ' ከማለት ይልቅ 'እወድቃለሁ የሚል ሐሳብ መጣብኝ' ማለት)። መሳተፍ ደግሞ አሁን በሚሠሩት አንድ ተግባር ውስጥ ሙሉ በሙሉ መገኘት ነው።",
+      "whyUseful": "ሐሳብን እንደ ሐሳብ መሰየም ጫናውን ይቀንሳል። በዕለት ተግባራት ሙሉ በሙሉ መሳተፍ ማለቂያ የሌለውን ጭንቀትና ባዶነት ያቋርጣል።",
+      "whenToUse": "ራስን የሚወቅሱ ሐሳቦች እንደ ፍጹም እውነት ሲሰሙዎት ወይም ስሜት አልባነት ሲሰማዎት።",
+      "cautions": "በህዋሳትዎ ያዩትንና የሰሙትን ብቻ ይግለጹ — የሌሎችን ውስጣዊ ሐሳብ ከመገመት ይቆጠቡ።",
+      "steps": [
+        "በግልጽ ቃላት ይጀምሩ፦ 'የ... ስሜት እየተሰማኝ ነው' ወይም 'አእምሮዬ ... የሚል ሐሳብ እያመጣ ነው።'",
+        "እውነታን ከግምት ይለዩ፦ እውነታ = 'ጓደኛዬ ከጠዋት ጀምሮ መልስ አልሰጠም።' ግምት = 'ከእንግዲህ አይፈልገኝም።'",
+        "አንድ ቀላል ተግባር ይምረጡ (ቡና/ሻይ ማፍላት፣ ዕቃ ማጠብ፣ መራመድ) እና ለ3 ደቂቃ በሙሉ ትኩረት ይሳተፉ።",
+        "ጭንቀት ሐሳብዎን ሲጎትተው በለስላሳ ሁኔታ ወደ ተግባሩ ሙቀትና እንቅስቃሴ ይመለሱ።"
+      ],
+      "example": "በቤተሰብ እራት ላይ 'ማንም አያከብረኝም' ብለው ከመደምደም ይልቅ 'ዘመዴ ንግግሬን አቋረጠኝ፣ በዚህም ቅሬታ ተሰማኝ' ብለው ይገልጻሉ፤ ከዚያም በምሽቱ በረጋ ሁኔታ ይሳተፋሉ።",
+      "exercise": {
+        "type": "text_prompt",
+        "prompt": "አንድ የሚያስጨንቅ ግምትን '… የሚል ሐሳብ እየመጣብኝ እንደሆነ አስተውያለሁ' በሚል እውነታዊ ዓረፍተ ነገር ቀይረው ይጻፉ።"
+      },
+      "reflection": "ሐሳብን እንደ ሐሳብ ብቻ መሰየምዎ ስሜታዊ ክብደቱን እንዴት ቀየረው?",
+      "clinicalRecord": {
+        "skillName": "Mindfulness 'What' Skills: Describe & Participate",
+        "clinicalSource": "Linehan DBT Skills Training Framework (2015)",
+        "originalAuthor": "Marsha M. Linehan, PhD",
+        "evidenceCategory": "Established core DBT mindfulness skill",
+        "intendedPopulation": "Clinical and general populations",
+        "contraindications": "None specific; maintain self-compassion.",
+        "reviewDate": "2026-12-28",
+        "reviewerName": "Dr. Yohanis Ewunetu (Draft Clinical Review)",
+        "contentVersion": "1.0.0"
+      }
+    },
+    {
+      "id": "m1_how_skills",
+      "module": "mindfulness",
+      "image": "./radical-acceptance.svg",
+      "durationMin": 4,
+      "title": "የ'እንዴት' ክህሎቶች፡ ያለ ፍርድ፣ በአንድ ትኩረት እና ውጤታማነት",
+      "summary": "ለእያንዳንዱ ልምምድ ርኅራኄን፣ ነጠላ ትኩረትን እና ተግባራዊ ጥበብን ያምጡ።",
+      "definition": "ሶስቱ የ'እንዴት' ክህሎቶች አቀራረብዎን ይመራሉ፦ ያለ ፍርድ (ሰብዓዊ ክብርዎን ሳያጠቁ ጠቃሚና ጎጂ ውጤቶችን ማየት)፣ በአንድ ትኩረት (በአንድ ጊዜ አንድ ሥራ ብቻ መሥራት) እና ውጤታማነት (ክርክር ከማሸነፍ ይልቅ ለግብዎ የሚጠቅመውን መምረጥ)።",
+      "whyUseful": "ራስን መውቀስ በሕመም ላይ ሀፍረት ይጨምራል። ብዙ ነገር በአንድ ጊዜ ማሰብ ጭንቀትን ያበዛል። ውጤታማነት ሰላምዎንና ግብዎን ይጠብቃል።",
+      "whenToUse": "ከባድ የውስጥ ትችት ሲጀምር፣ ብዙ ጭንቀት ሲደራረብብዎት ወይም በአለመግባባት ወቅት።",
+      "cautions": "ያለ ፍርድ ማየት በደልን መደገፍ ወይም ስጋትን ችላ ማለት አይደለም፤ ራስን ሳይጠሉ ውጤቱን በግልጽ ማየት ነው።",
+      "steps": [
+        "ያለ ፍርድ፦ 'ደካማ' ወይም 'አስከፊ' የሚሉ ፍርዶችን ሲያዩ በግልጽ እውነታና ስሜት ይተኳቸው።",
+        "በአንድ ትኩረት፦ ተጨማሪ ትኩረት የሚበትኑ ነገሮችን ዘግተው ለ3 ደቂቃ አንድ ቀላል ተግባር ብቻ ይሥሩ።",
+        "ውጤታማነት፦ 'አሁን እውነተኛ ግቤ ምንድን ነው? ይህ ምላሼ ወደ ግቤ ያቀርበኛል ወይስ ያርቀኛል?' ብለው ይጠይቁ።"
+      ],
+      "example": "የሥራ ባልደረባዎ የጋራ ቀነ-ገደብ ያሳልፋል። 'ኃላፊነት የማይሰማህ ነህ' ብለው ከመቆጣት ይልቅ 'ቀነ-ገደባችን አስጨንቆኛል፤ ቀሪውን ዛሬ እንዴት እንከፋፈለው?' ብለው ውጤታማ መንገድ ይመርጣሉ።",
+      "exercise": {
+        "type": "checklist",
+        "items": [
+          "አንድ ከባድ የፍርድ ቃልን በእውነታዊ መግለጫ ተካሁ",
+          "አንድ የዕለት ሥራ ሌላ ነገር ሳልቀላቅል ጨረስኩ",
+          "ትክክል መሆኔን ከማረጋገጥ ይልቅ የሚጠቅመውን መረጥኩ"
+        ]
+      },
+      "reflection": "በዚህ ሳምንት ከሶስቱ የ'እንዴት' ክህሎቶች የትኛው የበለጠ እፎይታ ይሰጥዎታል?",
+      "clinicalRecord": {
+        "skillName": "Mindfulness 'How' Skills",
+        "clinicalSource": "Linehan DBT Skills Training Framework (2015)",
+        "originalAuthor": "Marsha M. Linehan, PhD",
+        "evidenceCategory": "Established core DBT mindfulness skill",
+        "intendedPopulation": "Clinical and general populations",
+        "contraindications": "Clarify that nonjudgmental stance does not tolerate abuse or harm.",
+        "reviewDate": "2026-12-28",
+        "reviewerName": "Dr. Yohanis Ewunetu (Draft Clinical Review)",
+        "contentVersion": "1.0.0"
+      }
+    },
+    {
+      "id": "m1_breathing",
+      "module": "mindfulness",
+      "image": "./breathing.svg",
+      "durationMin": 3,
+      "title": "ንቁ ትንፋሽ እና የሰውነት ግንዛቤ",
+      "summary": "ያለ ኢንተርኔት በማንኛውም ቦታ ረዘም ባለ ረጋ ያለ አወጣጥ የሰውነት ውጥረትን ይቀንሱ።",
+      "definition": "ንቁ ትንፋሽ ትኩረትዎን በተፈጥሯዊው የትንፋሽ ዜማ ላይ ያሳርፋል። ትንፋሽዎን ሲያወጡ ከመሳብ በትንሹ ማርዘም (ለምሳሌ 4 ሰከንድ መሳብ፣ 6 ሰከንድ ማውጣት) ለነርቭ ሥርዓትዎ የመረጋጋት መልዕክት ይልካል።",
+      "whyUseful": "ትንፋሽን ማዝገም በጥቂት ደቂቃዎች ውስጥ የልብ ምትንና ውጥረትን በመቀነስ ጥበበኛ አእምሮ እንዲመለስ ይረዳል።",
+      "whenToUse": "ልብዎ ሲፈጥን፣ ከእንቅልፍ በፊት፣ ከከባድ ውይይት በፊት ወይም በሥራና በጥናት ጫና ጊዜ።",
+      "cautions": "ትንፋሽዎን በኃይል አይያዙ ወይም በጣም አያፍጥኑ። አስም ወይም በትንፋሽ ላይ ማተኮር ጭንቀት የሚፈጥርብዎት ከሆነ በተፈጥሯዊ ፍጥነትዎ ይተንፍሱና እጅዎንና ትከሻዎን ያላሉ።",
+      "steps": [
+        "መንጋጋዎን ያላሉና ትከሻዎን በትንሹ ወደ ታች ዝቅ ያድርጉ።",
+        "በአፍንጫዎ በቀስታ ለ4 ሰከንድ አየር ይሳቡ።",
+        "በምቾት ለ1 ሰከንድ ቆም ይበሉ።",
+        "በዝግታና በለስላሳ ሁኔታ ለ6 ሰከንድ ትንፋሽዎን ያውጡ።",
+        "ለ5–8 ረጋ ያሉ ዙሮች ይድገሙት።"
+      ],
+      "example": "ወደ ቃለ-ፈተና ወይም የሕክምና ቀጠሮ ከመግባትዎ በፊት በኮሪደሩ ላይ 6 ጊዜ ረጋ ያለ የ4–6 ትንፋሽ ይወስዳሉ፤ ድምፅዎም ይረጋጋል።",
+      "exercise": {
+        "type": "launch_practice",
+        "practiceId": "paced_breathing",
+        "prompt": "አሁን በ'ከእኔ ጋር ይለማመዱ' ክፍል ውስጥ ያለውን የ3 ደቂቃ ትንፋሽ መመሪያ ይሞክሩ።"
+      },
+      "reflection": "ትንፋሽዎን በዝግታ ሲያወጡ በየትኛው የሰውነትዎ ክፍል ከፍተኛ መላላት ተሰማዎት?",
+      "clinicalRecord": {
+        "skillName": "Mindful & Paced Breathing",
+        "clinicalSource": "Linehan DBT Skills (2015); WHO Doing What Matters in Times of Stress (2020)",
+        "originalAuthor": "Linehan / WHO",
+        "evidenceCategory": "Evidence-based autonomic calming & mindfulness skill",
+        "intendedPopulation": "General and clinical populations",
+        "contraindications": "Avoid forced breath-holding; adapt for respiratory illness or breath-triggered anxiety.",
+        "reviewDate": "2026-12-28",
+        "reviewerName": "Dr. Yohanis Ewunetu (Draft Clinical Review)",
+        "contentVersion": "1.0.0"
+      }
+    },
+    {
+      "id": "m1_grounding_compassion",
+      "module": "mindfulness",
+      "image": "./grounding.svg",
+      "durationMin": 3,
+      "title": "የ5-4-3-2-1 መረጋጊያ እና ራስን በርኅራኄ መመኘት (Loving-Kindness)",
+      "summary": "በአምስቱ ህዋሳትዎ በአሁኑ ጊዜ ይረጋጉና ለራስዎ ረጋ ያለ የርኅራኄ ቃል ይስጡ።",
+      "definition": "የ5-4-3-2-1 መረጋጊያ የተጨነቀ ወይም ስሜት አልባ የሆነ አእምሮን ወደ አካባቢው እውነታ ይመልሳል። Loving-Kindness ደግሞ ቀላል የመልካም ምኞት ቃላትን ('ደህና ልሁን፣ ሰላም ይኑረኝ') በመጨመር ራስን መውቀስንና ንዴትን ያለዝባል።",
+      "whyUseful": "ድንጋጤን፣ ስሜት አልባነትን እና የሌሊት የጭንቀት ዙሪያ ሐሳብን በፍጥነት ያቋርጣል።",
+      "whenToUse": "መጨናነቅ፣ ስሜት አልባነት፣ ብቸኝነት ወይም ራስን መውቀስ ሲበዛብዎት።",
+      "cautions": "መረጋጊያውን ሲሠሩ ዓይንዎን ገልጠው ይመልከቱ። በLoving-Kindness ጊዜ መጀመሪያ ለራስዎ ወይም በቀላሉ ለሚወዱት ሰው በመመኘት ይጀምሩ።",
+      "steps": [
+        "በቦታዎ የሚያዩዋቸውን 5 ገለልተኛ ነገሮች በውስጥዎ ይጥሩ።",
+        "በአካልዎ የሚዳስሷቸውን 4 ስሜቶች ያስተውሉ (ወንበር፣ ልብስ፣ መሬት፣ አየር)።",
+        "በቅርብ ወይም በሩቅ የሚሰሙ 3 ድምፆችን ያዳምጡ።",
+        "2 ጠረኖችን ያስተውሉ (ወይም እንደ ቡና፣ ዝናብ ወይም ባሕር ዛፍ ያሉ ጠረኖችን ያስቡ)።",
+        "1 ጣዕም ያስተውሉ ወይም ውኃ ይጠጡ፤ ከዚያ 'በዚህ ቅጽበት ደህናና የተረጋጋሁ ልሁን' ብለው በለሆሳስ ይመኙ።"
+      ],
+      "example": "እኩለ ሌሊት ላይ ከባድ ጭንቀት ሲቀሰቅስዎት ቀና ብለው ይቀመጣሉ፣ ብርድ ልብስዎን ይዳስሳሉ፣ የማታ ድምፆችን ያዳምጣሉ፣ ውኃ ይጠጣሉ እና 'ይህ ሌሊት ከባድ ነው፤ ግን አሁንን በሰላም ማለፍ እችላለሁ' ይላሉ።",
+      "exercise": {
+        "type": "launch_practice",
+        "practiceId": "grounding_54321",
+        "prompt": "በ'ከእኔ ጋር ይለማመዱ' ክፍል ውስጥ ያለውን የ5-4-3-2-1 ዝርዝር ይክፈቱ።"
+      },
+      "reflection": "በከባድ ቀናት ለራስዎ ሊናገሩት የሚችሉት እውነተኛና አጽናኝ ቃል ምንድን ነው?",
+      "clinicalRecord": {
+        "skillName": "Sensory Grounding & Loving-Kindness",
+        "clinicalSource": "WHO Doing What Matters in Times of Stress (2020); Linehan DBT Loving-Kindness (2015)",
+        "originalAuthor": "WHO / Marsha M. Linehan, PhD",
+        "evidenceCategory": "Evidence-informed grounding & compassion practice",
+        "intendedPopulation": "General and clinical populations",
+        "contraindications": "Keep eyes open if closing eyes increases distress.",
+        "reviewDate": "2026-12-28",
+        "reviewerName": "Dr. Yohanis Ewunetu (Draft Clinical Review)",
+        "contentVersion": "1.0.0"
+      }
+    },
+    {
+      "id": "m2_stop",
+      "module": "distress_tolerance",
+      "image": "./stop-pause.svg",
+      "durationMin": 3,
+      "title": "የSTOP ክህሎት፡ የቀውስ ጊዜ ቆምታ",
+      "summary": "አሳዛኝ ቅጽበትን የበለጠ እንዳያከብዱ ችኩል ምላሽን ለ60 ሰከንድ ያቁሙ።",
+      "definition": "STOP ባለ አራት ደረጃ ፈጣን ቆምታ ነው፦ ቆም ይበሉ (ወዲያው አይናገሩ፣ እርምጃ አይውሰዱ)፣ ወደ ኋላ ይበሉ (ይተንፍሱና ትንሽ ራቅ ይበሉ)፣ ይታዘቡ (እውነታውን፣ ስሜትዎንና ግፊትዎን) እና በጥበብ ይቀጥሉ (ደህንነትዎንና ግብዎን የሚጠብቅ እርምጃ ይምረጡ)።",
+      "whyUseful": "ኃይለኛ ግፊቶች አስቸኳይ ቢመስሉም የአንድ ደቂቃ ቆምታ እንኳ ጎጂ መልዕክትን፣ ጩኸትን ወይም ራስን መጉዳትን ይከላከላል።",
+      "whenToUse": "ድንገተኛ ንዴት፣ ድንጋጤ፣ መገፋት ወይም ችኩል እርምጃ የመውሰድ ግፊት በተሰማዎት ቅጽበት።",
+      "cautions": "አስቸኳይ የአካል ወይም ራስን የማጥፋት አደጋ ካለ ማንኛውም ክህሎት የድንገተኛ እርዳታን ማዘግየት የለበትም።",
+      "steps": [
+        "S — ቆም ይበሉ (Stop)፦ ባሉበት ረጋ ይበሉ። ስልክዎን ያስቀምጡ። ገና ምላሽ አይስጡ።",
+        "T — ወደ ኋላ ይበሉ (Take a step back)፦ አንድ ረጋ ያለ ትንፋሽ ይውሰዱና ደህና ከሆነ ከሁኔታው ትንሽ ራቅ ይበሉ።",
+        "O — ይታዘቡ (Observe)፦ እውነታውን፣ የሰውነት ስሜትዎን፣ ስሜትዎን እና ግፊትዎን ይመልከቱ።",
+        "P — በጥበብ ይቀጥሉ (Proceed mindfully)፦ ደህንነትዎን የሚጠብቅና የነገን ቀን የማያከብድ እርምጃ ይምረጡ።"
+      ],
+      "example": "የቅርብ ሰውዎ መልዕክትዎን ሳይመልስ ከሰዓት በኋላ ሙሉ ዝም ይላል። በንዴት ብዙ መልዕክት ከመላክ ይልቅ ስልክዎን ያስቀምጣሉ፣ 3 ጊዜ ይተነፍሳሉ፣ 'መገፋት ፈርቻለሁ' ብለው ይታዘባሉ፣ መጀመሪያ ፊትዎን ታጥበው ይረጋጋሉ።",
+      "exercise": {
+        "type": "launch_practice",
+        "practiceId": "stop_reset",
+        "prompt": "የ1 ደቂቃውን የSTOP ቆምታ ልምምድ አሁን ይጀምሩ።"
+      },
+      "reflection": "ቆም እንዲሉ የሚያስታውስዎት ቀላል ልማድ (ለምሳሌ ስልክ ማስቀመጥ) ምን ሊሆን ይችላል?",
+      "clinicalRecord": {
+        "skillName": "STOP Crisis Survival Skill",
+        "clinicalSource": "Linehan DBT Skills Training Manual, 2nd Ed. (2015)",
+        "originalAuthor": "Marsha M. Linehan, PhD",
+        "evidenceCategory": "Established DBT distress tolerance skill",
+        "intendedPopulation": "Clinical and general populations",
+        "contraindications": "Must never delay urgent medical or crisis support.",
+        "reviewDate": "2026-12-28",
+        "reviewerName": "Dr. Yohanis Ewunetu (Draft Clinical Review)",
+        "contentVersion": "1.0.0"
+      }
+    },
+    {
+      "id": "m2_pros_cons",
+      "module": "distress_tolerance",
+      "image": "./stop-pause.svg",
+      "durationMin": 5,
+      "title": "የቀውስ ጊዜ ጥቅምና ጉዳት (Pros & Cons)",
+      "summary": "በግፊት እርምጃ የመውሰድንና የመቋቋምን የቅርብና የረጅም ጊዜ ውጤቶች በግልጽ ያመዛዝኑ።",
+      "definition": "በቀውስ ጊዜ አእምሯችን ፈጣን እፎይታውን ብቻ አጉልቶ የኋላውን ጉዳት ይረሳል። ይህ ክህሎት አራቱንም ገጽታዎች ያሳያል፦ በግፊቱ የመሄድ ጥቅምና ጉዳት፣ እንዲሁም ግፊቱን የመቋቋም ጥቅምና ጉዳት።",
+      "whyUseful": "የራስዎን ምክንያቶች ማየት ችኩል እርምጃ ከመውሰድዎ በፊት ከክብርዎ፣ ከደህንነትዎ እና ከረጅም ጊዜ ግብዎ ጋር ያገናኝዎታል።",
+      "whenToUse": "በተረጋጉ ጊዜ ለዝግጅት ይለማመዱት፤ እንዲሁም የመቆጣት፣ የማቋረጥ ወይም ጎጂ ድርጊት የመፈጸም ግፊት ሲመጣ ይመልከቱት።",
+      "cautions": "ይህን ሠንጠረዥ ራስን መጉዳትን ለማጽደቅ በፍጹም አይጠቀሙ። ራስን የመጉዳት ግፊት አደገኛ ከሆነ ወዲያውኑ 'አሁን እርዳታ እፈልጋለሁ' ይክፈቱ።",
+      "steps": [
+        "አሁን የሚሰማዎትን ችኩል ግፊት በግልጽ ይሰይሙ።",
+        "በግፊቱ የመሄድ ጊዜያዊ ጥቅም እና የቅርብ/የረጅም ጊዜ ጉዳት ይጻፉ።",
+        "ግፊቱን የመቋቋም ጥቅም (የራስ ክብር፣ ደህንነት፣ ጸጸት አለመኖር) እና ጊዜያዊ አለመመቸቱን በሐቀኝነት ይጻፉ።",
+        "የነገው ማንነትዎ የሚያመሰግንዎትን መንገድ ይምረጡ።"
+      ],
+      "example": "ግፊት፦ ከከባድ የሥራ ስብሰባ ያለ ማብራሪያ ጥሎ መውጣት። የመውጣት ጉዳት፦ የሥራ ስጋት፣ የነገ ሀፍረት። የመቋቋም ጥቅም፦ ሥራን መጠበቅ፣ ከተረጋጉ በኋላ በግል ረጋ ያለ ውይይት መጠየቅ።",
+      "exercise": {
+        "type": "pros_cons",
+        "prompt": "ከታች ያለውን ባለ 4 ሳጥን የግል ጥቅምና ጉዳት መለማመጃ ይሙሉ፦"
+      },
+      "reflection": "ከባድ ግፊትን በትዕግሥት እንዲያልፉ የሚያበረታታዎት ዋናው የግል እሴትዎ (ቤተሰብ፣ ጤና፣ ግብ፣ የራስ ክብር) የቱ ነው?",
+      "clinicalRecord": {
+        "skillName": "Crisis Pros and Cons",
+        "clinicalSource": "Linehan DBT Skills Training Manual, 2nd Ed. (2015)",
+        "originalAuthor": "Marsha M. Linehan, PhD",
+        "evidenceCategory": "Established DBT distress tolerance skill",
+        "intendedPopulation": "Clinical and general populations",
+        "contraindications": "Prioritize human crisis support during active suicidal danger.",
+        "reviewDate": "2026-12-28",
+        "reviewerName": "Dr. Yohanis Ewunetu (Draft Clinical Review)",
+        "contentVersion": "1.0.0"
+      }
+    },
+    {
+      "id": "m2_tip",
+      "module": "distress_tolerance",
+      "image": "./breathing.svg",
+      "durationMin": 5,
+      "title": "የTIP ክህሎቶች፡ ከፍተኛ የሰውነት ውጥረትን ማረጋጋት",
+      "summary": "በቀዝቃዛ ውኃ፣ በአጭር እንቅስቃሴ፣ በረጋ ትንፋሽ እና በጡንቻ ማላላት የሰውነትን የድንጋጤ ንቃት በደህና ይቀንሱ።",
+      "definition": "የስሜት ጥንካሬ ከ8–10 ሲደርስ ሰውነት በሙሉ የአደጋ ንቃት ውስጥ ስለሚሆን በሐሳብ ብቻ መረጋጋት ይከብዳል። TIP መጀመሪያ ሰውነትን ያረጋጋል፦ ቀዝቃዛ የቧንቧ ውኃ በፊት ላይ (Temperature)፣ ቀላል ፈጣን እንቅስቃሴ (Movement)፣ ረጋ ያለ ትንፋሽ (Paced breathing) እና ጡንቻን ቀስ ብሎ ማላላት (Paired muscle relaxation)።",
+      "whyUseful": "የሰውነትን የድንጋጤ ምላሽ መቀየር የልብ ምትንና የጡንቻ ውጥረትን በፍጥነት በመቀነስ ከባድ ግፊቶችን ለማለፍ ያግዛል።",
+      "whenToUse": "በድንገተኛ ድንጋጤ፣ ኃይለኛ ንዴት ወይም ከፍተኛ የሰውነት ውጥረት ጊዜ — ከታች ያለውን የጤና ጥንቃቄ ካረጋገጡ በኋላ ብቻ።",
+      "cautions": "የሕክምና ደህንነት ጥንቃቄ፦ የልብ ሕመም፣ ዝቅተኛ የልብ ምት፣ የመሳት ታሪክ፣ ቁጥጥር ያልተደረገበት የደም ግፊት፣ ከባድ የአመጋገብ ችግር ወይም ለቅዝቃዜ አለርጂ ካለብዎት ቀዝቃዛ ውኃ በፊትዎ ላይ አይጠቀሙ። በፍጹም በረዶ ውስጥ አይግቡ። የልብ፣ የመተንፈስ ወይም የአካል ገደብ ካለብዎት ከባድ እንቅስቃሴ አያድርጉ — በምትኩ ረጋ ያለ ትንፋሽ ወይም ቀላል የጡንቻ ማላላት ይጠቀሙ።",
+      "steps": [
+        "T — ቀዝቃዛ ውኃ (ለጤናዎ ደህንነቱ የተጠበቀ ከሆነ ብቻ)፦ ተቀምጠው ጉንጭዎንና ግንባርዎን በቀዝቃዛ የቧንቧ ውኃ ይታጠቡ ወይም እርጥብ ቀዝቃዛ ጨርቅ ለ15–30 ሰከንድ ፊትዎ ላይ ያሳርፉ።",
+        "I — ደህንነቱ የተጠበቀ እንቅስቃሴ (የጤና ገደብ ከሌለብዎት)፦ የተከማቸ ውጥረትን ለማውጣት ለ5 ደቂቃ ፈጠን ያለ የእግር ጉዞ ያድርጉ።",
+        "P — ረጋ ያለ ትንፋሽ (ለሁሉም በጣም ደህንነቱ የተጠበቀ)፦ ለ4 ሰከንድ መሳብ፣ ለ6 ሰከንድ ማውጣት (ለ2–3 ደቂቃ)።",
+        "P — የጡንቻ ማላላት፦ ትንፋሽ ሲስቡ ትከሻዎን ወይም እጅዎን ለ4 ሰከንድ በቀስታ ይወጥሩ፤ ሲያወጡ ሙሉ በሙሉ ያላሉና 'ተረጋጋ' ይበሉ።"
+      ],
+      "example": "ከአስደንጋጭ ክርክር በኋላ እጅዎ እየተንቀጠቀጠ ሲጨነቁ ወደ መታጠቢያ ገብተው ፊትዎን በቀዝቃዛ የቧንቧ ውኃ በቀስታ ይታጠባሉ፣ ከዚያ ተቀምጠው 8 ዙር የ4–6 ትንፋሽ ይለማመዳሉ።",
+      "exercise": {
+        "type": "checklist",
+        "items": [
+          "የሕክምና ደህንነት ጥንቃቄዎችን በጥንቃቄ አንብቤያለሁ",
+          "ረጋ ያለ ትንፋሽ (4 ሰከንድ መሳብ / 6 ሰከንድ ማውጣት) ወይም የጡንቻ ማላላት ሞክሬያለሁ",
+          "የሰውነቴ ውጥረት 1 ወይም 2 ነጥብ እንኳ ቢሆን መቀነሱን አስተውያለሁ"
+        ]
+      },
+      "reflection": "ከአራቱ የTIP አማራጮች በዕለት ተዕለት ሕይወትዎ በጣም ደህንነቱ የተጠበቀና ቀላል የሆነው የቱ ነው?",
+      "clinicalRecord": {
+        "skillName": "TIP Physiological Distress Skills",
+        "clinicalSource": "Linehan DBT Skills Training Manual, 2nd Ed. (2015)",
+        "originalAuthor": "Marsha M. Linehan, PhD",
+        "evidenceCategory": "Established DBT physiological crisis survival skill",
+        "intendedPopulation": "Clinical and general users after medical contraindication screening",
+        "contraindications": "Avoid facial cold reflex with cardiac arrhythmia, bradycardia, eating disorder instability, uncontrolled hypertension, or cold sensitivity. Avoid vigorous exercise if medically restricted.",
+        "reviewDate": "2026-12-28",
+        "reviewerName": "Dr. Yohanis Ewunetu (Draft Clinical Review)",
+        "contentVersion": "1.0.0"
+      }
+    },
+    {
+      "id": "m2_accepts",
+      "module": "distress_tolerance",
+      "image": "./emotional-waves.svg",
+      "durationMin": 4,
+      "title": "Wise Mind ACCEPTS፡ ጤናማ ጊዜያዊ ሐሳብ ማስቀየር",
+      "summary": "የስሜት ጥንካሬው እስኪቀንስ ድረስ ለተጨናነቀው አእምሮዎ ጤናማና ጊዜያዊ እረፍት ይስጡ።",
+      "definition": "ACCEPTS የሚያሰቃይ የሐሳብ ድግግሞሽን ለጊዜው ለማቆም የሚረዱ ሰባት ጤናማ መንገዶች ናቸው፦ ተግባራት (Activities)፣ ሌላን መርዳት (Contributing)፣ ንጽጽር (Comparisons)፣ ሌላ ስሜት መፍጠር (Emotions)፣ ለጊዜው ጎን ማድረግ (Pushing away)፣ ሐሳብን በሌላ መሙላት (Thoughts) እና ደህንነቱ የተጠበቀ ስሜት (Sensations)።",
+      "whyUseful": "አንድ ችግር በዚህ ደቂቃ መፍታት በማይቻልበት ጊዜ ጤናማ ሐሳብ ማስቀየር ጥበበኛ አእምሮ እስኪመለስ ድረስ ጉዳትን ይከላከላል።",
+      "whenToUse": "ማታ ማታ ወይም በከፍተኛ ጭንቀት ውስጥ አንድን ችግር ደጋግሞ ማሰብ መፍትሔ ሳያመጣ ሕመሙን ብቻ ሲጨምር።",
+      "cautions": "ሐሳብ ማስቀየር ጊዜያዊ ድልድይ እንጂ ቋሚ ማምለጫ አይደለም። ሕመም የሚፈጥሩ ወይም ጎጂ ነገሮችን በፍጹም አይጠቀሙ።",
+      "steps": [
+        "ተግባራት (Activities)፦ ቀላል ምግብ ማብሰል፣ ዕቃ ማጠብ፣ ጠረጴዛ ማጽዳት ወይም አጭር የእግር ጉዞ።",
+        "ሌላን መርዳት (Contributing)፦ ለጓደኛዎ ደህንነት መጠየቂያ መልዕክት መላክ ወይም የቤተሰብ አባልን ማገዝ።",
+        "ንጽጽር (Comparisons)፦ የዛሬውን ሕመም ሳያሳንሱ፣ ቀደም ሲል የተሻገሩትን ከባድ ጊዜና ጥንካሬዎን ማስታወስ።",
+        "ሌላ ስሜት (Emotions)፦ ረጋ ያለ የኢትዮጵያ መሣሪያ ሙዚቃ (ክራር/በገና) ማዳመጥ ወይም ቀለል ያለ ነገር ማየት።",
+        "ለጊዜው ጎን ማድረግ (Pushing away)፦ ጭንቀቱን ለ2 ሰዓት በተዘጋ ሳጥን ውስጥ ማስቀመጥን ማሰብ።",
+        "ሐሳብን መሙላት (Thoughts)፦ ከ100 ወደ ታች በ7 እየቀነሱ መቁጠር ወይም የኢትዮጵያ ከተሞችን በፊደል ቅደም ተከተል መዘርዘር።",
+        "ደህንነቱ የተጠበቀ ስሜት (Sensations)፦ ሙቅ ሻይ መያዝ፣ እጅን በሞቀ ውኃ መታጠብ ወይም ንጹህ አየር መውሰድ።"
+      ],
+      "example": "ከአስጨናቂ የምሽት ስልክ በኋላ ዛሬ ችግሩን መፍታት እንደማይቻል ያውቃሉ። ወጥ ቤት ያጸዳሉ (ተግባር)፣ ረጋ ያለ ክራር ይከፍታሉ (ስሜት) እና ለጓደኛዎ ሳምንቱ እንዴት እንደሆነ ይጠይቃሉ (መርዳት)።",
+      "exercise": {
+        "type": "text_prompt",
+        "prompt": "ለከባድ ምሽቶች ዝግጁ አድርገው ሊይዟቸው የሚችሉ 2 ተግባራዊ የACCEPTS ሐሳቦችን ይጻፉ፦"
+      },
+      "reflection": "ከACCEPTS ውስጥ አእምሮዎ ጤናማ እረፍት እንዲያገኝ በፍጥነት የሚረዳዎት የቱ ነው?",
+      "clinicalRecord": {
+        "skillName": "Wise Mind ACCEPTS",
+        "clinicalSource": "Linehan DBT Skills Training Manual, 2nd Ed. (2015)",
+        "originalAuthor": "Marsha M. Linehan, PhD",
+        "evidenceCategory": "Established DBT distress tolerance skill",
+        "intendedPopulation": "Clinical and general populations",
+        "contraindications": "Avoid harmful/painful sensation substitutes; return to problem-solving when calm.",
+        "reviewDate": "2026-12-28",
+        "reviewerName": "Dr. Yohanis Ewunetu (Draft Clinical Review)",
+        "contentVersion": "1.0.0"
+      }
+    },
+    {
+      "id": "m2_self_soothe",
+      "module": "distress_tolerance",
+      "image": "./self-soothe.svg",
+      "durationMin": 3,
+      "title": "በአምስቱ የስሜት ህዋሳት ራስን ማጽናናት",
+      "summary": "በማየት፣ በመስማት፣ በማሽተት፣ በመቅመስ እና በመዳሰስ ነርቭዎን በርኅራኄ ያጽናኑ።",
+      "definition": "ራስን ማጽናናት ማለት አምስቱን የስሜት ህዋሳትዎን በመጠቀም — ልክ የደከመ ጓደኛን እንደሚንከባከቡ — ለራስዎ ሙቀትና ርኅራኄ በመስጠት የደህንነት ምልክት መላክ ነው።",
+      "whyUseful": "ብቸኝነት፣ ሀዘንና ድካም ብዙ ጊዜ ራስን ወደ መውቀስ ይመራሉ። ጤናማ የህዋሳት መጽናኛ ራስን ሳይጎዱ ጭንቀትን ያለዝባል።",
+      "whenToUse": "ድካም፣ ሀዘን፣ ብቸኝነት ሲሰማዎት ወይም ከባድ ቀን ካሳለፉ በኋላ ለማገገም።",
+      "cautions": "ከአልኮል፣ ከጎጂ ንጥረ ነገሮች ወይም በኋላ ጸጸት ከሚፈጥሩ ልማዶች ይልቅ የሚያጠናክሩ ጤናማ መጽናኛዎችን ብቻ ይምረጡ።",
+      "steps": [
+        "እይታ (Vision)፦ አረንጓዴ ዛፎችን፣ የጠዋት ሰማይን ወይም ንጹህ የክፍልዎን ጥግ ይመልከቱ።",
+        "መስማት (Hearing)፦ ዝናብ፣ ወፎች፣ ረጋ ያለ መሣሪያ ሙዚቃ ወይም ለስላሳ ድምፅ ያዳምጡ።",
+        "ማሽተት (Smell)፦ የቡና፣ የቅመም ሻይ፣ የባሕር ዛፍ ቅጠል ወይም ንጹህ ሳሙና ጠረን ያስተውሉ።",
+        "መቅመስ (Taste)፦ ሙቅ ሻይ፣ የማርና ሎሚ ውኃ ወይም ትንሽ ፍራፍሬ ቀስ ብለው ያጣጥሙ።",
+        "መዳሰስ (Touch)፦ ንጹህ ጋቢ ወይም ለስላሳ ብርድ ልብስ ይልበሱ፣ ወይም እጅዎን በሞቀ ውኃ ይታጠቡ።"
+      ],
+      "example": "ከረጅምና አድካሚ የሥራ ወይም የፈተና ቀን በኋላ ጋቢዎን ለብሰው፣ አንድ ኩባያ የቅመም ሻይ አፍልተው፣ በመስኮት አጠገብ ተቀምጠው ለአምስት ደቂቃ ሙቀቱን በእጅዎ ይሰማሉ።",
+      "exercise": {
+        "type": "checklist",
+        "items": [
+          "እይታ፦ ሰላም የሚሰጥ ነገር ተመለከትኩ",
+          "መስማት፦ ረጋ ያለ ድምፅ አዳመጥኩ",
+          "ማሽተት / መቅመስ፦ ሙቅ መጠጥ ወይም ደስ የሚል ጠረን በቀስታ ተቀበልኩ",
+          "መዳሰስ፦ ለሰውነቴ ሙቀት ወይም ምቾት ሰጠሁ"
+        ]
+      },
+      "reflection": "ከአምስቱ የስሜት ህዋሳትዎ በፍጥነት ሰላም የሚሰጥዎት የቱ ነው?",
+      "clinicalRecord": {
+        "skillName": "Self-Soothing Through the Five Senses",
+        "clinicalSource": "Linehan DBT Skills Training Manual, 2nd Ed. (2015)",
+        "originalAuthor": "Marsha M. Linehan, PhD",
+        "evidenceCategory": "Established DBT distress tolerance skill",
+        "intendedPopulation": "Clinical and general populations",
+        "contraindications": "Avoid sensory cues tied to trauma or substance cravings.",
+        "reviewDate": "2026-12-28",
+        "reviewerName": "Dr. Yohanis Ewunetu (Draft Clinical Review)",
+        "contentVersion": "1.0.0"
+      }
+    },
+    {
+      "id": "m2_radical_acceptance",
+      "module": "distress_tolerance",
+      "image": "./radical-acceptance.svg",
+      "durationMin": 5,
+      "title": "እውነታን መቀበል፣ አእምሮን መመለስ እና ክፍት እጆች",
+      "summary": "ሊቀየር የማይችልን ሕመም እንዳለ በመረዳት ተጨማሪ ሥቃይ እንዳይጨምሩ ይረዳዎታል።",
+      "definition": "እውነታን መቀበል ማለት የሆነውን ነገር እንዳለ ማየትና መገንዘብ ነው። ይህ ማለት የሆነውን መደገፍ ወይም መውደድ ማለት አይደለም። አእምሮን መመለስ (Turning the Mind) ማለት ቅሬታ ሲመለስ እንደገና ወደ መቀበል መመለስ ነው። ግማሽ ፈገግታና ክፍት እጆች (መዳፍን ወደ ላይ ዘርግቶ ማላላት) የተወጠረውን ሰውነት ያለዝባሉ።",
+      "whyUseful": "ሊቀየር የማይችልን እውነታ ('እንዲህ መሆን አልነበረበትም!') እያሉ መታገል ጉልበትን ያሟጥጣል። እውነታን በግልጽ ማየት ሀዘንን ለማለፍና ጥበበኛ ቀጣይ እርምጃ ለማቀድ ነፃነት ይሰጣል።",
+      "whenToUse": "ብስጭት፣ መገፋት፣ የፈተና ውድቀት፣ ሀዘን፣ የቤተሰብ ግጭት ወይም ወዲያው ሊቀየር የማይችል እርግጠኛ ያልሆነ ሁኔታ ሲያጋጥም።",
+      "cautions": "ወሳኝ ድንበር፦ እውነታን መቀበል በፍጹም የሆነውን መደገፍ፣ መውደድ፣ በደልን መታገሥ፣ ድንበርዎን መተው ወይም ደህንነቱ ካልተጠበቀ ሁኔታ አለመውጣት ማለት አይደለም። 'ይህ ሆኗል' ብለው እየተገነዘቡ ራስዎን መጠበቅና ለውጥ መፈለግ ይችላሉ።",
+      "steps": [
+        "እውነታውን የሚቃወሙበትን ሐሳብ ያስተውሉ ('እንዲህ ሊሆን አይገባም ነበር!')።",
+        "ለራስዎ ይንገሩ፦ 'ይህ ቅጽበት እውነተኛ ምክንያቶች አሉት፤ መሆኑን መቃወሜ የሆነውን አይመልሰውም።'",
+        "ክፍት እጆችና ግማሽ ፈገግታ፦ የተጨበጠ እጅዎን ዘርግተው መዳፍዎን ወደ ላይ በጭንዎ ላይ ያሳርፉ፣ ፊትዎን በትንሹ ያላሉ።",
+        "በለሆሳስ 'ይህን አልወደውም፤ ግን አሁን የሆነው ይህ ነው። ከዚህ ተነስቼ ምን ደህንነቱ የተጠበቀ ጥበበኛ እርምጃ ልውሰድ?' ይበሉ።",
+        "አእምሮን ደጋግሞ ወደ መቀበል መመለስ ሊያስፈልግ ይችላል — ይህ የክህሎቱ ተፈጥሯዊ ክፍል ነው።"
+      ],
+      "example": "በጣም የተዘጋጁበትን ሥራ ወይም የፈተና ውጤት አላገኙም። 'ወደፊቴ ጠፋ' ብለው ከመቆም ይልቅ መዳፍዎን ይከፍታሉ፣ ሀዘንዎን ይቀበላሉ፣ ሲረጋጉም ቀጣዩን እርምጃ ያቅዳሉ።",
+      "exercise": {
+        "type": "text_prompt",
+        "prompt": "ዛሬ ሊቀይሩት የማይችሉትን አንድ አሳዛኝ እውነታ ይጻፉ፤ ከዚያ ቀጥሎ መምረጥ የሚችሉትን አንድ ደህንነቱ የተጠበቀ ገንቢ እርምጃ ይጻፉ፦"
+      },
+      "reflection": "መዳፍዎን ወደ ክፍት እጆች ሲዘረጉ በደረትዎ ወይም በትከሻዎ ውጥረት ላይ ምን ለውጥ ተሰማዎት?",
+      "clinicalRecord": {
+        "skillName": "Radical Acceptance, Turning the Mind, Half-Smiling & Willing Hands",
+        "clinicalSource": "Linehan DBT Skills Training Manual, 2nd Ed. (2015)",
+        "originalAuthor": "Marsha M. Linehan, PhD",
+        "evidenceCategory": "Established DBT reality acceptance skill",
+        "intendedPopulation": "Clinical and general populations",
+        "contraindications": "Always distinguish acceptance from approval, passivity, or tolerating abuse.",
+        "reviewDate": "2026-12-28",
+        "reviewerName": "Dr. Yohanis Ewunetu (Draft Clinical Review)",
+        "contentVersion": "1.0.0"
+      }
+    },
+    {
+      "id": "m3_understand_emotions",
+      "module": "emotion_regulation",
+      "image": "./emotion-chain.svg",
+      "durationMin": 4,
+      "title": "ስሜቶችን መረዳት እና በትክክል መሰየም",
+      "summary": "ስሜቶች ለምን እንደሚጠቅሙንና በትክክል መሰየም እንዴት መጨናነቅን እንደሚቀንስ ይወቁ።",
+      "definition": "ስሜቶች ጠላቶች ወይም የድክመት ምልክቶች አይደሉም — ሶስት ጠቃሚ ተግባራት አሏቸው፦ ለእርምጃ ማነሳሳት፣ ለሌሎች መልዕክት ማስተላለፍ እና ለራሳችን ምልክት መስጠት። ነገር ግን ስሜቶች ምልክቶች እንጂ ሁልጊዜ ፍጹም እውነታዎች አይደሉም።",
+      "whyUseful": "'ዝም ብሎ ከፍቶኛል' ስንል ሁሉም ነገር ይደባለቃል። ስሜቱን በግልጽ መሰየም (መጎዳት፣ ጭንቀት፣ ብስጭት፣ ሀፍረት፣ ንዴት) የአእምሮውን ድንጋጤ ያረጋጋል።",
+      "whenToUse": "ስሜቶችዎ ሲደባለቁብዎት፣ ግራ ሲገቡ ወይም ለመግለጽ ሲከብዱ።",
+      "cautions": "ስሜት ስለተሰማዎት ራስዎን ሳይፈርዱ በማወቅ ጉጉት ይመልከቱት።",
+      "steps": [
+        "ቀስቃሹን ሁኔታ ያስተውሉ (ስሜቱ ከመነሳቱ በፊት ምን ሆነ?)።",
+        "ትርጉምዎን ያስተውሉ (አእምሮዎ ስለ ሁኔታው ምን ታሪክ ነገረዎት?)።",
+        "የሰውነት ምልክቶችዎን ይቃኙ (የደረት መጨናነቅ፣ የፊት መሞቅ፣ ከባድ ድካም)።",
+        "ለስሜቱ ግልጽ ስም ይስጡት (ለምሳሌ 'ሀዘን እና መገፋት') እና ግፊቱን ያስተውሉ።"
+      ],
+      "example": "'አእምሮዬን እየሳትኩ ነው' ከማለት ይልቅ ሰንሰለቱን ይለያሉ፦ 'ጓደኛዬ የቡና ቀጠሯችንን ሰረዘ → ሐሳብ፡ ዋጋ አይሰጠኝም → ሰውነት፡ የደረት ክብደት → ስሜት፡ ሀዘንና ጭንቀት → ግፊት፡ ስልኩን ብሎክ ማድረግ።'",
+      "exercise": {
+        "type": "emotion_chain",
+        "prompt": "አንድ የቅርብ ጊዜ የስሜት ተሞክሮዎን ከታች ደረጃ በደረጃ ይመዝግቡ (በቀጥታ ወደ ስሜት ማስታወሻዎም ማስገባት ይችላሉ)፦"
+      },
+      "reflection": "ሲመጣ በትክክል ለመሰየም በጣም የሚከብድዎት ስሜት የቱ ነው?",
+      "clinicalRecord": {
+        "skillName": "Understanding, Functions & Naming of Emotions",
+        "clinicalSource": "Linehan DBT Skills Training Manual, 2nd Ed. (2015)",
+        "originalAuthor": "Marsha M. Linehan, PhD",
+        "evidenceCategory": "Established DBT emotion regulation foundation",
+        "intendedPopulation": "Clinical and general populations",
+        "contraindications": "None specific; avoid self-blame.",
+        "reviewDate": "2026-12-28",
+        "reviewerName": "Dr. Yohanis Ewunetu (Draft Clinical Review)",
+        "contentVersion": "1.0.0"
+      }
+    },
+    {
+      "id": "m3_check_facts_opposite",
+      "module": "emotion_regulation",
+      "image": "./wise-mind.svg",
+      "durationMin": 5,
+      "title": "እውነታን ማረጋገጥ እና ተቃራኒ እርምጃ (Check the Facts & Opposite Action)",
+      "summary": "ግምቶችን ከእውነታ ጋር ያመሳክሩና ለማይጠቅሙ የስሜት ግፊቶች በረጋ ሁኔታ ተቃራኒ እርምጃ ይውሰዱ።",
+      "definition": "እውነታን ማረጋገጥ (Check the Facts) ስሜትዎ ወይም ጥንካሬው ከግምት ሳይሆን ከሚታየው እውነታ ጋር የሚስማማ መሆኑን መፈተሽ ነው። ስሜቱ ከእውነታ ጋር ካልተስማማ — ወይም በግፊቱ መሄድ የሚጎዳዎት ከሆነ — ተቃራኒ እርምጃ (Opposite Action) ከግፊቱ በተቃራኒው ሙሉ በሙሉ መንቀሳቀስ ነው (ለምሳሌ በሀዘን መተኛት ሲገፋፋ በቀስታ መንቀሳቀስ)።",
+      "whyUseful": "ሐሳብን ከእውነታ ጋር ማስማማትና የሰውነት አቋምን መቀየር ለስሜታዊ አእምሮ አዲስ የመረጋጋት መልዕክት ይልካል።",
+      "whenToUse": "ጭንቀት ደህንነቱ የተጠበቀ ግብን እንዲሸሹ ሲገፋፋ፣ ሀዘን ሙሉ መገለልን ሲጠይቅ ወይም ንዴት የሚወዱትን ሰው እንዲያጠቁ ሲገፋፋ።",
+      "cautions": "እውነተኛ አደጋ ወይም በደል ባለበት ሁኔታ ተቃራኒ እርምጃን አይጠቀሙ — እውነተኛ ስጋት ካለ ችግር መፍታትና የደህንነት እቅድ ቅድሚያ አላቸው።",
+      "steps": [
+        "መቀየር የሚፈልጉትን ስሜት ይሰይሙና የሚታዩ እውነታዎችን (ማን፣ ምን፣ መቼ፣ የት) ያረጋግጡ።",
+        "ሌሎች እውነተኛ ማብራሪያዎች ምን ሊሆኑ ይችላሉ? የከፋው ነገር የመከሰት ዕድሉስ ምን ያህል ነው?",
+        "ጥበበኛ አእምሮን ይጠይቁ፦ አሁን በዚህ ግፊት እርምጃ መውሰድ ይጠቅመኛል?",
+        "ካልጠቀመ አንድ ሙሉ ተቃራኒ እርምጃ (አቋም፣ የፊት ገጽታ እና ተግባር) ይምረጡና በቀስታ ይድገሙት።"
+      ],
+      "example": "ከብቸኛ ሳምንት በኋላ ሀዘንና ድካም ቀኑን ሙሉ ጨለማ ውስጥ እንዲተኙ ይገፋፋዎታል። ተቃራኒ እርምጃ፦ መጋረጃ መክፈት፣ ገላ መታጠብ፣ ለ15 ደቂቃ ፀሐይ ውስጥ መራመድ እና ለአንድ ደጋፊ ጓደኛ መደወል።",
+      "exercise": {
+        "type": "text_prompt",
+        "prompt": "አንድ የቅርብ ጊዜ ስሜት (ፍርሃት፣ ሀዘን ወይም ንዴት) ይምረጡ። ግፊቱ ምን ነበር? አንድ ጤናማ ተቃራኒ እርምጃስ ምን ሊሆን ይችላል?"
+      },
+      "reflection": "እውነተኛ አደጋን (ደህንነት የሚፈልግ) ከግምት (እውነታ ማረጋገጥ የሚፈልግ) እንዴት መለየት ይችላሉ?",
+      "clinicalRecord": {
+        "skillName": "Check the Facts & Opposite Action",
+        "clinicalSource": "Linehan DBT Skills Training Manual, 2nd Ed. (2015)",
+        "originalAuthor": "Marsha M. Linehan, PhD",
+        "evidenceCategory": "Evidence-based CBT/DBT emotion regulation strategies",
+        "intendedPopulation": "Clinical and general populations",
+        "contraindications": "Do not apply Opposite Action to justified fear in genuinely dangerous or abusive settings.",
+        "reviewDate": "2026-12-28",
+        "reviewerName": "Dr. Yohanis Ewunetu (Draft Clinical Review)",
+        "contentVersion": "1.0.0"
+      }
+    },
+    {
+      "id": "m4_dear_man",
+      "module": "interpersonal_effectiveness",
+      "image": "./communication.svg",
+      "durationMin": 5,
+      "title": "DEAR MAN፡ ፍላጎትን በግልጽ መጠየቅ እና እምቢ ማለት",
+      "summary": "ያለ ንዴት እና ያለ ዝምታ መሸሽ ፍላጎትዎን ወይም ድንበርዎን በግልጽ ያስቀምጡ።",
+      "definition": "DEAR MAN ሐሳብዎና ፍላጎትዎ በቁም ነገር እንዲታይ የሚረዳ መመሪያ ነው፦ እውነታውን መግለጽ (Describe)፣ ስሜትን መናገር (Express)፣ በግልጽ መጠየቅ/እምቢ ማለት (Assert)፣ ጥቅሙን ማሳየት (Reinforce)፣ በነጥቡ ላይ መቆየት (Mindful)፣ በራስ መተማመን መታየት (Appear confident) እና መደራደር (Negotiate)።",
+      "whyUseful": "የውስጥ ቅሬታን፣ 'ራሳቸው ማወቅ አለባቸው' የሚል ግምትን ወይም የንዴት ፍንዳታን በግልጽና አክባሪ ንግግር ይተካል።",
+      "whenToUse": "ከቤተሰብ፣ ከፍቅረኛ፣ ከጓደኛ፣ ከአለቃ ወይም ከሐኪም ጠቃሚ ነገር ሲጠይቁ ወይም አግባብ ላልሆነ ጥያቄ እምቢ ሲሉ።",
+      "cautions": "የግንኙነት ክህሎቶች ለሐቀኛና አክባሪ ውይይት እንጂ ሌሎችን ለመጠቀም ወይም የሌላውን ሕጋዊ ድንበር ለመጣስ አይደሉም።",
+      "steps": [
+        "D — ያለ ወቀሳ እውነታውን በግልጽ ይናገሩ።",
+        "E — 'ሁልጊዜ አንተ...' ከማለት ይልቅ 'እኔ እንዲህ ይሰማኛል...' ብለው ስሜትዎን ይግለጹ።",
+        "A — የሚፈልጉትን በግልጽ ይጠይቁ (ወይም በግልጽ እምቢ ይበሉ)።",
+        "R — ይህ ለሁለታችሁም ወይም ለግንኙነታችሁ የሚያመጣውን ጥቅም ያሳዩ።",
+        "M — ከርዕሱ ሳይወጡ በረጋ ሁኔታ ዋናውን ነጥብ ይድገሙ።",
+        "A — በተረጋጋ ድምፅና አቋም በራስ መተማመን ይናገሩ።",
+        "N — ተገቢ ሲሆን ሚዛናዊ አማራጭ መፍትሔ ይጠቁሙ።"
+      ],
+      "example": "ደጋግሞ ገንዘብ የሚበደርና የማይመልስ ዘመድ፦ 'ባለፈው ወር 2,000 ብር ተበድረህ እስካሁን አልተመለሰም (D)። የራሴ የቤት ኪራይ አስጨንቆኛል (E)። በዚህ ወር ገንዘብ ማበደር አልችልም (A)። በጀቴን መጠበቄ በሌላ መንገድ ደህና ሆኜ እንድንደጋገፍ ይረዳኛል (R)።'",
+      "exercise": {
+        "type": "text_prompt",
+        "prompt": "ለአንድ እውነተኛ ውይይት አጭር ባለ 4 መስመር የDEAR ረቂቅ (Describe, Express, Assert, Reinforce) ይጻፉ፦"
+      },
+      "reflection": "ከDEAR MAN ውስጥ ለእርስዎ በጣም የሚከብደው የቱ ነው — ያለ ወቀሳ መግለጽ ወይስ በግልጽ መጠየቅ/እምቢ ማለት?",
+      "clinicalRecord": {
+        "skillName": "Objectives Effectiveness: DEAR MAN",
+        "clinicalSource": "Linehan DBT Skills Training Manual, 2nd Ed. (2015)",
+        "originalAuthor": "Marsha M. Linehan, PhD",
+        "evidenceCategory": "Established DBT interpersonal effectiveness skill",
+        "intendedPopulation": "Clinical and general populations",
+        "contraindications": "Prioritize physical safety first in abusive or violent relationships rather than standard assertiveness scripts.",
+        "reviewDate": "2026-12-28",
+        "reviewerName": "Dr. Yohanis Ewunetu (Draft Clinical Review)",
+        "contentVersion": "1.0.0"
+      }
+    },
+    {
+      "id": "m4_give_fast",
+      "module": "interpersonal_effectiveness",
+      "image": "./communication.svg",
+      "durationMin": 4,
+      "title": "GIVE እና FAST፡ ግንኙነትን እና የራስ ክብርን መጠበቅ",
+      "summary": "ለምትወዷቸው ሰዎች ያለዎትን አክብሮት ከራስዎ ክብርና ሐቀኝነት ጋር ያመዛዝኑ።",
+      "definition": "GIVE ግንኙነትን ይጠብቃል (ለስላሳ/አክባሪ መሆን — Gentle፣ በፍላጎት ማዳመጥ — Interested፣ የሌላውን እይታ መረዳት — Validate፣ ቀለል ያለ አቀራረብ — Easy manner)። FAST የራስዎን ክብር ይጠብቃል (ፍትሐዊ መሆን — Fair፣ ከመጠን በላይ ይቅርታ አለመጠየቅ — No apologies፣ በእሴት መጽናት — Stick to values፣ ሐቀኛ መሆን — Truthful)።",
+      "whyUseful": "ክርክር አሸንፎ የሚወዱትን ሰው መጉዳት ከባድ ዋጋ ያስከፍላል፤ እሴትዎን ትተው ዝም ማለት ደግሞ ቅሬታ ያከማቻል። GIVE እና FAST ሁለቱንም ይጠብቃሉ።",
+      "whenToUse": "በቤተሰብ አለመግባባት፣ በፍቅር ግንኙነት፣ በሥራ ቦታ ውይይት ወይም ከጓደኞች ጋር ድንበር ሲያስቀምጡ።",
+      "cautions": "ሌላውን መረዳት (Validation) ንቀትን መቀበል ማለት አይደለም። GIVEን (ለግንኙነት እንክብካቤ) እና FASTን (ለራስ ክብር) አመዛዝነው ይጠቀሙ።",
+      "steps": [
+        "GIVE — አክባሪነት (Gentle)፦ ያለ ስድብ፣ ማስፈራሪያ ወይም ፌዝ በአክብሮት ይናገሩ።",
+        "GIVE — ማዳመጥና መረዳት (Interested & Validate)፦ ሳያቋርጡ ያዳምጡና በእይታቸው ውስጥ ትርጉም ያለውን ይቀበሉ።",
+        "GIVE — ቀለል ያለ ድምፀት (Easy manner)፦ ከባድ ጫና ሳይፈጥሩ በረጋ ድምፅ ይነጋገሩ።",
+        "FAST — ፍትሐዊነትና ሐቀኝነት (Fair & Truthful)፦ ሳያጋንኑና ሳይዋሹ እውነቱን ይናገሩ።",
+        "FAST — ያለ ተገቢ ምክንያት ይቅርታ አለመብዛትና በእሴት መጽናት።"
+      ],
+      "example": "ፍቅረኛዎ ቀኑን ሙሉ መልስ አልሰጠም። 'ምንም ግድ የለህም!' ከማለት ይልቅ GIVE + FAST ይጠቀማሉ፦ 'ሥራህ በጣም እንደሚበዛብህ እረዳለሁ (V)፤ እኔም ድምፅህ ሲጠፋ ጭንቀት ተሰማኝ (T)። ስንጠመድ አጭር መልዕክት መላላክ እንችላለን?'",
+      "exercise": {
+        "type": "checklist",
+        "items": [
+          "አንድን ሰው ሳላቋርጥ በሙሉ ትኩረት አዳመጥኩ (Interested)",
+          "የሌላ ሰውን እውነተኛ ስሜት ወይም ጥረት አከበርኩ (Validate)",
+          "ከመጠን በላይ ይቅርታ ሳላበዛ ፍላጎቴን በሐቀኝነት ገለጽኩ (FAST)"
+        ]
+      },
+      "reflection": "በግንኙነት ውስጥ የራስዎን ክብር መተው (FAST የሚያስፈልግ) ወይስ ግንኙነቱ ላይ ጫና ማብዛት (GIVE የሚያስፈልግ) የትኛው የበለጠ ያጋጥምዎታል?",
+      "clinicalRecord": {
+        "skillName": "Relationship (GIVE) & Self-Respect (FAST) Effectiveness",
+        "clinicalSource": "Linehan DBT Skills Training Manual, 2nd Ed. (2015)",
+        "originalAuthor": "Marsha M. Linehan, PhD",
+        "evidenceCategory": "Established DBT interpersonal effectiveness skills",
+        "intendedPopulation": "Clinical and general populations",
+        "contraindications": "Do not apply standard relationship-keeping scripts in unsafe/abusive dynamics; prioritize safety.",
+        "reviewDate": "2026-12-28",
+        "reviewerName": "Dr. Yohanis Ewunetu (Draft Clinical Review)",
+        "contentVersion": "1.0.0"
+      }
+    },
+    {
+      "id": "m1_thoughts_emotions",
+      "module": "mindfulness",
+      "image": "./emotional-waves.svg",
+      "durationMin": 4,
+      "title": "የአሁኑን ሐሳቦችና ስሜቶች በንቁ ትኩረት መታዘብ",
+      "summary": "አሳዛኝ ሐሳቦች እንደ ደመና እንዲያልፉ፣ ስሜቶችም ሳይታገሏቸው እንደ ማዕበል እንዲረግቡ ይለማመዱ።",
+      "definition": "የአሁኑን ሐሳቦች በንቁ ትኩረት መታዘብ ማለት ሐሳቦችን እንደ ፍጹም እውነታ ወይም ትዕዛዝ ሳይሆን እንደ አእምሮ ክስተቶች ('… የሚል ሐሳብ መጥቶብኛል') መመልከት ነው። የአሁኑን ስሜቶች በንቁ ትኩረት መታዘብ ደግሞ ስሜትን ሳይደብቁና በችኮላ እርምጃ ሳይወስዱ እንደ ማዕበል ከፍ ብሎ እንዲወርድ መፍቀድ ነው።",
+      "whyUseful": "አሳዛኝ ሐሳቦችን ወይም ስሜቶችን በኃይል ለማባረር መሞከር ብዙ ጊዜ የበለጠ እንዲጮኹ ያደርጋል። በረጋ ማወቅ ጉጉት መታዘብ ጥንካሬያቸው እንዲቀንስ ይረዳል።",
+      "whenToUse": "ተደጋጋሚ የጭንቀት ሐሳብ፣ የሀፍረት ዙሪያ ሐሳብ፣ ሀዘን ወይም አስቸኳይ እርምጃ የማይጠይቅ ኃይለኛ ስሜት ሲመጣ።",
+      "cautions": "ጭንቀቱ የማይቻል ከሆነ ወይም ራስን የመጉዳት ግፊት ካመጣ ወዲያውኑ ወደ STOP፣ TIP ወይም 'አሁን እርዳታ እፈልጋለሁ' ይሂዱ።",
+      "steps": [
+        "ሐሳቡ ወይም ስሜቱ ሲመጣ ይሰይሙት፦ 'የሀዘን ማዕበል መጥቷል' ወይም 'አእምሮዬ የጭንቀት ታሪክ እያመጣ ነው።'",
+        "ሐሳቦቹ በሰማይ ላይ እንደሚያልፉ ደመናዎች ወይም በወንዝ ላይ እንደሚንሳፈፉ ቅጠሎች ሲያልፉ ይመልከቱ — አይከራከሯቸው።",
+        "ስሜቱ በሰውነትዎ የት እንደሚሰማዎት (ሙቀት፣ ክብደት፣ መጨናነቅ) አስተውለው ሳይገፉት ዙሪያውን በቀስታ ይተንፍሱ።",
+        "ለራስዎ ያስታውሱ፦ 'እኔ ስሜቴ አይደለሁም፤ በእያንዳንዱ ሐሳብ ወይም ግፊት እርምጃ መውሰድ የለብኝም።'"
+      ],
+      "example": "ከመተኛትዎ በፊት ስለ አንድ ያለፈ ስህተት ሐሳቦች ደጋግመው ይመጣሉ። እስከ ሌሊቱ 8 ሰዓት ከመከራከር ይልቅ 'የጸጸት ሐሳቡ እንደገና መጣ' ብለው በለሆሳስ ይሰይሙታል፣ መንጋጋዎን ያላላሉ፣ ትኩረትዎንም ወደ ረጋ ያለው ትንፋሽዎ ይመልሳሉ።",
+      "exercise": {
+        "type": "launch_practice",
+        "practiceId": "emotion_wave_surf",
+        "prompt": "በ'ከእኔ ጋር ይለማመዱ' ክፍል ውስጥ ያለውን የ5 ደቂቃ የስሜት ማዕበል መሻገሪያ ልምምድ ይሞክሩ።"
+      },
+      "reflection": "አሳዛኝ ሐሳብን መታገል አቁመው 'ሐሳብ ነው' ብለው ብቻ ሲሰይሙት ምን ለውጥ ይታያል?",
+      "clinicalRecord": {
+        "skillName": "Mindfulness of Current Thoughts & Current Emotions",
+        "clinicalSource": "Linehan DBT Skills Training Manual, 2nd Ed. (2015)",
+        "originalAuthor": "Marsha M. Linehan, PhD",
+        "evidenceCategory": "Established DBT mindfulness & acceptance skill",
+        "intendedPopulation": "Clinical and general populations",
+        "contraindications": "Switch to physiological stabilization or crisis support if arousal exceeds skills breakdown point.",
+        "reviewDate": "2026-12-28",
+        "reviewerName": "Dr. Yohanis Ewunetu (Draft Clinical Review)",
+        "contentVersion": "1.1.0"
+      }
+    },
+    {
+      "id": "m1_middle_path_mindfulness",
+      "module": "mindfulness",
+      "image": "./middle-path.svg",
+      "durationMin": 4,
+      "title": "መካከለኛውን መንገድ መጓዝ፡ የሥራ አእምሮ እና የመገኘት አእምሮ",
+      "summary": "ግብ ለማሳካት መትጋትን በአሁኑ ቅጽበት ውስጥ ከማረፍ ጋር ያመዛዝኑ።",
+      "definition": "የሥራ አእምሮ (Doing Mind) ችግር መፍታትና ግብ ማሳካት ላይ ያተኩራል። የመገኘት አእምሮ (Being Mind) ምንም ሳያስተካክሉ የአሁኑን ቅጽበት በጸጥታ መኖር ነው። መካከለኛውን መንገድ መጓዝ (Walking the Middle Path) ሁለቱንም ያዋህዳል፦ ለዋጋማ ግቦች በጽናት እየሠሩ የዛሬን ሕይወትም በንቃት መኖር።",
+      "whyUseful": "የማያቋርጥ የሥራ ጫና ወደ መዛል ይመራል፤ ሙሉ በሙሉ መቆም ደግሞ ኃላፊነቶች እንዲጠራቀሙ ያደርጋል። ጥበበኛ አእምሮ ጥረትን ከእረፍት ጋር ያመዛዝናል።",
+      "whenToUse": "ከማያቋርጥ ጫና የተነሳ ድካም ሲሰማዎት ወይም 'ሁሉንም አለበለዚያ ምንም' በሚል ፍጹምነት ሲወጠሩ።",
+      "cautions": "ሚዛን ከቀን ወደ ቀን ይለያያል — ሲደክምዎት ማረፍ ስንፍና ሳይሆን ጥበበኛ ውጤታማነት ነው።",
+      "steps": [
+        "አሁን የትኛው ጫፍ እየጎተተዎት እንደሆነ ያስተውሉ፦ የማያቋርጥ ጫና ('ዛሬ ሁሉንም መጨረስ አለብኝ') ወይስ ሙሉ ተስፋ መቁረጥ ('ምንም ዋጋ የለውም')?",
+        "'ወይ ይህ ወይ ያ' የሚለውን በ'ሁለቱም' ይተኩ፦ 'ለግቤ ጠንክሬ መሥራት እችላለሁ፤ እናም የ15 ደቂቃ ሰላማዊ እረፍት መውሰድ እችላለሁ።'",
+        "አንድ ግልጽ ተግባር ይሥሩ፤ ቀጥሎም ያለ ስልክ ሻይ የመጠጣት ያህል አጭር የመገኘት እረፍት ይውሰዱ።"
+      ],
+      "example": "አንድ ሥራ የበዛበት ተማሪ ከፈተና በፊት እረፍት ሲወስድ ጥፋተኝነት ይሰማዋል። መካከለኛው መንገድ፦ 'በደንብ መዘጋጀት እፈልጋለሁ፤ እናም ለ20 ደቂቃ ካረፍኩና ምግብ ከበላሁ አእምሮዬ የበለጠ ይይዛል።'",
+      "exercise": {
+        "type": "text_prompt",
+        "prompt": "በዚህ ሳምንት የሚያስፈልግዎትን አንድ 'ሁለቱም (Both–And)' የሚዛን ዓረፍተ ነገር ይጻፉ፦"
+      },
+      "reflection": "በአብዛኛው ወደ የትኛው ጫፍ ያዘነብላሉ — ወደ ማያቋርጥ ጫና ወይስ ወደ መዝጋት?",
+      "clinicalRecord": {
+        "skillName": "Skillful Means (Doing/Being Mind) & Walking the Middle Path",
+        "clinicalSource": "Linehan DBT Skills Training Manual, 2nd Ed. (2015)",
+        "originalAuthor": "Marsha M. Linehan, PhD",
+        "evidenceCategory": "Established DBT mindfulness & dialectical integration skill",
+        "intendedPopulation": "Clinical and general populations",
+        "contraindications": "None specific.",
+        "reviewDate": "2026-12-28",
+        "reviewerName": "Dr. Yohanis Ewunetu (Draft Clinical Review)",
+        "contentVersion": "1.1.0"
+      }
+    },
+    {
+      "id": "m2_improve",
+      "module": "distress_tolerance",
+      "image": "./self-soothe.svg",
+      "durationMin": 4,
+      "title": "IMPROVE፡ ይህን ቅጽበት ማሻሻል",
+      "summary": "ከባድ ሰዓትን የበለጠ መቋቋም የሚቻል ለማድረግ የሚረዱ ሰባት ተግባራዊ መንገዶች።",
+      "definition": "IMPROVE አስቸጋሪ ቅጽበትን ለማለዘብ ሰባት መሣሪያዎችን ይሰጣል፦ ምናባዊ ሰላም (Imagery)፣ ትርጉም መፈለግ (Meaning)፣ ጸሎት ወይም መንፈሳዊ መረጋጋት (Prayer)፣ ጡንቻን ማላላት (Relaxation)፣ በአሁኑ አንድ ነገር ላይ ብቻ ማተኮር (One thing)፣ አጭር ጤናማ እረፍት (Vacation) እና ራስን ማበረታታት (Encouragement)።",
+      "whyUseful": "አሳዛኝ ሁኔታ ወዲያው ባይቀየርም የሚቀጥለውን አንድ ሰዓት የሚያልፉበትን መንገድ ማለዘብ ተስፋ መቁረጥንና ችኩል ጉዳትን ይከላከላል።",
+      "whenToUse": "አስጨናቂ ዜና፣ የሕክምና ውጤት፣ ሀዘን፣ የኢኮኖሚ ጫና ወይም አድካሚ ቀን ሲያጋጥም።",
+      "cautions": "አጭር 'እረፍት (Vacation)' ማለት ለ15 ደቂቃ ከስልክ ወይም ከጫና ራቅ ማለት እንጂ ደህንነትን መተው ወይም ጎጂ ነገር መጠቀም አይደለም።",
+      "steps": [
+        "I — ምናባዊ ሰላም (Imagery)፦ ንጹህ የጠዋት አየር ወይም ሰላም የሚሰማዎትን ቦታ በአእምሮዎ ይሳሉ።",
+        "M — ትርጉም (Meaning)፦ 'በዚህ ከባድ ጊዜ ውስጥ እንኳ ምን እሴት ወይም ትምህርት ልይዝ እችላለሁ?'",
+        "P — ጸሎት / መንፈሳዊ መረጋጋት (Prayer)፦ እምነት ወይም ጸጥ ያለ ማሰላሰል የሚያጽናናዎት ከሆነ ዛሬን ለማለፍ ጥንካሬ ይጠይቁ።",
+        "R — መላላት (Relaxation)፦ መንጋጋዎንና ትከሻዎን ያላሉ ወይም የ5 ደቂቃ የጡንቻ ማላላት ልምምድ ይጠቀሙ።",
+        "O — አንድ ነገር በአሁኑ ጊዜ (One thing)፦ በዚህ ቀጣይ አንድ እርምጃ ላይ ብቻ ያተኩሩ፤ የነገን ለነገ ይተዉት።",
+        "V — አጭር እረፍት (Vacation)፦ ያለ ጸጸት ለ15 ደቂቃ ከጫና ራቅ ብለው ያረፉ።",
+        "E — ማበረታቻ (Encouragement)፦ ለራስዎ 'ከዚህ በፊትም ከባድ ቀናትን አልፌያለሁ፤ ይህን ሰዓትም ማለፍ እችላለሁ' ይበሉ።"
+      ],
+      "example": "አስጨናቂ የቤተሰብ ዜና እየጠበቁ ሳሉ ስልክዎን ለ15 ደቂቃ ጎን ያስቀምጣሉ (Vacation)፣ የተወጠረ ትከሻዎን ያላላሉ (Relaxation) እና 'ይህን ሰዓት ብቻ፣ አንድ ትንፋሽ በአንድ ጊዜ' ብለው ራስዎን ያበረታታሉ።",
+      "exercise": {
+        "type": "checklist",
+        "items": [
+          "ምናባዊ ሰላም፦ ለ30 ሰከንድ ሰላማዊ ቦታን በሐሳቤ ሳልኩ",
+          "ትርጉም ወይም ጸሎት፦ ከግል እሴቴ፣ ዓላማዬ ወይም ጸሎት ጋር ተገናኘሁ",
+          "መላላት ወይም አንድ ነገር፦ ጡንቻዬን አላልቼ በአሁኑ ቅጽበት ብቻ አተኮርኩ",
+          "አጭር እረፍት ወይም ማበረታቻ፦ ለራሴ አጭር እረፍትና የርኅራኄ ማበረታቻ ሰጠሁ"
+        ]
+      },
+      "reflection": "ከIMPROVE ውስጥ ለሕይወትዎ በጣም ተስማሚና ትርጉም ያላቸው ሁለቱ የትኞቹ ናቸው?",
+      "clinicalRecord": {
+        "skillName": "IMPROVE the Moment Crisis Survival Skills",
+        "clinicalSource": "Linehan DBT Skills Training Manual, 2nd Ed. (2015)",
+        "originalAuthor": "Marsha M. Linehan, PhD",
+        "evidenceCategory": "Established DBT distress tolerance skill",
+        "intendedPopulation": "Clinical and general populations",
+        "contraindications": "Ensure 'Vacation' remains brief and safe; adapt 'Prayer' respectfully to each user's personal beliefs or secular values.",
+        "reviewDate": "2026-12-28",
+        "reviewerName": "Dr. Yohanis Ewunetu (Draft Clinical Review)",
+        "contentVersion": "1.1.0"
+      }
+    },
+    {
+      "id": "m2_willingness",
+      "module": "distress_tolerance",
+      "image": "./middle-path.svg",
+      "durationMin": 4,
+      "title": "ፈቃደኝነት ከግትርነት አንጻር (Willingness vs. Willfulness)",
+      "summary": "ከተወጠረ ተቃውሞ ('ይህን አልቀበልም!') ወደ ውጤታማና የተረጋጋ ፈቃደኝነት ይሸጋገሩ።",
+      "definition": "ግትርነት (Willfulness) እውነታን ለመታገሥ እምቢ ማለት፣ መቆጣጠር የማይቻለውን በኃይል ለመቀየር መሞከር ወይም ጠቃሚውን እርምጃ ለመውሰድ እጅን አጣጥፎ መቀመጥ ነው። ፈቃደኝነት (Willingness) ግን ጥበበኛ አእምሮን አዳምጦ በፊትዎ ባለው እውነታ ውስጥ በእርግጥ የሚጠቅመውን ማድረግ ነው።",
+      "whyUseful": "ግትርነት በቤተሰብ ግጭት፣ በመገፋት፣ በሀዘን ወይም በፈተና ውድቀት ጊዜ በምሬት ውስጥ ያስረናል። ፈቃደኝነት ግን ነፃነትንና ክብርን ይመልሳል።",
+      "whenToUse": "'ፍትሐዊ ስላልሆነ ምንም አልሞክርም' ሲሉ ወይም ሌላ ሰውን በግድ ለመቀየር ሲታገሉ።",
+      "cautions": "ፈቃደኝነት በፍጹም ለበደል፣ ለግፊት ወይም ደህንነትዎን ለሚነካ ነገር እጅ መስጠት አይደለም፤ ደህንነትዎን በውጤታማነት የሚጠብቀውን መምረጥ ነው።",
+      "steps": [
+        "በሰውነትዎ ውስጥ የግትርነት ምልክቶችን (የተጨበጠ እጅ፣ የተወጠረ መንጋጋ) እና ሐሳቦችን ('ለምን እኔ?') ያስተውሉ።",
+        "ራስዎን ሳይወቅሱ ይሰይሙት፦ 'አሁን ግትርነት መጥቷል።'",
+        "አቋምዎን ይቀይሩ፦ መዳፍዎን ይክፈቱ (Willing Hands) እና አንድ ረጋ ያለ ትንፋሽ ያውጡ።",
+        "ጥበበኛ አእምሮን ይጠይቁ፦ 'በፊቴ ባለው እውነታ ውስጥ ዛሬ ለማድረግ ፈቃደኛ የምሆንበት አንድ ውጤታማ እርምጃ ምንድን ነው?'"
+      ],
+      "example": "ከአሳዛኝ የግንኙነት መቋረጥ ወይም የቤተሰብ አለመግባባት በኋላ ግትርነት የፌዝ መልዕክት እንዲልኩ ይገፋፋዎታል። ፈቃደኝነት ግን 'በጣም ያማል፤ እናም ዛሬ እንቅልፌን ጠብቄ ሰላሜን ለመጠበቅ ፈቃደኛ ነኝ' ይላል።",
+      "exercise": {
+        "type": "text_prompt",
+        "prompt": "በቅርቡ ግትርነት ያስተዋሉበትን አንድ ሁኔታ ይጻፉ፤ በምትኩ መውሰድ የሚችሉትን አንድ ቀላል የፈቃደኝነት እርምጃ ይጨምሩ፦"
+      },
+      "reflection": "ጉልበትዎን ሳይጨርስ ግትርነትን ቀድመው እንዲለዩ የሚረዳዎት ምልክት ምንድን ነው?",
+      "clinicalRecord": {
+        "skillName": "Willingness vs. Willfulness (Reality Acceptance)",
+        "clinicalSource": "Linehan DBT Skills Training Manual, 2nd Ed. (2015)",
+        "originalAuthor": "Marsha M. Linehan, PhD",
+        "evidenceCategory": "Established DBT reality acceptance skill",
+        "intendedPopulation": "Clinical and general populations",
+        "contraindications": "Clarify that willingness never means submitting to abuse or unsafe demands.",
+        "reviewDate": "2026-12-28",
+        "reviewerName": "Dr. Yohanis Ewunetu (Draft Clinical Review)",
+        "contentVersion": "1.1.0"
+      }
+    },
+    {
+      "id": "m2_extreme_emotions",
+      "module": "distress_tolerance",
+      "image": "./stop-pause.svg",
+      "durationMin": 4,
+      "title": "ከፍተኛ ስሜቶችን መቆጣጠር እና የክህሎት መቋረጫ ነጥብ",
+      "summary": "ጭንቀት ለአስተሳሰብ ክህሎቶች በጣም ከፍ ሲል ለይተው ወዲያውኑ ወደ ሰውነት ማረጋጊያ ይሸጋገሩ።",
+      "definition": "እያንዳንዱ ሰው 'የክህሎት መቋረጫ ነጥብ (Skills Breakdown Point)' አለው — ብዙ ጊዜ ከ8–10/10 ጭንቀት አካባቢ — በዚህ ጊዜ የስሜት ንቃቱ አስተሳሰብን ስለሚሸፍን ውስብስብ ውይይት ወይም ጽሑፍ ለጊዜው ይከብዳል። ይህ ምልክት ወዲያውኑ ወደ ቀውስ መቋቋሚያ (STOP፣ TIP፣ መረጋጊያ) ወይም የሰው እርዳታ እንዲሄዱ ይነግርዎታል።",
+      "whyUseful": "ይህን ነጥብ ማወቅ 'ክህሎቱ ለእኔ አይሠራም' ብለው ተስፋ እንዳይቆርጡ ይከላከላል፤ መጀመሪያ ሰውነትን ማረጋጋት እንደሚቀድም ያስታውሳል።",
+      "whenToUse": "ልብዎ በኃይል ሲመታ፣ ቃላት ሲጠፉብዎት ወይም ግፊቶች በጣም ሲያይሉ።",
+      "cautions": "ከፍተኛ ስሜቱ ራስን የማጥፋት ወይም ራስን የመጉዳት ሐሳብ ካለው በቀጥታ 'አሁን እርዳታ እፈልጋለሁ' ይክፈቱና ከሰው ጋር ይገናኙ።",
+      "steps": [
+        "ወደ 8–10/10 ሲጠጉ የሚታዩብዎትን ቀደምት ምልክቶች ይወቁ (የልብ ፍጥነት፣ መንቀጥቀጥ፣ ጆሮ መጮህ፣ ፈጣን ግፊት)።",
+        "ውስብስብ ችግር መፍታትን አያስገድዱ — ወዲያውኑ ወደ STOP፣ 4–6 ትንፋሽ ወይም ደህንነቱ የተጠበቀ TIP ይሂዱ።",
+        "ጥንካሬው ከ6–7/10 በታች ሲወርድ ወደ እውነታ ማረጋገጥ ወይም የግንኙነት ክህሎት ይመለሱ።",
+        "ቀደምት ምልክቶችዎን በ'የግል የደህንነት እቅዴ' ደረጃ 1 ውስጥ ይመዝግቡ።"
+      ],
+      "example": "በተጋጋለ ክርክር ወቅት ጆሮዎ ሲጮህና ደረትዎ ሲወጠር (9/10) መቋረጫ ነጥብዎን ያውቃሉ፤ 'በአክብሮት ለመነጋገር የ15 ደቂቃ እረፍት እፈልጋለሁ' ብለው ውጭ ወጥተው 4–6 ይተነፍሳሉ፣ ወደ 5/10 ሲወርድ ይመለሳሉ።",
+      "exercise": {
+        "type": "text_prompt",
+        "prompt": "ወደ ከፍተኛ የስሜት መቋረጫ ነጥብዎ እየተጠጉ መሆኑን የሚያሳዩ 2–3 የሰውነት ወይም የሐሳብ ምልክቶችን ይጻፉ፦"
+      },
+      "reflection": "'መጀመሪያ ሰውነት ይረጋጋ፣ ቀጥሎ እናስብ' የሚለው ሐሳብ በከባድ ጊዜ እንዴት ሊረዳዎት ይችላል?",
+      "clinicalRecord": {
+        "skillName": "Managing Extreme Emotions / Skills Breakdown Point",
+        "clinicalSource": "Linehan DBT Skills Training Manual, 2nd Ed. (2015)",
+        "originalAuthor": "Marsha M. Linehan, PhD",
+        "evidenceCategory": "Established DBT clinical safety & arousal management concept",
+        "intendedPopulation": "Clinical (BPD, high dysregulation) and general populations",
+        "contraindications": "Always prioritize urgent human/emergency support when safety is at risk.",
+        "reviewDate": "2026-12-28",
+        "reviewerName": "Dr. Yohanis Ewunetu (Draft Clinical Review)",
+        "contentVersion": "1.1.0"
+      }
+    },
+    {
+      "id": "m3_emotion_myths",
+      "module": "emotion_regulation",
+      "image": "./emotion-chain.svg",
+      "durationMin": 4,
+      "title": "ስለ ስሜቶች ያሉ የተሳሳቱ ግንዛቤዎችን መፈተሽ (Emotion Myths)",
+      "summary": "ሀፍረትን የሚፈጥሩና ጭንቀትን የሚያቆዩ የተደበቁ የተሳሳቱ እምነቶችን ይለዩ።",
+      "definition": "ስለ ስሜቶች ያሉ የተሳሳቱ ግንዛቤዎች ከቤተሰብ ወይም ከማኅበረሰብ የወረስናቸው የማይጠቅሙ ደንቦች ናቸው — ለምሳሌ 'ሀዘን ማሳየት ድክመት ነው'፣ 'አሳዛኝ ስሜቶች መጥፎ ናቸው' ወይም 'በኃይል ከተሰማኝ እውነት መሆን አለበት።' እነዚህን መፈተሽ ተጨማሪ ሀፍረትን ይቀንሳል።",
+      "whyUseful": "አሳዛኝ ስሜት ደካማ ያደርገኛል ብሎ ማመን ስሜትን እንድንደብቅና ራሳችንን እንድንወቅስ ያደርጋል — ይህም ቆይቶ ትልቅ ፍንዳታ ያመጣል።",
+      "whenToUse": "ስሜት ስለተሰማዎት ብቻ ሀፍረት ሲሰማዎት ወይም 'የተሰማኝን ሁሉ ወዲያው መታዘዝ አለብኝ' ብለው ሲያስቡ።",
+      "cautions": "የተሳሳተ እምነትን መፈተሽ ሕመምዎን ማሳነስ አይደለም — ስሜትዎ ምክንያት አለው፤ እናም እንዴት ምላሽ እንደሚሰጡ ምርጫ አለዎት።",
+      "steps": [
+        "በውስጥዎ የሚመላለስ የተሳሳተ እምነት ያስተውሉ (ለምሳሌ 'ጠንካራ ሰው አያለቅስም')።",
+        "በጥበበኛ አእምሮ ይፈትሹት፦ 'ይህ ለሁሉም ሰው እውነት ነው ወይስ የማይጠቅም የተሳሳተ ግንዛቤ?'",
+        "በእውነተኛ ሐሳብ ይተኩት፦ 'ሁሉም ስሜቶች መረጃ ይይዛሉ፣ ጊዜያዊ ናቸው፣ ሰብዓዊ ዋጋዬንም አይቀንሱም።'"
+      ],
+      "example": "የተሳሳተ ግንዛቤ፦ 'ተጨንቄያለሁ ብሎ መናገር ድክመት ነው።' የጥበበኛ አእምሮ መልስ፦ 'ሰዎች ለመደጋገፍ የተፈጠርን ነን። ጭንቀትን በረጋ መናገር ድፍረት እንጂ ድክመት አይደለም።'",
+      "exercise": {
+        "type": "checklist",
+        "items": [
+          "ፈተሽኩ፦ 'አሳዛኝ ስሜት ድክመት ነው' → ስሜቶች ተፈጥሯዊ ሰብዓዊ ምልክቶች ናቸው",
+          "ፈተሽኩ፦ 'በኃይል ከተሰማኝ እውነት ነው' → ስሜቶች መፈተሽ ያለባቸው ምልክቶች እንጂ ሁልጊዜ ፍጹም እውነታ አይደሉም",
+          "ፈተሽኩ፦ 'ሌሎች እንዴት ሊሰማኝ እንደሚገባ ከእኔ ይበልጥ ያውቃሉ' → የውስጥ ተሞክሮዬ ተገቢ ነው"
+        ]
+      },
+      "reflection": "ሲያድጉ ስለ ስሜት በተደጋጋሚ ይሰሙት የነበረው የተሳሳተ ግንዛቤ የቱ ነው?",
+      "clinicalRecord": {
+        "skillName": "Challenging Myths About Emotions",
+        "clinicalSource": "Linehan DBT Skills Training Manual, 2nd Ed. (2015)",
+        "originalAuthor": "Marsha M. Linehan, PhD",
+        "evidenceCategory": "Established DBT cognitive/psychoeducational skill",
+        "intendedPopulation": "Clinical and general populations",
+        "contraindications": "None specific.",
+        "reviewDate": "2026-12-28",
+        "reviewerName": "Dr. Yohanis Ewunetu (Draft Clinical Review)",
+        "contentVersion": "1.1.0"
+      }
+    },
+    {
+      "id": "m3_problem_solving",
+      "module": "emotion_regulation",
+      "image": "./emotion-chain.svg",
+      "durationMin": 5,
+      "title": "ችግር መፍታት (Problem Solving)",
+      "summary": "አሳዛኝ ስሜት ከእውነታው ጋር ሲስማማ እውነተኛውን ችግር ደረጃ በደረጃ ይፍቱ።",
+      "definition": "አንዳንድ ጊዜ ሀዘን፣ ንዴት ወይም ጭንቀት ከትክክለኛው እውነታ ጋር ይስማማል (ለምሳሌ የፈተና መደራረብ፣ ከባድ የሥራ ጫና ወይም ያልተፈታ ግጭት)። ሁኔታውን መቀየር ሲቻል፣ የDBT ችግር መፍታት መጨናነቅን ወደ ግልጽ የተግባር እቅድ ይቀይራል።",
+      "whyUseful": "ተስፋ ቆርጦ ከመቀመጥ ይልቅ የእውነተኛውን ችግር አንድ ክፍል እንኳ መፍታት ስሜታዊ ሥቃይን ከምንጩ ይቀንሳል።",
+      "whenToUse": "እውነታን ካረጋገጡ በኋላ ስሜትዎ ከሊቀየር የሚችል እውነተኛ ችግር ጋር እንደሚስማማ ሲያውቁ።",
+      "cautions": "ሁኔታው አሁን ሊቀየር የማይችል ከሆነ በግድ ለመቀየር ከመድከም ይልቅ ወደ Radical Acceptance እና ጭንቀትን መቋቋም ይሂዱ።",
+      "steps": [
+        "ችግሩን ያለ ከባድ ፍርድ በግልጽ እውነታ ይጻፉ።",
+        "ሊደረስበት የሚችል ግልጽ ግብ ያስቀምጡ።",
+        "ሳይተቹ ቢያንስ 2–3 አማራጭ መፍትሔዎችን ይዘርዝሩ።",
+        "ከእሴትዎ ጋር የሚስማማ አንድ ተግባራዊ መፍትሔ ይምረጡና ወደ ትንሽ ቀዳሚ እርምጃ ይከፋፍሉት።",
+        "እርምጃውን ይሞክሩ፣ ውጤቱን ይመልከቱ፣ አስፈላጊ ከሆነም በርኅራኄ ያስተካክሉ።"
+      ],
+      "example": "በአንድ ሳምንት ውስጥ ሶስት ፈተናዎች ስላሉብዎት የማያቋርጥ ጭንቀት ይሰማዎታል (ከእውነታ ጋር ይስማማል)። ከመደናገጥ ይልቅ ርዕሶቹን ይዘረዝራሉ፣ በየቀኑ የ45 ደቂቃ ጥናት ያቅዳሉ እና ከጓደኛዎ ጋር ሁለት ከባድ ምዕራፎችን አብረው ይከልሳሉ።",
+      "exercise": {
+        "type": "problem_solving",
+        "prompt": "ሊቀየር ለሚችል አንድ ፈተና የግል ችግር መፍቻ እቅድዎን ከታች ይጻፉ፦"
+      },
+      "reflection": "ወደ ግብዎ የሚያቀርብዎት ዛሬ መጨረስ የሚችሉት የመጀመሪያው የ10 ደቂቃ እርምጃ ምንድን ነው?",
+      "clinicalRecord": {
+        "skillName": "DBT Emotion Regulation Problem Solving",
+        "clinicalSource": "Linehan DBT Skills Training Manual, 2nd Ed. (2015); WHO Problem Management principles",
+        "originalAuthor": "Marsha M. Linehan, PhD",
+        "evidenceCategory": "Evidence-based behavioral problem-solving intervention",
+        "intendedPopulation": "Clinical and general populations",
+        "contraindications": "Use safety planning first if the problem involves domestic violence or acute threat.",
+        "reviewDate": "2026-12-28",
+        "reviewerName": "Dr. Yohanis Ewunetu (Draft Clinical Review)",
+        "contentVersion": "1.1.0"
+      }
+    },
+    {
+      "id": "m3_abc",
+      "module": "emotion_regulation",
+      "image": "./abc-please.svg",
+      "durationMin": 5,
+      "title": "የABC ክህሎቶች፡ አዎንታዊ ስሜት ማከማቸት፣ ብቃት መገንባት እና ቀድሞ መዘጋጀት",
+      "summary": "በትንሽ ደስታዎች፣ በዕለታዊ ስኬት እና ለከባድ ጊዜ ቀድሞ በመለማመድ ስሜታዊ ጥንካሬዎን ይገንቡ።",
+      "definition": "ABC ለከባድ ስሜቶች ያለንን ተጋላጭነት አስቀድሞ ይቀንሳል፦ አዎንታዊ ስሜቶችን ማከማቸት (Accumulate positives — የዕለት ትንሽ ደስታዎችና የረጅም ጊዜ እሴት እርምጃዎች)፣ ብቃት መገንባት (Build mastery — በየቀኑ ሊሳካ የሚችል አንድ ሥራ ማጠናቀቅ) እና ቀድሞ መዘጋጀት (Cope ahead — የሚመጣውን አስጨናቂ ሁኔታ በሐሳብ አስቀድሞ መለማመድ)።",
+      "whyUseful": "ቀውስ እስኪመጣ መጠበቅ ያደክማል። ABC የደስታ፣ የራስ መተማመን እና የዝግጁነት ስሜታዊ ቁጠባ ይገነባል።",
+      "whenToUse": "በየሳምንቱ ለመከላከያ እንክብካቤ፣ እንዲሁም ከፈተና፣ ከቤተሰብ ስብሰባ፣ ከክሊኒክ ቀጠሮ ወይም ከከባድ ውይይት በፊት።",
+      "cautions": "ሀዘን ወይም ድካም ሲበዛ በጣም በትንሹ ይጀምሩ — አልጋ ማንጠፍ፣ ለ10 ደቂቃ መራመድ ወይም ከጓደኛ ጋር ቡና መጠጣት እውነተኛ እድገት ነው።",
+      "steps": [
+        "A — አዎንታዊ ስሜት ማከማቸት፦ ዛሬ አንድ ትንሽ አስደሳች ነገር ያቅዱና በሙሉ ትኩረት ይደሰቱበት፤ እንዲሁም ወደ ረጅም ጊዜ እሴትዎ አንድ ትንሽ እርምጃ ይውሰዱ።",
+        "B — ብቃት መገንባት፦ በየቀኑ ሊጨርሱት የሚችሉትን አንድ ትንሽ ፈታኝ ተግባር ያጠናቅቁ።",
+        "C — ቀድሞ መዘጋጀት፦ የሚመጣውን አስጨናቂ ሁኔታ በዝርዝር ያስቡ፣ የትኞቹን የDBT ክህሎቶች እንደሚጠቀሙ ይወስኑ፣ በሐሳብዎ በተረጋጋ ሁኔታ ይለማመዱት።"
+      ],
+      "example": "እሁድ አስጨናቂ የቤተሰብ ስብሰባ አለብዎት። ዓርብ ዕለት Cope Ahead ይጠቀማሉ፦ በጠረጴዛው ስር 4–6 ትንፋሽ ሲወስዱ፣ በDEAR MAN አንድ ግልጽ ድንበር ሲያስቀምጡ እና ከስብሰባው በኋላ ለደጋፊ ጓደኛ ሲደውሉ በሐሳብዎ ይለማመዳሉ።",
+      "exercise": {
+        "type": "cope_ahead",
+        "prompt": "ለሚመጣ አንድ አስጨናቂ ሁኔታ የግል Cope Ahead ዝግጅትዎን ይጻፉ፦"
+      },
+      "reflection": "በየቀኑ ጸጥ ያለ የስኬት ስሜት (Mastery) የሚሰጥዎት አንድ ቀላል ተግባር ምንድን ነው?",
+      "clinicalRecord": {
+        "skillName": "ABC Skills (Accumulate Positives, Build Mastery, Cope Ahead)",
+        "clinicalSource": "Linehan DBT Skills Training Manual, 2nd Ed. (2015)",
+        "originalAuthor": "Marsha M. Linehan, PhD",
+        "evidenceCategory": "Evidence-based behavioral activation & relapse-prevention skills",
+        "intendedPopulation": "Clinical and general populations",
+        "contraindications": "Keep tasks graded and achievable to avoid perfectionistic burnout.",
+        "reviewDate": "2026-12-28",
+        "reviewerName": "Dr. Yohanis Ewunetu (Draft Clinical Review)",
+        "contentVersion": "1.1.0"
+      }
+    },
+    {
+      "id": "m3_please_sleep",
+      "module": "emotion_regulation",
+      "image": "./sleep-calm.svg",
+      "durationMin": 5,
+      "title": "የPLEASE ክህሎቶች፡ የአካል እንክብካቤ እና የተመጣጠነ እንቅልፍ",
+      "summary": "አካላዊ ጤናን፣ አመጋገብን፣ እንቅልፍን እና እንቅስቃሴን በመጠበቅ ስሜታዊ መረጋጋትዎን ያጠናክሩ።",
+      "definition": "አእምሯችን የሚኖረው በሰውነታችን ውስጥ ነው — እንቅልፍ ማጣት፣ ረሃብ፣ ያልታከመ ሕመም ወይም አደንዛዥ ነገሮች በቀላሉ ወደ ስሜታዊ አእምሮ ይገፉናል። PLEASE አምስት መሠረቶችን ይይዛል፦ አካላዊ ሕመምን ማከም (PhysicaL illness)፣ የተመጣጠነ ምግብ (Eating)፣ ስሜት የሚቀይሩ ንጥረ ነገሮችን መራቅ (Avoid substances)፣ የተመጣጠነ እንቅልፍ (Sleep) እና የአካል እንቅስቃሴ (Exercise)።",
+      "whyUseful": "በ4 ሰዓት እንቅልፍ ወይም በባዶ ሆድ ጠንካራ ክህሎቶችን መተግበር እጥፍ ይከብዳል። መሠረታዊ የአካል እንክብካቤ ለስሜትዎ ጠንካራ መሠረት ይሰጣል።",
+      "whenToUse": "በየቀኑ ለመከላከያ እንክብካቤ፣ እንዲሁም ድንገተኛ ብስጭት፣ ድካም ወይም ትዕግሥት ማጣት ሲሰማዎት።",
+      "cautions": "የታዘዘልዎትን የአእምሮ ወይም የአካል ሕክምና መድኃኒት ያለ ሐኪምዎ ምክር በፍጹም አያቋርጡ ወይም አይቀይሩ። እንቅስቃሴን ከጤና ሁኔታዎ ጋር ያስማሙ።",
+      "steps": [
+        "PL — አካላዊ ሕመም፦ የሕክምና ክትትልዎን ይጠብቁ፣ የታዘዘ መድኃኒት በትክክል ይውሰዱ፣ ሲያምዎት ይረፉ።",
+        "E — የተመጣጠነ አመጋገብ፦ ምግብ ሳይዘሉ በመደበኛ ሰዓት ይመገቡ፣ በቂ ውኃ ይጠጡ።",
+        "A — ጎጂ ንጥረ ነገሮችን መራቅ፦ እንቅልፍንና ስሜትን የሚያዛቡ አልኮል፣ ጫት ወይም ያልታዘዙ ንጥረ ነገሮችን ይራቁ።",
+        "S — የተመጣጠነ እንቅልፍ፦ ተመሳሳይ የመነሻ ሰዓት ይጠብቁ፣ ከእንቅልፍ 30–60 ደቂቃ በፊት የስልክ ብርሃን ይቀንሱ፣ ማታ ቡና ይቀንሱ።",
+        "E — እንቅስቃሴ፦ ለጤናዎ ደህና ከሆነ በአብዛኞቹ ቀናት ለ20 ደቂቃ የእግር ጉዞ ወይም ቀላል እንቅስቃሴ ያድርጉ።"
+      ],
+      "example": "ሐሙስ ከሰዓት ሁልጊዜ ከፍተኛ ብስጭት ይሰማዎታል። PLEASEን ሲፈትሹ እኩለ ሌሊት ድረስ ስልክ እያዩ እንደቆዩና ምሳ እንደዘለሉ ያስተውላሉ። እንቅልፍና ምሳን ማስተካከል ብስጭቱን በግማሽ ይቀንሰዋል።",
+      "exercise": {
+        "type": "checklist",
+        "items": [
+          "PL: ዛሬ አካላዊ ጤናዬን / የታዘዘ መድኃኒቴን ተከታትያለሁ",
+          "E: መደበኛ የተመጣጠነ ምግብ በልቻለሁ፣ ውኃም ጠጥቻለሁ",
+          "A: ስሜት ከሚቀይሩ ጎጂ ንጥረ ነገሮች ርቄያለሁ",
+          "S: የተረጋጋ የመኝታ ሰዓት ጠብቄያለሁ (የማታ ስልክ አጠቃቀምን ቀንሻለሁ)",
+          "E: ቀላል ደህንነቱ የተጠበቀ እንቅስቃሴ (እግር ጉዞ/ማሳሳብ) አድርጌያለሁ"
+        ]
+      },
+      "reflection": "ከPLEASE ውስጥ አንዱ ሲጓደል በስሜትዎ ላይ ትልቁን ተፅዕኖ የሚፈጥረው የቱ ነው?",
+      "clinicalRecord": {
+        "skillName": "PLEASE Skills & Sleep Hygiene Principles",
+        "clinicalSource": "Linehan DBT Skills Training Manual, 2nd Ed. (2015)",
+        "originalAuthor": "Marsha M. Linehan, PhD",
+        "evidenceCategory": "Evidence-based lifestyle & sleep-regulation foundation",
+        "intendedPopulation": "Clinical and general populations",
+        "contraindications": "Medical consultation required before medication changes or strenuous exercise.",
+        "reviewDate": "2026-12-28",
+        "reviewerName": "Dr. Yohanis Ewunetu (Draft Clinical Review)",
+        "contentVersion": "1.1.0"
+      }
+    },
+    {
+      "id": "m4_boundaries_intensity",
+      "module": "interpersonal_effectiveness",
+      "image": "./communication.svg",
+      "durationMin": 4,
+      "title": "ድንበር ማስቀመጥ እና የጥያቄ/እምቢታ ጥንካሬን መምረጥ",
+      "summary": "ቅድሚያዎችን፣ መብትን፣ ጊዜን እና የራስ ክብርን በማመዛዘን ምን ያህል አጥብቀው መጠየቅ ወይም እምቢ ማለት እንዳለብዎት ይወስኑ።",
+      "definition": "ሁሉም ሁኔታ ተመሳሳይ ጥንካሬ አይጠይቅም። አንዳንድ ጊዜ ትንሽ አለመመቸትን ማለፍ ሰላምን ይጠብቃል፤ ሌላ ጊዜ ግን ጽኑ 'እምቢ' ማለት ክብርዎን፣ ትምህርትዎን ወይም ጤናዎን ይጠብቃል። DBT መጠየቅ ወይም እምቢ ማለት ከመጀመርዎ በፊት አቅምን፣ ቅድሚያን፣ የራስ ክብርን፣ መብትን እና ጊዜን እንዲያመዛዝኑ ያስተምራል።",
+      "whyUseful": "ሁለት ጎጂ ጫፎችን ይከላከላል፦ ለሁሉም ነገር 'እሺ' እያሉ መዛልን፣ ወይም በትንሽ ነገር ላይ በከፍተኛ ንዴት መጋጨትን።",
+      "whenToUse": "ለአንድ ጥያቄ እምቢ ማለት እንዳለብዎት፣ ምን ያህል አጥብቀው መቆም እንዳለብዎት ወይም ጊዜው ተስማሚ መሆኑን ሲጠራጠሩ።",
+      "cautions": "ተለዋዋጭነትን በደልን፣ ብዝበዛን ወይም ከባድ ጉዳትን ለመቀበል በፍጹም አይጠቀሙ — ደህንነትና ክብር ሁልጊዜ ጽኑ ድንበር ይጠይቃሉ።",
+      "steps": [
+        "ዋና ቅድሚያዎን ይለዩ፦ ግብዎ (Objectives)፣ ግንኙነቱ (Relationship) ወይስ የራስ ክብር (Self-Respect)?",
+        "አቅምንና መብትን ይፈትሹ፦ እምቢ ማለት የሁለታችሁንም ሕጋዊ መብት ያከብራል?",
+        "ጊዜንና የረጅም ጊዜ ውጤቱን ያስቡ፦ ዛሬ እሺ ማለቴ በሚቀጥለው ወር ቅሬታ ያከማቻል?",
+        "ከታች ያለውን የድንበር ጥንካሬ መመሪያ በመጠቀም የጥበበኛ አእምሮ ድምፀትዎን ይምረጡ።"
+      ],
+      "example": "አንድ ጓደኛዎ በመጨረሻ ፈተና ሳምንትዎ ላይ ጊዜ የሚወስድ ውለታ ይጠይቅዎታል። ቅድሚያንና የረጅም ጊዜ ግብን ሲመዝኑ ጽኑ እምቢታ ያስፈልጋል፦ 'ጓደኝነታችንን አከብራለሁ፤ ነገር ግን በፈተናዬ ምክንያት በዚህ ሳምንት መርዳት አልችልም። የሚቀጥለው ዓርብ እንገናኝ።'",
+      "exercise": {
+        "type": "boundary_helper",
+        "prompt": "ለአሁኑ ጥያቄዎ ወይም ድንበርዎ እውነት የሆኑትን ነጥቦች ምልክት ያድርጉና የጥንካሬ መመሪያ ያግኙ፦",
+        "factors": [
+          "ይህ ግብ ወይም ድንበር ለደህንነቴና ለረጅም ጊዜ እሴቴ በጣም አስፈላጊ ነው",
+          "እጅ መስጠቴ የራሴን ክብር ይጎዳል ወይም ከባድ ቅሬታ ያስከትላል",
+          "ጥያቄዬ ወይም እምቢታዬ የእኔንም የሌላውንም መብት ያከብራል",
+          "ሁኔታው ከግንኙነታችን ጋር የሚስማማ ነው",
+          "የምፈልገውን በግልጽ አስቤበታለሁ (እውነታውን አረጋግጫለሁ)",
+          "በረጋ ሁኔታ ለመነጋገር ተስማሚ ጊዜ ነው"
+        ]
+      },
+      "reflection": "በየትኛው ግንኙነት ውስጥ (ቤተሰብ፣ ጓደኛ፣ ሥራ፣ ፍቅረኛ) ረጋ ያለና ግልጽ 'እምቢ' ማለት ይከብድዎታል?",
+      "clinicalRecord": {
+        "skillName": "Evaluating Options & Intensity for Asking / Saying No",
+        "clinicalSource": "Linehan DBT Skills Training Manual, 2nd Ed. (2015)",
+        "originalAuthor": "Marsha M. Linehan, PhD",
+        "evidenceCategory": "Established DBT interpersonal decision skill",
+        "intendedPopulation": "Clinical and general populations",
+        "contraindications": "Prioritize safety planning over standard negotiation in abusive relationships.",
+        "reviewDate": "2026-12-28",
+        "reviewerName": "Dr. Yohanis Ewunetu (Draft Clinical Review)",
+        "contentVersion": "1.1.0"
+      }
+    },
+    {
+      "id": "m4_validation_listening",
+      "module": "interpersonal_effectiveness",
+      "image": "./communication.svg",
+      "durationMin": 5,
+      "title": "በትኩረት ማዳመጥ፣ እውቅና መስጠት (Validation) እና ትችትን መቋቋም",
+      "summary": "ራስዎን ሳያጡ የሌላውን ስሜት በእውነት ይረዱ፤ ከትችትና ከመገፋትም በተረጋጋ ሁኔታ ይውጡ።",
+      "definition": "እውቅና መስጠት (Validation) ማለት በሁሉም ድርጊታቸው ሳይስማሙ እንኳ የሌላ ሰው ስሜት ወይም እይታ ካለበት ሁኔታ አንጻር ትርጉም እንዳለው በግልጽ ማሳየት ነው። ራስን ማክበርና መረዳት (Self-validation) ደግሞ ትችት ወይም መገፋት ሲያጋጥምዎት የራስዎን ሕመም በፍትሐዊነት መመልከት ነው።",
+      "whyUseful": "Validation በቅርብ ግንኙነቶች ውስጥ ቁጣንና መከላከልን በፍጥነት ያለዝባል። Self-validation ደግሞ ትችት ወደ ሀፍረት ወይም ፍንዳታ እንዳይቀየር ይጠብቃል።",
+      "whenToUse": "የሚወዱት ሰው ሲከፋ፣ ወይም ከባድ ትችት፣ አለመረዳት ወይም መገፋት ሲደርስብዎት።",
+      "cautions": "እውነትና ተገቢ የሆነውን ብቻ (ለምሳሌ የጭንቀት ስሜትን) ያክብሩ — በፍጹም ጎጂ ወይም ተገቢ ያልሆነ ባሕርይን አያጽድቁ።",
+      "steps": [
+        "በሙሉ ትኩረት ያዳምጡ፦ ስልክዎን ያስቀምጡ፣ መልስ ለመስጠት ሳይቸኩሉ በአክብሮት ያዳምጡ።",
+        "የሰሙትን በትክክል ይመልሱ፦ 'እቅዱ ሲቀየር እንደተረሳህ ተሰምቶሃል — በትክክል ተረድቼሃለሁ?'",
+        "ትርጉም ያለውን ይቀበሉ፦ 'በዚህ ሳምንት ምን ያህል እንደደከመህ ሳይ፣ ይህ ለምን እንደከበደህ እረዳለሁ።'",
+        "ትችት ሲደርስብዎት፦ መጀመሪያ ይተንፍሱ፣ ጠቃሚ እውነታ ካለ ይውሰዱ፣ ጎጂ ስድብን ይተዉና 'ትችት ያማል፤ ግን አሁንም ክብር ይገባኛል' ይበሉ።"
+      ],
+      "example": "አለቃዎ በባልደረቦች ፊት ጠንካራ ትችት ይሰጣሉ። ከመዝጋት ወይም በንዴት ከመመለስ ይልቅ ይተነፍሳሉ፣ ጠቃሚውን የሥራ ነጥብ ይይዛሉ፣ በኋላም በግል በረጋ ሁኔታ 'ስለ ቅርጹ ማስተካከያ አመሰግናለሁ፤ በሚቀጥለው ጊዜ በግል ቢነግሩኝ በደንብ ማስታወሻ መያዝ እችላለሁ' ይላሉ።",
+      "exercise": {
+        "type": "comm_simulator",
+        "prompt": "DEAR MAN፣ GIVE እና FASTን በመጠቀም በእውነተኛ የኢትዮጵያ የዕለት ተዕለት ሁኔታዎች ይለማመዱ፦"
+      },
+      "reflection": "አንድ ሰው ምክር ከመስጠቱ በፊት በእውነት ሲያዳምጥዎት ምን የተለየ ስሜት ይሰማዎታል?",
+      "clinicalRecord": {
+        "skillName": "Validation, Active Listening & Recovering from Invalidation",
+        "clinicalSource": "Linehan DBT Skills Training Manual, 2nd Ed. (2015)",
+        "originalAuthor": "Marsha M. Linehan, PhD",
+        "evidenceCategory": "Established DBT interpersonal validation skill",
+        "intendedPopulation": "Clinical and general populations",
+        "contraindications": "Never validate abusive or unsafe actions.",
+        "reviewDate": "2026-12-28",
+        "reviewerName": "Dr. Yohanis Ewunetu (Draft Clinical Review)",
+        "contentVersion": "1.1.0"
+      }
+    },
+    {
+      "id": "m4_healthy_ending",
+      "module": "interpersonal_effectiveness",
+      "image": "./safety-anchor.svg",
+      "durationMin": 4,
+      "title": "ጤናማ ግንኙነትን መጠበቅ እና ጎጂ ግንኙነትን በደህና ማቋረጥ",
+      "summary": "በጤናማ ግንኙነት ውስጥ ትንሽ ቅሬታን ቀድመው ያክሙ፤ ጎጂ ግንኙነትንም በደህንነት ለመለየት ይማሩ።",
+      "definition": "ጤናማ ግንኙነቶችም አለመግባባት ያጋጥማቸዋል — ነገር ግን ትንሽ ቅሬታ ሳይከማች ቀድሞ በመነጋገር ይጠናከራሉ። ጎጂ (Destructive) ግንኙነት ደግሞ ደጋግሞ አካላዊ ደህንነትዎን፣ ክብርዎን ወይም ሰላምዎን የሚያፈርስ ነው። ግንኙነትን የማቋረጥ ውሳኔ ሁልጊዜ በንዴት ሳይሆን በጥበበኛ አእምሮ መወሰን አለበት።",
+      "whyUseful": "ሁለት ከባድ ስህተቶችን ይከላከላል፦ በንዴት ጥሩ ግንኙነትን በችኮላ ማፍረስን፣ ወይም ብቸኝነትን ፈርቶ በጎጂ ግንኙነት ውስጥ መቆየትን።",
+      "whenToUse": "ከሚወዱት ሰው ጋር የተፈጠረ ክፍተትን ለመጠገን፣ ወይም አንድ ግንኙነት በቋሚነት ጎጂ መሆኑን ለመመዘን።",
+      "cautions": "ደህንነት ቅድሚያ አለው፦ በግንኙነቱ ውስጥ አካላዊ ጥቃት፣ ማስፈራሪያ ወይም ከባድ ጫና ካለ ሰውየውን ብቻዎን አይጋፈጡ። መጀመሪያ ከሚያምኗቸው ቤተሰብ፣ የሕክምና ባለሙያ ወይም የተረጋገጠ የአካባቢ ድጋፍ ጋር ደህንነትዎን ያቅዱ።",
+      "steps": [
+        "በጤናማ ግንኙነቶች ቅሬታ ሳይጠራቀም ቀድመው በአክብሮት ይነጋገሩ።",
+        "በጥበበኛ አእምሮ ይመዝኑ፦ ጥረት ካደረጉ በኋላም ይህ ግንኙነት ደህንነቴንና ክብሬን ደጋግሞ እየጎዳ ነው?",
+        "አደገኛ ካልሆነ Cope Ahead + DEAR MAN + GIVE + FASTን ተጠቅመው ውሳኔዎን በግልጽና በአክብሮት ይግለጹ።",
+        "ጥቃት ወይም አደጋ ካለ ሁልጊዜ አካላዊ ደህንነትና የሰው ድጋፍ ቅድሚያ አላቸው።"
+      ],
+      "example": "አንድ ጓደኝነት ደጋግሞ ችግርዎን የሚያፌዝና ወደ ጎጂ ልማድ የሚገፋዎት መሆኑን ሲያስተውሉ፣ በጥበበኛ አእምሮ ጥቅምና ጉዳቱን መዝነው ቀስ በቀስ ራቅ ይላሉ፣ ጊዜዎንም ደጋፊ ሰዎች ላይ ያውላሉ።",
+      "exercise": {
+        "type": "text_prompt",
+        "prompt": "በሕይወትዎ ውስጥ የጤናማ ደጋፊ ግንኙነት 2 ምልክቶችን እና ደህንነትዎን የሚጠብቅ 1 ድንበር ይጻፉ፦"
+      },
+      "reflection": "በዚህ ሳምንት ጊዜ ሰጥተው ሊያጠናክሩት የሚችሉት አንድ ደጋፊ ግንኙነት የቱ ነው?",
+      "clinicalRecord": {
+        "skillName": "Building/Maintaining Relationships & Ending Destructive Ones",
+        "clinicalSource": "Linehan DBT Skills Training Manual, 2nd Ed. (2015)",
+        "originalAuthor": "Marsha M. Linehan, PhD",
+        "evidenceCategory": "Established DBT interpersonal & safety skill",
+        "intendedPopulation": "Clinical and general populations",
+        "contraindications": "Mandatory safety-first priority in domestic abuse or violent dynamics.",
+        "reviewDate": "2026-12-28",
+        "reviewerName": "Dr. Yohanis Ewunetu (Draft Clinical Review)",
+        "contentVersion": "1.1.0"
+      }
+    },
+    {
+      "id": "m4_dialectical_thinking",
+      "module": "interpersonal_effectiveness",
+      "image": "./middle-path.svg",
+      "durationMin": 4,
+      "title": "ሚዛናዊ (Dialectical) አስተሳሰብ በግንኙነት ውስጥ ('ሁለቱም – Both–And')",
+      "summary": "ሁለት እውነታዎችን ጎን ለጎን በመያዝ ከ'ሁልጊዜ/በፍጹም' ወቀሳ ይውጡ።",
+      "definition": "ሚዛናዊ (Dialectical) አስተሳሰብ ሁለት የሚቃረኑ የሚመስሉ እውነታዎች በአንድ ጊዜ እውነት ሊሆኑ እንደሚችሉ ይገነዘባል፦ 'ቤተሰቤን እወዳለሁ፤ እናም የግል ድንበር ያስፈልገኛል' ወይም 'ዛሬ የምችለውን እያደረግኩ ነው፤ እናም መማር እቀጥላለሁ።' 'ግን' የሚለውን በ'እናም' መተካት ግጭትን ይቀንሳል።",
+      "whyUseful": "ጫፍ የወጣ አስተሳሰብ ('ሁልጊዜ ይጎዱኛል'፣ 'ወይ ሙሉ በሙሉ እሺ እላለሁ አለበለዚያ እንለያያለን') ግጭትንና ብቸኝነትን ያባብሳል።",
+      "whenToUse": "ከወላጆች፣ ከፍቅረኛ፣ ከጓደኞች ወይም ከባልደረቦች ጋር ጠንካራ አለመግባባት ሲኖር — ወይም ራስዎን በጭካኔ ሲወቅሱ።",
+      "cautions": "ሁለት እይታዎችን ማየት እውነተኛ በደልን ማጽደቅ አይደለም፤ የሌላውን ጭንቀት እየተረዱም አክባሪ ባሕርይ መጠየቅ ይችላሉ።",
+      "steps": [
+        "ጫፍ የወጡ ቃላትን ይያዙ፦ 'ሁልጊዜ'፣ 'በፍጹም'፣ 'ሁሉም ሰው'፣ 'የማይቻል'፣ 'ሙሉ ጥፋቱ የእኔ/የእነሱ ነው።'",
+        "ሁለቱንም እውነታዎች ለማክበር 'ግን' የሚለውን በ'እናም' ይተኩ።",
+        "ጥበበኛ አእምሮን ይጠይቁ፦ 'በሌላኛው ወገን ያላየሁት ትንሽ እውነት ምን ሊሆን ይችላል?'",
+        "የሁለታችሁንም ተገቢ ፍላጎት የሚያከብር መካከለኛ መፍትሔ ይፈልጉ።"
+      ],
+      "example": "'ወላጆቼ የሙያ ምርጫዬን በፍጹም አይረዱኝም' ከማለት ይልቅ 'ወላጆቼ ከፍቅር የተነሳ ስለ ወደፊት ኑሮዬ ይጨነቃሉ፤ እናም እኔም ከችሎታዬ ጋር የሚስማማ መንገድ የመምረጥ መብት አለኝ።'",
+      "exercise": {
+        "type": "text_prompt",
+        "prompt": "አንድ ጫፍ የወጣ የግጭት ዓረፍተ ነገርን ወደ ሚዛናዊ 'ሁለቱም (እናም)' ዓረፍተ ነገር ቀይረው ይጻፉ፦"
+      },
+      "reflection": "'ግን'ን በ'እናም' መቀየርዎ በዓረፍተ ነገሩ ውስጥ ያለውን ውጥረት እንዴት አለዘበው?",
+      "clinicalRecord": {
+        "skillName": "Dialectical Thinking (Walking the Middle Path in Relationships)",
+        "clinicalSource": "Linehan DBT Skills Training Manual, 2nd Ed. (2015)",
+        "originalAuthor": "Marsha M. Linehan, PhD",
+        "evidenceCategory": "Established core DBT dialectical skill",
+        "intendedPopulation": "Clinical and general populations",
+        "contraindications": "Do not use 'both sides' to minimize abuse or violence.",
+        "reviewDate": "2026-12-28",
+        "reviewerName": "Dr. Yohanis Ewunetu (Draft Clinical Review)",
+        "contentVersion": "1.1.0"
+      }
+    }
+  ],
+  "practices": [
+    {
+      "id": "paced_breathing",
+      "type": "breathing",
+      "durationSec": 180,
+      "category": "3-min",
+      "title": "የ3 ደቂቃ ረጋ ያለ ትንፋሽ (4 ሰከንድ መሳብ / 6 ሰከንድ ማውጣት)",
+      "desc": "የሰውነት ውጥረትንና የልብ ምትን ለማረጋጋት የሚረዳ የምስል ትንፋሽ መመሪያ።",
+      "caution": "ያለ ጫና በምቾት ይተንፍሱ። ማዞር ከተሰማዎት ያቁሙ።",
+      "filterGroup": "quick"
+    },
+    {
+      "id": "stop_reset",
+      "type": "guided_steps",
+      "durationSec": 60,
+      "category": "1-min",
+      "title": "የ1 ደቂቃ የSTOP ቆምታ ልምምድ",
+      "desc": "ችኩል እርምጃ ከመውሰድዎ በፊት የሚያረጋጉ አራት ቀላል ደረጃዎች።",
+      "steps": [
+        "ቆም ይበሉ (STOP)፦ ባሉበት ረጋ ይበሉ። ለ15 ሰከንድ ስልክዎን ያስቀምጡ፣ ምንም እርምጃ አይውሰዱ።",
+        "ወደ ኋላ ይበሉ፦ በአፍንጫዎ ቀስ ብለው ይተንፍሱና ትንፋሽዎን በለስላሳ ሁኔታ ያውጡ።",
+        "ይታዘቡ፦ ያለ ፍርድ አንድ እውነታ፣ አንድ የሰውነት ስሜት እና አንድ ስሜት ያስተውሉ።",
+        "በጥበብ ይቀጥሉ፦ ይህን ቅጽበት የማያከብድ በጣም ደህንነቱ የተጠበቀውን ቀጣይ እርምጃ ይምረጡ።"
+      ],
+      "filterGroup": "quick"
+    },
+    {
+      "id": "grounding_54321",
+      "type": "grounding_checklist",
+      "durationSec": 180,
+      "category": "3-min",
+      "title": "የ3 ደቂቃ 5-4-3-2-1 የስሜት ህዋሳት መረጋጊያ",
+      "desc": "በአሁኑ ጊዜ ውስጥ በደህና ለመረጋጋት እያንዳንዱን ህዋስ እያስተዋሉ ምልክት ያድርጉ።",
+      "items": [
+        "አሁን በዙሪያዬ የማያቸው 5 ነገሮች",
+        "በአካሌ የምዳስሳቸው ወይም የሚሰሙኝ 4 ነገሮች (መሬት፣ ወንበር፣ ልብስ)",
+        "በቅርብ ወይም በሩቅ የምሰማቸው 3 ድምፆች",
+        "የማሸታቸው 2 ጠረኖች (ወይም የማስታውሳቸው 2 ረጋ የሚያደርጉ ጠረኖች)",
+        "1 ረጋ ያለ ጣዕም ወይም አንድ ጉንጭ ውኃ"
+      ],
+      "filterGroup": "quick"
+    },
+    {
+      "id": "wise_mind_scan",
+      "type": "guided_steps",
+      "durationSec": 300,
+      "category": "5-min",
+      "title": "የ5 ደቂቃ ጥበበኛ አእምሮ እና ክፍት እጆች",
+      "desc": "የጡንቻ ውጥረትን አላልተው፣ መዳፍዎን ዘርግተው ከውስጥ ሰላምዎ ጋር ይገናኙ።",
+      "steps": [
+        "ሁለቱንም እግሮችዎን መሬት ላይ አሳርፈው በምቾት ይቀመጡ። ከስርዎ ያለውን ጠንካራ ድጋፍ ይሰሙ።",
+        "መንጋጋዎን ያላሉ፣ ትከሻዎን ዝቅ ያድርጉ፣ መዳፍዎን ወደ ላይ ዘርግተው በጭንዎ ላይ ያሳርፉ (ክፍት እጆች)።",
+        "ደስታን ሳያስገድዱ ውጥረትን ለማለዘብ ብቻ ፊትዎን በትንሹ ያላሉ (ግማሽ ፈገግታ)።",
+        "አየር ሲስቡ በውስጥዎ 'ጥበበኛ'፣ ሲያወጡ 'አእምሮ' እያሉ ለጥቂት ጊዜ በዝግታ ይተንፍሱ።",
+        "'በሚቀጥለው አንድ ሰዓት ውስጥ የሚረዳኝ አንድ ቀላልና ደግ ነገር ምንድን ነው?' ብለው ይጠይቁ።"
+      ],
+      "filterGroup": "deep"
+    },
+    {
+      "id": "paired_muscle_relax",
+      "type": "guided_steps",
+      "durationSec": 300,
+      "category": "5 ደቂቃ · እንቅልፍና እረፍት",
+      "filterGroup": "sleep",
+      "title": "የ5 ደቂቃ የተጣመረ የጡንቻ ማላላት (Paired Muscle Relaxation)",
+      "desc": "አካላዊ ውጥረትን ለማውረድ ትንፋሽ ሲያወጡ ዋና ዋና ጡንቻዎችን በቀስታ ያላሉ።",
+      "steps": [
+        "በምቾት ይቀመጡ ወይም ይተኙ። አንድ ረጋ ያለ ትንፋሽ ይውሰዱና ሰውነትዎ ውጥረት የት እንደያዘ ያስተውሉ።",
+        "እጆች፦ አየር ሲስቡ እጅዎን ለ4 ሰከንድ በቀስታ ይጨብጡ (ሕመም ሳይኖር)። ሲያወጡ መዳፍዎን ዘርግተው 'ተረጋጋ' ይበሉ።",
+        "ትከሻና አንገት፦ አየር ሲስቡ ትከሻዎን ለ4 ሰከንድ ወደ ጆሮዎ ከፍ ያድርጉ። ሲያወጡ ሙሉ በሙሉ ወደ ታች ይልቀቁት።",
+        "ፊትና መንጋጋ፦ አየር ሲስቡ ቅንድብዎንና ከንፈርዎን ለ3 ሰከንድ በቀስታ ይወጥሩ። ሲያወጡ መንጋጋዎን ያላሉና ቀለል ያለ ግማሽ ፈገግታ ያሳርፉ።",
+        "እግሮች፦ አየር ሲስቡ እግርዎን ለ4 ሰከንድ ወደ መሬት በቀስታ ይጫኑ። ሲያወጡ ሙሉ በሙሉ ያላሉና ለመጨረሻው ደቂቃ በጸጥታ ይረፉ።"
+      ]
+    },
+    {
+      "id": "loving_kindness_5",
+      "type": "guided_steps",
+      "durationSec": 300,
+      "category": "5 ደቂቃ · ስሜትና ርኅራኄ",
+      "filterGroup": "emotion",
+      "title": "የ5 ደቂቃ ራስንና ሌሎችን በርኅራኄ መመኘት (Loving-Kindness)",
+      "desc": "ራስን መውቀስንና ንዴትን ለማለዘብ ለራስዎና ለሌሎች ረጋ ያለ መልካም ምኞት ይላኩ።",
+      "steps": [
+        "እጆችዎን በጭንዎ ላይ ዘርግተው ወይም በደረትዎ ላይ በቀስታ አሳርፈው ሁለት ረጋ ያሉ ትንፋሾችን ይውሰዱ።",
+        "በራስዎ ይጀምሩ፦ በለሆሳስ ይድገሙ — 'ደህና ልሁን። የተረጋጋሁ ልሁን። ዛሬ ለራሴ በርኅራኄ ልቅረብ።'",
+        "የሚወዱትን ወይም ደግነት ያሳየዎትን ሰው በሐሳብዎ ያምጡ፦ 'ደህና ሁን/ሁኚ። ጤናና ሰላም ይኑርህ/ይኑርሽ።'",
+        "ዛሬ ያለፉትን ገለልተኛ ሰው (ጎረቤት፣ ሹፌር ወይም ባልደረባ) ያስቡ፦ 'ልክ እንደ እኔ ከሕመም ነፃ መሆን ትፈልጋለህ/ትፈልጊያለሽ። ሰላም ይሁንልህ/ይሁንልሽ።'",
+        "ለመጨረሻው ደቂቃ ምንም ስሜት ሳያስገድዱ በቀስታ ወደ ትንፋሽዎ ሙቀት ይመለሱ።"
+      ]
+    },
+    {
+      "id": "emotion_wave_surf",
+      "type": "guided_steps",
+      "durationSec": 300,
+      "category": "5 ደቂቃ · ስሜትና ርኅራኄ",
+      "filterGroup": "emotion",
+      "title": "የ5 ደቂቃ የስሜት ማዕበልን በደህና መሻገር",
+      "desc": "ከባድ ስሜትን ወይም ግፊትን ሳይታገሉና በችኮላ እርምጃ ሳይወስዱ በደህና ያሳልፉ።",
+      "steps": [
+        "ስሜቱን በለሆሳስ ይሰይሙት፦ 'አሁን ንዴት / ሀዘን / ጭንቀት እየጎበኘኝ እንደሆነ አስተውያለሁ።'",
+        "በሰውነትዎ ውስጥ የት እንደተቀመጠ (ደረት፣ ጉሮሮ፣ ሆድ፣ ትከሻ) ያግኙና በማወቅ ጉጉት ይታዘቡት።",
+        "ስሜቱ እንደ ባሕር ማዕበል እንደሆነ ያስቡ — ይነሳል፣ ጫፍ ይደርሳል፣ ቀስ ብሎም ወደ ባሕሩ ይመለሳል።",
+        "መዳፍዎን ያላሉ (ክፍት እጆች) እና በቀስታ መተንፈስ ይቀጥሉ። 'ይህን ግፊት መታዘዝ የለብኝም' ብለው ያስታውሱ።",
+        "ማዕበሉ በትንሹም ቢሆን እንደቀነሰ ያስተውሉ። በዚህ ቅጽበት ጸንተው ስለቆሙ ራስዎን ያመስግኑ።"
+      ]
+    },
+    {
+      "id": "sleep_wind_down_10",
+      "type": "guided_steps",
+      "durationSec": 600,
+      "category": "10 ደቂቃ · እንቅልፍና እረፍት",
+      "filterGroup": "sleep",
+      "title": "የ10 ደቂቃ የማታ እንቅልፍ ማረጋጊያ",
+      "desc": "ከእንቅልፍ በፊት የሚፈጥኑ የምሽት ሐሳቦችን ለማረጋጋት የሚረዳ ረጋ ያለ የ10 ደቂቃ ልምምድ።",
+      "steps": [
+        "የስልክዎን ብርሃን ቀንሰው ጎን ያስቀምጡ። በምቾት ይተኙና ፍራሹ ሙሉ ክብደትዎን እንዲሸከም ይፍቀዱ።",
+        "አምስት ጊዜ ረጋ ያለ የ4–6 ትንፋሽ ይውሰዱ፤ እያንዳንዱ መውጣት ከበፊቱ የበለጠ ረጋ ያለ ይሁን።",
+        "የነገ ሥራዎች በአእምሮዎ ሲመጡ እስከ ጠዋት ድረስ በተዘጋ ደብተር ውስጥ እንዳስቀመጧቸው ያስቡ።",
+        "ከግንባርዎ፣ ከመንጋጋዎ እና ከትከሻዎ ጀምረው እስከ እጆችዎ ድረስ በእያንዳንዱ ትንፋሽ በ10% ያላሉ።",
+        "በደረትዎ፣ በሆድዎ፣ በእግሮችዎ እና በጣቶችዎ ቀስ ብለው እያለፉ ሁሉም ጡንቻዎች እንዲያርፉ ይፍቀዱ።",
+        "ለመጨረሻዎቹ ደቂቃዎች የትንፋሽዎን ለስላሳ መውጣትና መግባት ብቻ ይከተሉ። ዛሬ ሌሊት መፍታት ያለብዎት ሌላ ምንም ነገር የለም።"
+      ]
+    }
+  ],
+  "communicationScenarios": [
+    {
+      "id": "sc_partner_reply",
+      "context": "የፍቅር ግንኙነት",
+      "situation": "በጣም የሚወዱት ሰው ምሳ ሰዓት ላይ መልዕክትዎን አንብቦ ከሰዓት በኋላ ሙሉ ምላሽ አልሰጠም። ደረትዎ ተጨናንቆ 'እየራቀኝ ነው' የሚል ጭንቀት መጥቶብዎታል።",
+      "options": [
+        {
+          "id": "a",
+          "style": "ስሜታዊ አእምሮ / ማጥቃት",
+          "text": "6 ተከታታይ መልዕክት መላክ፦ 'በግልጽ ምንም ግድ የለህም። መልዕክት እንደላክኩልህም እርሳው!'",
+          "score": "ineffective",
+          "feedback": "GIVEን (አክባሪነትን) እና እውነታ ማረጋገጥን ይጥሳል። በፍርሃትና በንዴት ምላሽ መስጠት የሚፈልጉትን ቅርበት የበለጠ ያርቃል።"
+        },
+        {
+          "id": "b",
+          "style": "ዝም ማለት / ቅሬታ መያዝ",
+          "text": "ምንም አለመናገር፤ በኋላ ሲደውል በቀዝቃዛ ድምፅ 'ደህና ነኝ' እያሉ ውስጣዊ ቅሬታ መያዝ።",
+          "score": "partial",
+          "feedback": "ፍንዳታን ቢያስቀርም DEAR MANን (ስሜት መግለጽና መጠየቅ) እና FASTን (ሐቀኝነት) ያጓድላል። ሌላው ሰው ውስጣዊ ሐሳብዎን ማንበብ አይችልም።"
+        },
+        {
+          "id": "c",
+          "style": "ሚዛናዊ DEAR MAN + GIVE + FAST",
+          "text": "'ከሰዓት በኋላ ሥራህ እንደሚበዛ እረዳለሁ (V)። ከምሳ በኋላ መልስ ሳላገኝ ስቆይ (D) ጭንቀት ተሰማኝ (E)። ስትጠመድ \"ሥራ ላይ ነኝ ማታ እናወራ\" የምትል አጭር መልዕክት መላክ እንችላለን? (A/N) ይህ እንድረጋጋ በጣም ይረዳኛል (R)።'",
+          "score": "effective",
+          "feedback": "ድንቅ የጥበበኛ አእምሮ ሚዛን! ያለ ወቀሳ እውነታውን ገለጹ (D)፣ ስሜትዎን በሐቀኝነት ተናገሩ (E/FAST)፣ የሥራ ጫናውን አከበሩ (GIVE) እና ግልጽ መፍትሔ ጠየቁ (A/N)።"
+        }
+      ]
+    },
+    {
+      "id": "sc_family_career",
+      "context": "የቤተሰብ ድንበር",
+      "situation": "አንድ ታላቅ ዘመድዎ የመረጡትን የትምህርት ወይም የሥራ መስክ 'ሞኝነት ነው' እያለ እንዲተዉና የእሱን እቅድ እንዲከተሉ በጽኑ ይጫንዎታል።",
+      "options": [
+        {
+          "id": "a",
+          "style": "እሴትን ትቶ እጅ መስጠት",
+          "text": "'ይቅርታ፣ ትክክል ነህ፤ እኔ መቼም ጥሩ ውሳኔ አልወስንም። አንተ ያልከውን ብቻ አደርጋለሁ።'",
+          "score": "ineffective",
+          "feedback": "FASTን (ያለ ተገቢ ምክንያት ይቅርታ አለመብዛትና በእሴት መጽናት) ይጎዳል። በረጅም ጊዜ ቅሬታና የራስ ክብር መቀነስ ያስከትላል።"
+        },
+        {
+          "id": "b",
+          "style": "ሚዛናዊ DEAR MAN + GIVE + FAST",
+          "text": "'ለእኔ ስኬትና ዋስትና ስለሚያስቡ አመሰግናለሁ (V)። ምርጫዬ ሞኝነት ሲባል ግን ቅሬታ ይሰማኛል (E)። በደንብ አስቤበታለሁ፤ በመረጥኩት መስክ እቀጥላለሁ (A/F)። በዚህ መስክ ውስጥ እንዴት በጥበብ እንደምሠራ ምክርዎን ግን እቀበላለሁ (N)።'",
+          "score": "effective",
+          "feedback": "በባሕላችን አክባሪ ሆኖ በድንበር መጽናት! የቤተሰብን ፍቅር አከበሩ (GIVE) እና የራስዎን ውሳኔና ክብር በግልጽ ጠበቁ (DEAR MAN + FAST)።"
+        },
+        {
+          "id": "c",
+          "style": "በንዴት መጋጨት",
+          "text": "'ከሕይወቴ ውጣ! ማንንም አታዳምጥም፤ ምንም እንደምታስብ ግድ የለኝም!'",
+          "score": "ineffective",
+          "feedback": "ድንበርዎ ተገቢ ቢሆንም GIVEን (አክባሪነትን) እና ሚዛናዊ አስተሳሰብን ስለሚጥስ ጠቃሚ የቤተሰብ ግንኙነትን ይጎዳል።"
+        }
+      ]
+    },
+    {
+      "id": "sc_work_criticism",
+      "context": "የሥራ ወይም የትምህርት ቦታ",
+      "situation": "በስብሰባ ላይ አንድ ባልደረባዎ ወይም የክፍል ጓደኛዎ በሰዎች ፊት ሥራዎን በከባድ ቃላት ይተቻል።",
+      "options": [
+        {
+          "id": "a",
+          "style": "ሚዛናዊ STOP + DEAR MAN + FAST",
+          "text": "በስብሰባው ላይ አንድ ትንፋሽ ወስደው ጠቃሚ እውነታ ካለ ይይዛሉ፤ ከዚያ በኋላ በግል፦ 'በዛሬው ስብሰባ ላይ ስለ ሪፖርቴ የሰጠኸው አስተያየት በሁሉም ፊት በጠንካራ ቃል ነበር (D)። ሀፍረት ተሰማኝ (E)። ማስተካከያ እቀበላለሁ፤ በሚቀጥለው ጊዜ ግን ከባድ ትችትን በግል ብትነግረኝ እመርጣለሁ (A)። ይህ በፍጥነት እንዳሻሽል ይረዳኛል (R)።'",
+          "score": "effective",
+          "feedback": "የSTOP፣ የውጤታማነት፣ የDEAR MAN እና የFAST ድንቅ ውህደት! ሙያዊ ክብርዎን እየጠበቁ ግልጽ ድንበር አስቀመጡ።"
+        },
+        {
+          "id": "b",
+          "style": "በአደባባይ መልሶ ማጥቃት",
+          "text": "ወዲያውኑ ንግግሩን አቋርጠው ባለፈው ሳምንት እሱ የሠራቸውን ሶስት ስህተቶች በሁሉም ፊት መዘርዘር።",
+          "score": "ineffective",
+          "feedback": "ለ5 ሰከንድ እፎይታ ቢመስልም በሥራ ቦታ ያለዎትን ስምና ግንኙነት ይጎዳል (ለረጅም ጊዜ ግብዎ ውጤታማ አይደለም)።"
+        },
+        {
+          "id": "c",
+          "style": "የሀፍረት ሽሽት",
+          "text": "'ምንም አልችልም' ብሎ መደምደም፣ ባልደረባውን ለሳምንታት መሸሽ እና በስብሰባ መሳተፍ ማቆም።",
+          "score": "partial",
+          "feedback": "ራስን ማጣጣል አንድ አስቸጋሪ ቅጽበትን ወደ ረጅም ሥቃይ ይቀይረዋል። እውነታን ማረጋገጥ እና ራስን ማክበር (Self-Validation) በራስ መተማመንዎን ይጠብቃሉ።"
+        }
+      ]
+    },
+    {
+      "id": "sc_clinic_care",
+      "context": "ከሕክምና ባለሙያ ጋር መነጋገር",
+      "situation": "በተጨናነቀ የተመላላሽ ክሊኒክ ቀጠሮ ላይ ሐኪሙ የቸኮለ ይመስላል፤ ነገር ግን ስለ መድኃኒት የጎንዮሽ ጉዳት ወይም ምልክትዎ ወሳኝ ጥያቄ አለዎት።",
+      "options": [
+        {
+          "id": "a",
+          "style": "ዝም ብሎ መድኃኒቱን በራስ ማቆም",
+          "text": "ሐኪሙ ስራ በዝቶበታል ብሎ ዝም ማለት፣ ከዚያ ቤት ሄዶ የታዘዘውን መድኃኒት በራስ ማቆም።",
+          "score": "ineffective",
+          "feedback": "ጤናዎንና ደህንነትዎን ይጎዳል (PLEASE እና FAST)። ያለ ሐኪም ምክክር መድኃኒት ማቆም ምልክቶችን ሊያባብስ ይችላል።"
+        },
+        {
+          "id": "b",
+          "style": "ሚዛናዊ DEAR MAN + GIVE + FAST",
+          "text": "'ክሊኒኩ ዛሬ በጣም እንደተጨናነቀ አያለሁ (V)። ይህን መድኃኒት ከጀመርኩ ጀምሮ ማዞር እየተሰማኝ ስጋት አድሮብኛል (D/E)። ማስተካከል እንዳለብን ወይም ምን መጠበቅ እንዳለብኝ ለሁለት ደቂቃ መነጋገር እንችላለን? (A) ይህን ማወቄ ሕክምናዬን በደህና እንድከታተል ይረዳኛል (R)።'",
+          "score": "effective",
+          "feedback": "ግልጽና አክባሪ የራስ መብት መጠየቅ! የሐኪሙን ጊዜ አከበሩ (GIVE)፣ እውነታውን በሐቀኝነት ገለጹ (FAST) እና ደህንነቱ የተጠበቀ የሕክምና መመሪያ አገኙ (DEAR MAN)።"
+        },
+        {
+          "id": "c",
+          "style": "በንዴት መወንጀል",
+          "text": "'እዚህ ያሉ ሐኪሞች ለታካሚ ምንም አይጨነቁም — መድኃኒት ጽፋችሁ ብቻ ታባርሩናላችሁ!'",
+          "score": "ineffective",
+          "feedback": "ብስጭቱ የሚገባ ቢሆንም ማጥቃት ባለሙያውን ወደ መከላከል ስለሚገፋ የሚፈልጉትን ግልጽ የሕክምና መልስ ማግኘት ያስቸግራል።"
+        }
+      ]
+    }
+  ]
+}
